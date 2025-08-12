@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:id="@+id/parent" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@+id/transit" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp3" android:weightSum="100">
+        <TextView android:gravity="center_vertical" android:padding="@dimen/padding" android:layout_width="@dimen/dp90" android:layout_height="wrap_content" android:text="Transit For: "/>
+        <Button android:textStyle="bold" android:id="@+id/transitdate" android:layout_width="wrap_content" android:layout_height="@dimen/dp40" android:layout_marginLeft="@dimen/dp3" android:layout_weight="60" android:fontFamily="sans-serif-medium" android:layout_marginStart="@dimen/dp3"/>
+        <Button android:textStyle="bold" android:id="@+id/transittime" android:layout_width="wrap_content" android:layout_height="@dimen/dp40" android:layout_marginLeft="@dimen/dp3" android:layout_weight="15" android:layout_marginStart="@dimen/dp3"/>
+        <Button android:id="@+id/now" android:background="@color/highlight" android:layout_width="@dimen/dp30" android:layout_height="@dimen/dp30" android:layout_marginLeft="@dimen/dp3" android:text="@string/now" android:textAllCaps="false" android:layout_marginStart="@dimen/dp3"/>
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/dp10">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@+id/chart" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp3"/>
+    </ScrollView>
+</LinearLayout>

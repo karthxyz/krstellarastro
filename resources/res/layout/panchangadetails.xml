@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TableLayout android:id="@+id/birthdetails" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5">
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/birthDetails_name" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDname" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/birthDetails_pob" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDplace" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/birthDetails_dob" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDdate" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/birthDetails_longlat" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDlnglat" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/birthDetails_day" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDwkday" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/birthDetails_tz" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDtz" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/birthDetails_tob" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDtob" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/birthDetails_dst" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDdst" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_span="2" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView28" android:layout_width="@dimen/dp170" android:layout_height="wrap_content" android:text="@string/bod" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/dashapending" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_span="2" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="@dimen/dp170" android:layout_height="wrap_content" android:text="@string/age" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/age" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+            </TableLayout>
+            <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5">
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_star" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDstar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/PDStarEnd" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView2n" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_Nstar" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDNextStar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/PDNextStarEnd" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView4" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_thithi" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDthithi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/PDthithiEnd" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView4t" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_Nthithi" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDNextthithi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/PDNextthithiEnd" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView3" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_yoga" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDyoga" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/PDyogaEnd" android:layout_width="@dimen/dp110" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView3y" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_Nyoga" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDNextyoga" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/PDNextyogaEnd" android:layout_width="@dimen/dp110" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView6" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_karna" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDkarna" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/PDkarnaEnd" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView6k" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_Nkarna" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDNextkarna" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/PDNextkarnaEnd" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView5" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_vaara" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDvaara" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView10" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_swara" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDswara" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:fontFamily="sans-serif-condensed" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView26" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_pakshi" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDpakshi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView27" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_activity" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDact" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:fontFamily="sans-serif-condensed" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <ImageView android:id="@+id/space1pre" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/tvRahuKaala" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/rahukaala" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/rahukaala" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/tvYamagandaKaala" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/yamagandakaala" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/yamagandakaala" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/tvGulikaKaala" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/gulikakaala" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/gulikakaala" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/tvBrahmi" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/brahmikaal" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/brahmi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <ImageView android:id="@+id/space1" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_below="@+id/brahmi" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/tvNakshatraLord" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/starLord" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/nakshatraLord" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/tvNakshatraDeity" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/starDeity" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/nakshatraDeity" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/tvThithiLord" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/thithiLord" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/thithiLord" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/tvThithiDeity" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/thithiDeity" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/thithiDeity" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/yogaLord" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/yogaLord" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/tvYogaDeity" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/yogaDeity" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/yogaDeity" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/tvKarnaLord" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/karnaLord" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp16" android:id="@+id/karnaLord" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/tvKarnaDeity" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/karnaDeity" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp16" android:id="@+id/karnaDeity" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView151" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_dagdha" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/dagdha" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_below="@+id/brahmi" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView12" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_varsha" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDvarsha" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView13" android:layout_width="@dimen/dp170" android:layout_height="wrap_content" android:text="@string/panchangaDetails_cmaasa" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDcmaasa" android:layout_width="@dimen/dp180" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView14" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_maasa" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDmaasa" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView15" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_ruthu" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDruthu" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView11" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_hora" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDhora" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView141" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tatvaguna" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/tatvaguna" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView1511" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ptatva" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp16" android:id="@+id/ptatva" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView1411" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/psubtatva" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp16" android:id="@+id/psubtatva" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView18" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_sr" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDsr" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView19" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_ss" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDss" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView17" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_jg" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDjg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView16" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_ay" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDay" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <ImageView android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow android:visibility="gone">
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textSize="@dimen/sp10" android:textColor="@color/BROWN" android:id="@+id/note" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="@string/chandrakala_note" android:textAllCaps="false" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView7" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_ckala" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDckala" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow android:visibility="gone">
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView8" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_cavasthe" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDcavasthe" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow android:visibility="gone">
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView9" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/panchangaDetails_cvela" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/PDcvela" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                </TableRow>
+            </TableLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

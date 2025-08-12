@@ -1,0 +1,590 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:id="@+id/chart" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </HorizontalScrollView>
+            <TextView android:textSize="@dimen/sp8" android:typeface="sans" android:gravity="center_horizontal" android:id="@+id/swipegroom" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Swipe right to left on chart for more"/>
+            <TableLayout android:id="@+id/natalTable" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:stretchColumns="0,1" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10">
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow android:layout_weight="2">
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/natalBirthStar" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/janmaStar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/natalMuhurthaStar" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/muhurthaNakshatra" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/currentDasha" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/dasha" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/natalHora" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/hora" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/natalLagnaStar" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/lagnaStar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/natalNadikaStar" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/nadikaNakshatra" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/currentDashaStar" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                        <TextView android:textSize="@dimen/sp18" android:id="@+id/dashaNakshatra" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp10" android:textStyle="italic" android:textColor="@color/BloodRed" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxWidth="0dp" android:text="@string/dashaStarNote" android:maxLines="5" android:scrollHorizontally="false"/>
+                    </LinearLayout>
+                </TableRow>
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/dashMuhurtha" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/dashaSeq" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+            </TableLayout>
+            <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:stretchColumns="*" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10">
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TextView android:textSize="@dimen/dp10" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="@string/noteColor" android:layout_marginStart="@dimen/dp10"/>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/panchangaDetails_star" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/panchangaDetails_vaara" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/PDstar" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/PDvaara" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="horizontal" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/sp8" android:layout_width="@dimen/dp35" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="@string/endsAt" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/PDStarEnd" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="TextView"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="Muhurtha Nakshatra" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="Nadika Nakshatra" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/muhurthaN" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/nadikaN" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/panchangaDetails_yoga" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="Yoga amsha" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/PDyoga" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/PDyogaamsha" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/textviewEndYoga" android:layout_width="@dimen/dp35" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="@string/endsAt" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/PDyogaEnd" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="TextView"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/panchangaDetails_thithi" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="Thithi amsha" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/PDthithi" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/PDthithiamsha" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/textviewEndThithi" android:layout_width="@dimen/dp35" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="@string/endsAt" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/PDthithiEnd" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="TextView"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="Thithi Muhurthamsha" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="Thithi Nadikamsha" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/PDthithimuhurtha" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/PDthithinadika" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/panchangaDetails_karna" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/PDkarna" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="horizontal" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/textviewEndKarna" android:layout_width="@dimen/dp35" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="@string/endsAt" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/PDkarnaEnd" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="TextView"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/panchangaDetails_hora" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/PDhora" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="horizontal" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/sp8" android:layout_width="@dimen/dp35" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="@string/endsAt" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/horaEnd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TextView"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView16" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/nityaStarAmrita" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/amrita" android:background="@color/GREEN" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:id="@+id/textView18" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/nityaStarVisha" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/visha" android:background="@color/RED" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/nityaStarGandanta" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/gandanta" android:background="@color/RED" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/yogaTyajya" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/tyajya" android:background="@color/RED" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/thithiTyajya" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithiTyajya" android:background="@color/RED" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/thithiGandanta" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithiGandanta" android:background="@color/RED" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/nakshatraGuna" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/nakshatraMukha" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/guna" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/mukha" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/thithiClass" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/thithiEffect" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithiClass" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithiEffect" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/thithiLord" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/thithiTatva" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithiLord" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithiTatva" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/thithiDeity" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithiDeity" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/thithiVaaraYoga" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithivaara" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/nakshatraVaaraYoga" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/nakshatravaara" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/dwipushkara" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/tripushkara" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/dwipushkara" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/tripushkara" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/raviYoga" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/anandadi" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/raviyoga" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/anandadi" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/rahukaala" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/rahukaala" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/gulikakaala" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/gulikakaala" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/yamagandakaala" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/yamagandakaala" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/abhijithMuhurtha" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/abhijith" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/muhurthaName" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/muhurthaName" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textSize="@dimen/sp8" android:layout_width="@dimen/dp35" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="@string/endsAt" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/muhurthaEnd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TextView"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/muhurthaPrakriti" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/muhurthaStar" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/muhurthaPrakriti" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/muhurthaStar" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Muhurtha Nakshatra Vaara Yoga" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/mnakshatravaara" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="Dwipushkara muhurtha?" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="Tripushkara muhurtha?" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/mdwipushkaraamsa" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/mtripushkaraamsa" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/muhurthaQuality" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/muhurthaLord" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/muhurthaquality" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/muhurthaLord" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/nadikaStar" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/nadikaLord" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/nadikaStar" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/nadikaLord" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="horizontal" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/sp8" android:layout_width="@dimen/dp35" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="@string/endsAt" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/nadikaEnd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TextView"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Nadika Nakshatra Vaara Yoga" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/nnakshatravaara" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="Dwipushkara nadikamsha?" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="Tripushkara nadikamsha?" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/ndwipushkaraamsa" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/ntripushkaraamsa" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/venusCombust" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/jupiterCombust" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/shukraCombust" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/jupiterCombust" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/panchaBhoota" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/panchaBhootaLord" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/panchaBhootha" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/panchaBhoothaLord" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="horizontal" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/sp8" android:layout_width="@dimen/dp35" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="@string/endsAt" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/bhootaEnd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TextView"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/panchaka" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/baana" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/panchaka" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/baana" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/presentLagna" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_height="wrap_content" android:text="@string/min5sign" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/PDLagna" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/minHora" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <LinearLayout android:orientation="horizontal" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/sp8" android:layout_width="@dimen/dp35" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="@string/endsAt" android:layout_marginStart="@dimen/dp10"/>
+                        <TextView android:textSize="@dimen/sp8" android:id="@+id/lagnaEnd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TextView"/>
+                    </LinearLayout>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/lVargottama" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/lagnaVargottama" android:background="@color/GREEN" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/lPushkara" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/lagnaPushkara" android:background="@color/GREEN" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/lPushkaraNavamsa" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/lagnaPN" android:background="@color/GREEN" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/ltrik" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/lagnaTrikNavamsha" android:background="@color/RED" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/lMrityu" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/mrityuamsha" android:background="@color/RED" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/lTyajya" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/lagnaTyajya" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/lGandanta" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/lagnaGandanta" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/lShoonyaThithi" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/maasaShoonyaThithi" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/lShoonyaStar" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/maasaShoonyaStar" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/lShoonyaRashi" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/maasaShoonyaRashi" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/thithiShoonyaStar" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithiShoonyaStar" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+            </TableLayout>
+            <TableLayout android:id="@+id/otherNatalTable" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:stretchColumns="0,1" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10">
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/karmaStar" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/sanghatika" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/karma" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/sanghatika" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/aadhana" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/jathi" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/aadhana" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/jathi" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/desha" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/abhisheka" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/abhisheka" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/nydhana" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/samudayikaStar" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/nydhana" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/samudayika" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/vainashikaStar" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/manasaStar" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/vainashika" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/manasa" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+            </TableLayout>
+            <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:stretchColumns="0,1" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10">
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/sunlatta" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/moonlatta" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/sunLatta" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/moonLatta" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/marslatta" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/mercurylatta" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/marsLatta" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/mercuryLatta" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/jupiterlatta" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/venuslatta" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/jupiterLatta" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/venusLatta" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/saturnlatta" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/rahulatta" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/saturnLatta" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/rahuLatta" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Thithi amsha" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Thithi amsha Shoonya Star" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithiamsa" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithiamsaShoonyaStar" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Thithi amsha Vaara Yoga" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithiamsavaara" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Dwipushkara amsha Yoga?" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Tripushkara amsha Yoga?" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/dwipushkaraamsa" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/tripushkaraamsa" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Thithi muhurthamsha" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Thithi muhurthamsha Shoonya Star" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithimuhurthamsa" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithimuhurthamsaShoonyaStar" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Thithi muhurthamsha Vaara Yoga" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithimuhurthamsavaara" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Dwipushkara muhurthamsha?" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Tripushkara muhurthamsha?" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/tmdwipushkaraamsa" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/tmtripushkaraamsa" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Thithi nadikamsha" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Thithi nadikamsha Shoonya Star" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithinadikamsa" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithinadikamsaShoonyaStar" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Thithi nadikamsha Vaara Yoga" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/thithinadikamsavaara" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Dwipushkara nadikamsha?" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Tripushkara nadikamsha?" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/tndwipushkaraamsa" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/tntripushkaraamsa" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/panchangaDetails_sr" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                    <TextView android:textStyle="italic" android:textColor="@color/colorPrimaryDark" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/panchangaDetails_ss" android:layout_weight="1" android:textAllCaps="false" android:fontFamily="sans-serif"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/PDsunrise" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/PDsunset" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="TextView" android:layout_weight="1" android:layout_marginStart="@dimen/dp10"/>
+                </TableRow>
+                <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+            </TableLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

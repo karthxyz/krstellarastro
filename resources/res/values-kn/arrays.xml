@@ -1,0 +1,3620 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="NADIProgress">
+        <item>ನಾಡಿ ಪ್ರಗತಿ</item>
+        <item>ಪ್ರಗತಿ ಟೇಬಲ್</item>
+    </array>
+    <array name="NakshatraNADI">
+        <item>ನಕ್ಷತ್ರ ನಾಡಿ</item>
+        <item>ಗ್ರಾಫ್</item>
+    </array>
+    <array name="Rank">
+        <item>I</item>
+        <item>II</item>
+        <item>III</item>
+        <item>IV</item>
+        <item>V</item>
+        <item>VI</item>
+        <item>VII</item>
+        <item>VIII</item>
+        <item>IX</item>
+        <item>X</item>
+        <item>XI</item>
+        <item>XII</item>
+    </array>
+    <array name="TALI">
+        <item>TALI</item>
+        <item>TALI ದಶಾ</item>
+    </array>
+    <array name="activity">
+        <item>ಆಡಳಿತ</item>
+        <item>ತಿನ್ನುವುದು</item>
+        <item>ನಡೆದಾಡು</item>
+        <item>ನಿದ್ರೆ</item>
+        <item>ಮೃತ</item>
+    </array>
+    <array name="addSub">
+        <item>ಸೇರಿಸಿ</item>
+        <item>ಕಳೆಯಿರಿ</item>
+    </array>
+    <array name="amsaheading">
+        <item>ಗ್ರಹ ಆಯು</item>
+        <item>ಭರಣ</item>
+        <item>ಚಕ್ರಪಾತ ಹರಣ</item>
+        <item>ಶತ್ರುಕ್ಷೇತ್ರ ಹರಣ</item>
+        <item>ಅಸ್ತಂಗತ ಹರಣ</item>
+        <item>ಸ್ಪಷ್ಟ ಆಯು</item>
+    </array>
+    <array name="anandadi">
+        <item>[ಶು] ಆನಂದನ್</item>
+        <item>[ಅ] ಕಾಲ್ದಂದ</item>
+        <item>[ಅ] ಧೂಮ್ರ</item>
+        <item>[ಶು] ಧಾತಾ</item>
+        <item>[ಅ] ಸೌಮ್ಯ</item>
+        <item>[ಅ] ಧ್ವಂಸ</item>
+        <item>[ಶು] ಕೇತು</item>
+        <item>[ಶು] ಶ್ರೀವತ್ಸ</item>
+        <item>[ಅ] ವಜ್ರ</item>
+        <item>[ಅ] ಮುದ್ಗರ</item>
+        <item>[ಶು] ಛತ್ರ</item>
+        <item>[ಶು] ಮಿತ್ರ</item>
+        <item>[ಶು] ಮನಸ</item>
+        <item>[ಅ] ಪದ್ಮ</item>
+        <item>[ಅ] ಲೂಮ್ಬ</item>
+        <item>[ಅ] ಉತ್ಪಾತ</item>
+        <item>[ಅ] ಮೃತ್ಯು</item>
+        <item>[ಅ] ಕಾನ</item>
+        <item>[ಶು] ಸಿದ್ಧಿ</item>
+        <item>[ಶು] ಶುಭ</item>
+        <item>[ಶು] ಅಮೃತ</item>
+        <item>[ಅ] ಮುಷಾಳ</item>
+        <item>[ಅ] ಗದ</item>
+        <item>[ಅ] ಮಾತಂಗ</item>
+        <item>[ಅ] ರಕ್ಷಾ</item>
+        <item>[ಶು] ಚರ</item>
+        <item>[ಶು] ಸುಸ್ಥಿರ</item>
+        <item>[ಶು] ಪ್ರವರ್ಧಮಾನ</item>
+    </array>
+    <array name="aruda">
+        <item>AL</item>
+        <item>A2</item>
+        <item>A3</item>
+        <item>A4</item>
+        <item>A5</item>
+        <item>A6</item>
+        <item>A7</item>
+        <item>A8</item>
+        <item>A9</item>
+        <item>A10</item>
+        <item>A11</item>
+        <item>UL</item>
+    </array>
+    <array name="ayurdaya">
+        <item>ಗ್ರಹಗಳು</item>
+        <item>ರಾಶಿ</item>
+        <item>ಗ್ರಹ</item>
+        <item>ಶೊಧ್ಯ</item>
+        <item>ಆಯುರ್</item>
+    </array>
+    <array name="ayushya">
+        <item>ಪೂರ್ಣಾಯು</item>
+        <item>ಮಧ್ಯಾಯು</item>
+        <item>ಅಲ್ಪಾಯು</item>
+    </array>
+    <array name="baana">
+        <item>ಮೃತ್ಯು</item>
+        <item>ಅಗ್ನಿ</item>
+        <item>ನ್ರೀಪಾ</item>
+        <item>ಚೋರ</item>
+        <item>ರೋಗ</item>
+        <item>-</item>
+    </array>
+    <array name="baladhiAvasthe">
+        <item>ಬಾಲ್ಯ</item>
+        <item>ಕುಮಾರ</item>
+        <item>ಯುವ</item>
+        <item>ವೃದ್ಧ</item>
+        <item>ಮೃತ</item>
+    </array>
+    <array name="bhavaCusp">
+        <item>I</item>
+        <item>II</item>
+        <item>III</item>
+        <item>IV</item>
+        <item>V</item>
+        <item>VI</item>
+        <item>VII</item>
+        <item>VIII</item>
+        <item>IX</item>
+        <item>X</item>
+        <item>XI</item>
+        <item>XII</item>
+    </array>
+    <array name="bhavaDetails">
+        <item>ಭಾವ 1</item>
+        <item>ಭಾವ 2</item>
+        <item>ಭಾವ 3</item>
+        <item>ಭಾವ 4</item>
+        <item>ಭಾವ 5</item>
+        <item>ಭಾವ 6</item>
+        <item>ಭಾವ 7</item>
+        <item>ಭಾವ 8</item>
+        <item>ಭಾವ 9</item>
+        <item>ಭಾವ 10</item>
+        <item>ಭಾವ 11</item>
+        <item>ಭಾವ 12</item>
+    </array>
+    <array name="bhavaShadbala">
+        <item>ಭಾವಾಧಿಪತಿ ಬಲ</item>
+        <item>ದಿಗ್ಬಲ</item>
+        <item>ದ್ರಿಕ್ ಬಲ</item>
+        <item>ರವಿ ದೃಷ್ಠಿ</item>
+        <item>ಚಂದ್ರ ದೃಷ್ಠಿ</item>
+        <item>ಕುಜ ದೃಷ್ಠಿ</item>
+        <item>ಬುಧ ದೃಷ್ಠಿ</item>
+        <item>ಗುರು ದೃಷ್ಠಿ</item>
+        <item>ಶುಕ್ರ ದೃಷ್ಠಿ</item>
+        <item>ಶನಿ ದೃಷ್ಠಿ</item>
+        <item>ಭಾವ ಸ್ಥಿತ ಗ್ರಹ</item>
+        <item>ಶೀರ್ಷೋದಯ/ಪೃಷ್ಟೋದಯ</item>
+        <item>ಒಟ್ಟು ಬಲ</item>
+        <item>ಒಟ್ಟು ಬಲ ರೂಪಗಳಲ್ಲಿ</item>
+    </array>
+    <array name="chandraavastha">
+        <item>1:ಅನ್ಯದೇಶ ಪ್ರವಾಸವು</item>
+        <item>2:ಮಹಾರಾಜನ ಸ್ನೇಹಿತನು</item>
+        <item>3:ದಾಸವೃತ್ತಿ,ಪ್ರಾಣವನ್ನು ರಕ್ಷಿಸಿಕೊಳ್ಳಲಾರದಾತ</item>
+        <item>4:ರಾಜತ್ವವುಳ್ಳವನು</item>
+        <item>5:ತನ್ನ ಕುಲೋಚಿತ ಗುಣಯುಕ್ತನು</item>
+        <item>6:ಸದಾ ರೋಗಿಷ್ಠನು</item>
+        <item>7:ಭಯಗೊಂಡವನು</item>
+        <item>8:ಹಸಿವಿನಿಂದ ದುಃಖಿತನು</item>
+        <item>9:ಸ್ತ್ರೀಯನ್ನು ವಿವಾಹ ಮಾಡಿಕೊಳ್ಳುತ್ತಿರುವಾತನು</item>
+        <item>10:ಮನೋಹರವಾದ ಹಾಸಿಗೆಯಲ್ಲಿ ಆಸಕ್ತ</item>
+        <item>11:ಮೃಷ್ಟಾನ್ನ ಭೋಜಿಯು</item>
+        <item>12:ಗಾಯನಪ್ರಿಯನೂ</item>
+    </array>
+    <array name="chandrakala">
+        <item>1:ಸ್ಥಾನ ಚಲನೆಯವನು</item>
+        <item>2:ತಪಸ್ಸನ್ನಾಚರಿಸುವವನು</item>
+        <item>3:ಅನ್ಯಭಾರ್ಯಾಸಕ್ತನು</item>
+        <item>4:ದ್ಯೂತಕ್ರೀಡಾಸಕ್ತನು</item>
+        <item>5:+:ಆನೆಯನ್ನೇರುವಾತನು</item>
+        <item>6:+:ಸಿಂಹಾಸನಾಧಿಪನು</item>
+        <item>7:+:ರಾಜಶ್ರೇಷ್ಠನು</item>
+        <item>8:+:ಶತ್ರುಗಳನ್ನು ಜಯಿಸುವಾತನು</item>
+        <item>9:+:ದಂಡನಾಧಿಕಾರಿ</item>
+        <item>10:+:ಗುಣವಂತ</item>
+        <item>11:-:ಪ್ರಾಣವಿಲ್ಲದವನು</item>
+        <item>12:ತಲೆ ಕತ್ತರಿಸಿಕೊಂಡವನು</item>
+        <item>13:-:ಕೈ ಕಾಲು ಮುರಿದುಕೊಂಡವನು</item>
+        <item>14:-:ಬಂಧಿಸಲ್ಪಟ್ಟವನು</item>
+        <item>15:-:ನಷ್ಟ ಹೊಂದಿದವನು</item>
+        <item>16:+:ರಾಜನು</item>
+        <item>17:ವೇದಾಧ್ಯಯನ ಮಾಡುವವನು</item>
+        <item>18:ನಿದ್ರೆಗೈದವನು</item>
+        <item>19:+:ಸುಚರಿತ್ರನು</item>
+        <item>20:+:ನೆನಪಿನಶಕ್ತಿಯುಳ್ಳವನು</item>
+        <item>21:+:ಧರ್ಮಕರ್ತನು</item>
+        <item>22:+:ಉತ್ತಮ ವಂಶಜನು</item>
+        <item>23:+:ನಿಧಿದ್ರವ್ಯ ಸಿಕ್ಕಿದಾತನು</item>
+        <item>24:+:ಕೀರ್ತಿವೆತ್ತ ಕುಲದವನು</item>
+        <item>25:ವ್ಯಾಖ್ಯಾನಕರ್ತನು</item>
+        <item>26:ಶತ್ರು ನಾಶಕಾರಕನು</item>
+        <item>27:-:ರೋಗಿಷ್ಠನು</item>
+        <item>28:ಶತ್ರುಗಳಿಂದ ಜಯಿಸಲ್ಪಟ್ಟವನು</item>
+        <item>29:ಸ್ವದೇಶ ಬಿಟ್ಟವನು</item>
+        <item>30:ಭೃತ್ಯನು</item>
+        <item>31:-:ಅರ್ಥನಷ್ಟ ಹೊಂದಿದವನು</item>
+        <item>32:+:ರಾಜಸಭಾಸದನು</item>
+        <item>33:ಉತ್ತಮ ಮಂತ್ರಾಲೋಚನೆಯವನು</item>
+        <item>34:+:ಅನ್ಯ ರಾಜ್ಯವನ್ನಾಳುವವನು</item>
+        <item>35:ಭಾರ್ಯೆಯೊಡನಿರುವಾತನು</item>
+        <item>36:ಆನೆಯಿಂದ ಬೆದರಿದಾತ</item>
+        <item>37:ಯುದ್ಧಭೀತಿ</item>
+        <item>38:ಬಾಹುಭಯ ಉಳ್ಳಾತ</item>
+        <item>39:ಲೀಲಾವಿಲಾಸಹೀನ</item>
+        <item>40:ಅನ್ನದಾನಿ</item>
+        <item>41:ಅಗ್ನಿಹೋತ್ರಿ</item>
+        <item>42:ಬಹಳ ಹಸಿವು</item>
+        <item>43:ಅತ್ತಿತ್ತ ಅಲೆದಾಟ</item>
+        <item>44:ಮಾಂಸ ಭಕ್ಷಣೆ</item>
+        <item>45:-:ಅಸ್ತ್ರದಿಂದ ಘಾಸಿಗೊಂಡಾತನು</item>
+        <item>46:ವಿವಾಹಿತ</item>
+        <item>47:ಕವಚಧಾರಿ</item>
+        <item>48:ಜೂಜಾಡುವನು</item>
+        <item>49:+:ರಾಜನು</item>
+        <item>50:-:ದುಃಖಿತನು</item>
+        <item>51:ಹಾಸಿಗೆಯಲ್ಲಿರುತ್ತಾನೆ</item>
+        <item>52:ಶತ್ರುಸೇವಿತ</item>
+        <item>53:ಮಿತ್ರರೊಡ ನಿರುವಾತ</item>
+        <item>54:ಯೋಗಿಪುರುಷ</item>
+        <item>55:ಹೆಂಡತಿಯೊಡನಿರುವಾತ</item>
+        <item>56:+:ಮೃಷ್ಟಾನ್ನ ಭೋಜನ ಮಾಡುವಾತನು</item>
+        <item>57:+:ಕ್ಷೀರಪಾನೀ</item>
+        <item>58:ಪುಣ್ಯಕರ್ಮರತನು</item>
+        <item>59:+:ಸ್ವಸ್ಥತೆಯುಳ್ಳವನು</item>
+        <item>60:+:ಸುಖಿಯಾಗಿರುತ್ತಾನೆ</item>
+    </array>
+    <array name="chandravela">
+        <item>1:ಶಿರೋರೋಗ</item>
+        <item>2:ಸಂತೋಷ</item>
+        <item>3:ಯಾಗಕ್ರಿಯೆ</item>
+        <item>4:ಸುಖ</item>
+        <item>5:ನೇತ್ರರೋಗ</item>
+        <item>6:ಸುಖಸ್ಥಿತಿ</item>
+        <item>7:ಸ್ತ್ರಿರತಿಕ್ರೀಡೆ</item>
+        <item>8:ಉಗ್ರಜ್ವರ ಬಾದೆ</item>
+        <item>9:ಆಭರಣ ಭೂಷಣ</item>
+        <item>10:ಕಣ್ಣೀರು</item>
+        <item>11:ವಿಷಾಶನ</item>
+        <item>12:ಸ್ತ್ರೀಸಂಗ</item>
+        <item>13:ಜಠರರೋಗ</item>
+        <item>14:ಜಲಕ್ರೀಡಾದಿ ನಗೆಚಿತ್ರಾದಿಗಳ ಆಸಕ್ತಿ</item>
+        <item>15:ಕೋಪ</item>
+        <item>16:ನರ್ತನ</item>
+        <item>17:ತುಪ್ಪದ ಊಟ</item>
+        <item>18:ನಿದ್ರಾ</item>
+        <item>19:ದಾನಕ್ರಿಯೆ</item>
+        <item>20:ಹಲ್ಲುನೋವು</item>
+        <item>21:ಕಲಹ</item>
+        <item>22:ಯಾತ್ರೆ</item>
+        <item>23:ಉನ್ಮಾದಪೀಡೆ</item>
+        <item>24:ತಣ್ಣೀರು ಸ್ನಾನ ಸಿಂಚನೆ</item>
+        <item>25:ವಿರೋಧ</item>
+        <item>26:ತನ್ನಿಷ್ಟದಂತೆ ಇರುವುದು</item>
+        <item>27:ಸ್ನಾನ</item>
+        <item>28:ಹಸಿವೆ</item>
+        <item>29:ಶಾಸ್ತ್ರಲಾಭ</item>
+        <item>30:ವ್ಯಭಿಚಾರ</item>
+        <item>31:ಸಭಾಸ್ಥಿತಿ</item>
+        <item>32:ಯುದ್ಧ</item>
+        <item>33:ಪುಣ್ಯಮಾಡುವಿಕೆ</item>
+        <item>34:ಪಾಪಕೃತ್ಯ</item>
+        <item>35:ಕ್ರೂರಪ್ರವೃತ್ತಿ</item>
+        <item>36:ಬಹಳ ಸಂತೋಷ</item>
+    </array>
+    <array name="charaKaraka">
+        <item>ಆತ್ಮ-ᵅᵏ</item>
+        <item>ಅಮಾತ್ಯ-ᵅᵐᵏ</item>
+        <item>ಭ್ರಾತೃ-ᵇᵏ</item>
+        <item>ಮಾತೃ-ᵐᵏ</item>
+        <item>ಪುತ್ರ-ᵖᵏ</item>
+        <item>ಜ್ಞಾತಿ-ᵍᵏ</item>
+        <item>ದಾರಾ-ᵈᵏ</item>
+    </array>
+    <array name="dagdha">
+        <item>ತುಲಾ ಮತ್ತು ಮಕರ</item>
+        <item>ಧನಸು ಮತ್ತು ಮೀನಾ</item>
+        <item>ಸಿಂಹ ಮತ್ತು ಮಕರ</item>
+        <item>ವೃಷಭ ಮತ್ತು ಕುಂಭ</item>
+        <item>ಮಿಥುನ ಮತ್ತು ಕನ್ಯಾ</item>
+        <item>ಮೇಷ ಮತ್ತು ಸಿಂಹ</item>
+        <item>ಕಟಕ ಮತ್ತು ಧನಸು</item>
+        <item>ಮಿಥುನ ಮತ್ತು ಕನ್ಯಾ</item>
+        <item>ಸಿಂಹ ಮತ್ತು ವೃಶ್ಚಿಕ</item>
+        <item>ಸಿಂಹ ಮತ್ತು ವೃಶ್ಚಿಕ</item>
+        <item>ಧನಸು ಮತ್ತು ಮೀನಾ</item>
+        <item>ತುಲಾ ಮತ್ತು ಮಕರ</item>
+        <item>ವೃಷಭ ಮತ್ತು ಸಿಂಹ</item>
+        <item>ಮಿಥುನ, ಕನ್ಯಾ, ಧನಸು ಮತ್ತು ಮೀನಾ</item>
+        <item> </item>
+        <item>ತುಲಾ ಮತ್ತು ಮಕರ</item>
+        <item>ಧನಸು ಮತ್ತು ಮೀನಾ</item>
+        <item>ಸಿಂಹ ಮತ್ತು ಮಕರ</item>
+        <item>ವೃಷಭ ಮತ್ತು ಕುಂಭ</item>
+        <item>ಮಿಥುನ ಮತ್ತು ಕನ್ಯಾ</item>
+        <item>ಮೇಷ ಮತ್ತು ಸಿಂಹ</item>
+        <item>ಕಟಕ ಮತ್ತು ಧನಸು</item>
+        <item>ಮಿಥುನ ಮತ್ತು ಕನ್ಯಾ</item>
+        <item>ಸಿಂಹ ಮತ್ತು ವೃಶ್ಚಿಕ</item>
+        <item>ಸಿಂಹ ಮತ್ತು ವೃಶ್ಚಿಕ</item>
+        <item>ಧನಸು ಮತ್ತು ಮೀನಾ</item>
+        <item>ತುಲಾ ಮತ್ತು ಮಕರ</item>
+        <item>ವೃಷಭ ಮತ್ತು ಸಿಂಹ</item>
+        <item>ಮಿಥುನ, ಕನ್ಯಾ, ಧನಸು ಮತ್ತು ಮೀನಾ</item>
+        <item> </item>
+    </array>
+    <array name="dailyyoga">
+        <item>ವಿಷ್ಕಂಭ</item>
+        <item>ಪ್ರೀತಿ</item>
+        <item>ಅಯುಷ್ಮಾನ್</item>
+        <item>ಸೌಭಾಗ್ಯ</item>
+        <item>ಶೋಭನ</item>
+        <item>ಅತಿಗಂಡ</item>
+        <item>ಸುಕರ್ಮಾ</item>
+        <item>ಧೃತಿ</item>
+        <item>ಶೂಲ</item>
+        <item>ಗಂಡ</item>
+        <item>ವೃದ್ಧಿ</item>
+        <item>ಧ್ರುವ</item>
+        <item>ವ್ಯಾಘಾತ</item>
+        <item>ಹರ್ಷಣ</item>
+        <item>ವಜ್ರ</item>
+        <item>ಸಿದ್ಧಿ</item>
+        <item>ವ್ಯತೀಪಾತ</item>
+        <item>ವರೀಯಾನ್</item>
+        <item>ಪರಿಘ</item>
+        <item>ಶಿವ</item>
+        <item>ಸಿದ್ಧ</item>
+        <item>ಸಾಧ್ಯ</item>
+        <item>ಶುಭ</item>
+        <item>ಶುಕ್ಲ</item>
+        <item>ಬ್ರಹ್ಮ</item>
+        <item>ಇಂದ್ರ</item>
+        <item>ವೈಧೃತಿ</item>
+    </array>
+    <array name="dashaSpan">
+        <item>7</item>
+        <item>20</item>
+        <item>6</item>
+        <item>10</item>
+        <item>7</item>
+        <item>18</item>
+        <item>16</item>
+        <item>19</item>
+        <item>17</item>
+    </array>
+    <array name="dashaplanets">
+        <item>ಚಂದ್ರ</item>
+        <item>ಲಗ್ನ</item>
+    </array>
+    <array name="day">
+        <item>ಭಾನುವಾರ</item>
+        <item>ಸೋಮವಾರ</item>
+        <item>ಮಂಗಳವಾರ</item>
+        <item>ಬುಧವಾರ</item>
+        <item>ಗುರುವಾರ</item>
+        <item>ಶುಕ್ರವಾರ</item>
+        <item>ಶನಿವಾರ</item>
+    </array>
+    <array name="deepthadiavasthe">
+        <item>ದೀಪ್ತ</item>
+        <item>ಸ್ವಸ್ಥ</item>
+        <item>ಪ್ರಮುದಿತ</item>
+        <item>ಶಾಂತ</item>
+        <item>ದೀನ</item>
+        <item>ವಿಕಲ</item>
+        <item>ಖಲ</item>
+        <item>ಕೋಪ</item>
+    </array>
+    <array name="deities_v10">
+        <item>ಇಂದ್ರ</item>
+        <item>ಅಗ್ನಿ</item>
+        <item>ಯಮ</item>
+        <item>ರಾಕ್ಷಷ</item>
+        <item>ವರುಣ</item>
+        <item>ವಾಯು</item>
+        <item>ಕುಬೇರ</item>
+        <item>ಈಶಾನ</item>
+        <item>ಬ್ರಹ್ಮ</item>
+        <item>ಅನಂತ</item>
+    </array>
+    <array name="deities_v12">
+        <item>ಗಣೇಶ</item>
+        <item>ಅಶ್ವಿನಿ ಕುಮಾರ</item>
+        <item>ಯಮ</item>
+        <item>ಸರ್ಪ</item>
+    </array>
+    <array name="deities_v16">
+        <item>ಬ್ರಹ್ಮ</item>
+        <item>ವಿಷ್ಣು</item>
+        <item>ಶಿವ</item>
+        <item>ರವಿ</item>
+    </array>
+    <array name="deities_v2">
+        <item>ದೇವ</item>
+        <item>ಪಿತೃ</item>
+    </array>
+    <array name="deities_v20">
+        <item>ಕಾಳಿ</item>
+        <item>ಗೌರಿ</item>
+        <item>ಜಯ</item>
+        <item>ಲಕ್ಷ್ಮಿ</item>
+        <item>ವಿಜಯ</item>
+        <item>ವಿಮಲಾ</item>
+        <item>ಸತಿ</item>
+        <item>ತಾರಾ</item>
+        <item>ಜ್ವಾಲಾಮುಖಿ</item>
+        <item>ಶ್ವೇತ</item>
+        <item>ಲಲಿತ</item>
+        <item>ಬಗಳಮುಖಿ</item>
+        <item>ಪ್ರತ್ಯಂಗಿರಾ</item>
+        <item>ಸಚಿ</item>
+        <item>ರೌದ್ರಿ</item>
+        <item>ಭವಾನಿ</item>
+        <item>ವರದ</item>
+        <item>ಜಯ</item>
+        <item>ತ್ರಿಪುರ</item>
+        <item>ಸುಮುಖೀ</item>
+        <item>ದಯಾ</item>
+        <item>ಮೇಘ</item>
+        <item>ಚಿನ್ನಸಿ</item>
+        <item>ಪಿಶಾಚೈನಿ</item>
+        <item>ಧೂಮಾವತಿ</item>
+        <item>ಮಾತಂಗಿ</item>
+        <item>ಬಲ</item>
+        <item>ಭದ್ರ</item>
+        <item>ಅರುಣಾ</item>
+        <item>ಅನಲ</item>
+        <item>ಪಿಂಗಳ</item>
+        <item>ಚುಚ್ಚುಕ</item>
+        <item>ಘೋರ</item>
+        <item>ವಾರಾಹಿ</item>
+        <item>ವೈಷ್ಣವಿ</item>
+        <item>ಸೀತ</item>
+        <item>ಭುವನೇಶ್ವರಿ</item>
+        <item>ಭೈರವಿ</item>
+        <item>ಮಂಗಳ</item>
+        <item>ಅಪರಾಜಿತಾ</item>
+    </array>
+    <array name="deities_v24">
+        <item>ಸ್ಕಂದ</item>
+        <item>ಪರುಶುಧಾರಾ</item>
+        <item>ಅನಲ</item>
+        <item>ವಿಶ್ವಕರ್ಮ</item>
+        <item>ಭಾಗ</item>
+        <item>ಮಿತ್ರ</item>
+        <item>ಮಾಯಾ</item>
+        <item>ಅಂತಕ</item>
+        <item>ವ್ರಿಶ-ಧ್ವಜ</item>
+        <item>ಗೋವಿಂದ</item>
+        <item>ಮಂದನ</item>
+        <item>ಭೀಮ</item>
+    </array>
+    <array name="deities_v27">
+        <item>ದಸ್ತ್ರ</item>
+        <item>ಯಮ</item>
+        <item>ಅಗ್ನಿ</item>
+        <item>ಬ್ರಹ್ಮ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಈಶಾ</item>
+        <item>ಅದಿತಿ</item>
+        <item>ಜೀವ</item>
+        <item>ಅಹಿ</item>
+        <item>ಪಿತರ</item>
+        <item>ಭಾಗ</item>
+        <item>ಅರ್ಯಮ</item>
+        <item>ಸೂರ್ಯ</item>
+        <item>ತ್ವಷ್ಟ</item>
+        <item>ಮಾರುತ್</item>
+        <item>ಸಕ್ರಾಗ್ನಿ</item>
+        <item>ಮಿತ್ರ</item>
+        <item>ವಾಸವ</item>
+        <item>ರಾಕ್ಷಷ</item>
+        <item>ವರುಣ</item>
+        <item>ವಿಶ್ವದೇವ</item>
+        <item>ಗೋವಿಂದ</item>
+        <item>ವಸು</item>
+        <item>ವರುಣ</item>
+        <item>ಅಜಪ</item>
+        <item>ಅಹಿರ್ಬುಧನ್ಯ</item>
+        <item>ಪೂಷಾ</item>
+    </array>
+    <array name="deities_v3">
+        <item>ನಾರದ</item>
+        <item>ಅಗಸ್ತ್ಯ</item>
+        <item>ದೂರ್ವಾಸ</item>
+    </array>
+    <array name="deities_v30">
+        <item>ಅಗ್ನಿ</item>
+        <item>ವಾಯು</item>
+        <item>ಇಂದ್ರ</item>
+        <item>ಕುಬೇರ</item>
+        <item>ವರುಣ</item>
+    </array>
+    <array name="deities_v4">
+        <item>ಸನಕ</item>
+        <item>ಸನಂದ</item>
+        <item>ಸನತ್ಕುಮಾರ</item>
+        <item>ಸನಾತನ</item>
+    </array>
+    <array name="deities_v40">
+        <item>ವಿಷ್ಣು</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಮರೀಚಿ</item>
+        <item>ತ್ವಷ್ಟ</item>
+        <item>ಧಾತಾ</item>
+        <item>ಶಿವ</item>
+        <item>ರವಿ</item>
+        <item>ಯಮ</item>
+        <item>ಯಕ್ಷ</item>
+        <item>ಗಂಧರ್ವ</item>
+        <item>ಕಾಲ</item>
+        <item>ವರುಣ</item>
+    </array>
+    <array name="deities_v45">
+        <item>ಬ್ರಹ್ಮ</item>
+        <item>ಶಿವ</item>
+        <item>ವಿಷ್ಣು</item>
+    </array>
+    <array name="deities_v7">
+        <item>ಕ್ಷಾರ</item>
+        <item>ಕ್ಷೀರ</item>
+        <item>ದಶಿ</item>
+        <item>ಗ್ರಿಥ</item>
+        <item>ಇಕ್ಷು ರಸ</item>
+        <item>ಮಧ್ಯ</item>
+        <item>ಶುದ್ಧ ಜಲ</item>
+    </array>
+    <array name="deities_v9">
+        <item>ದೇವ</item>
+        <item>ನರ</item>
+        <item>ರಾಕ್ಷಷ</item>
+    </array>
+    <array name="divPurpose">
+        <item>General</item>
+        <item>ಸಂಪತ್ತು</item>
+        <item>ಒಡಹುಟ್ಟಿದವರು</item>
+        <item>ಅದೃಷ್ಟ</item>
+        <item>ಸಂತತಿ</item>
+        <item>ಸಂಗಾತಿ, ಬಲಾಬಲ</item>
+        <item>ವೃತ್ತಿ</item>
+        <item>ಪೋಷಕರು</item>
+        <item>ಸುಖ</item>
+        <item>ಆಧ್ಯಾತ್ಮಿಕತೆ</item>
+        <item>ಶಿಕ್ಷಣ</item>
+        <item>ಬಲಾಬಲ</item>
+        <item>ದುಷ್ಟ</item>
+        <item>ಮಾತೃಪ್ರಧಾನ</item>
+        <item>ಪ್ರೀತುಪ್ರದಾನ</item>
+        <item>ಪೂರ್ವಜನ್ಮ ಕರ್ಮಾ</item>
+        <item>ಅಧಿಕಾರ</item>
+        <item>ಆರೋಗ್ಯ</item>
+        <item>ಆಯುಷ್ಯ</item>
+        <item>ಲಾಭ, ನಾಶ</item>
+        <item>ಗುಪ್ತ ಅದೃಷ್ಟ</item>
+        <item>ಮುಂದಿನ ಜನ್ಮ</item>
+        <item>ಗುಪ್ತ ನಷ್ಟಗಳು</item>
+    </array>
+    <array name="divisions">
+        <item>ವರ್ಗ-1 ರಾಶಿ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-2 ಹೋರ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-3 ದ್ರೇಕ್ಕಾಣ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-4 ಚತುರ್ಥಾಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-7 ಸಪ್ತಾಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-9 ನವಾಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-10 ದಶಾಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-12 ದ್ವಾದಶಾಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-16 ಷೋಡಶಾಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-20 ವಿಂಶಾಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-24 ಸಿದ್ದಾಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-27 ನಕ್ಷತ್ರಾಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-30 ತ್ತ್ರಿಂಶಾಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-40 ಖವೇದಾಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-45 ಅಕ್ಷವೇದಾಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-60 ಷಷ್ಠಾಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-5 ಪಂಚಮಾಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-6 ಷಷ್ಠಾಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-8 ಅಷ್ಠಮಾಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-11 ರುದ್ರಂಶ ಕುಂಡಲಿ</item>
+        <item>ವರ್ಗ-81 ನವನವಾಂಶ</item>
+        <item>ವರ್ಗ-108 ನವದ್ವಾದಶಂಶ</item>
+        <item>ವರ್ಗ-144 ದ್ವಾದಶದ್ವಾದಶಂಶೆ</item>
+    </array>
+    <array name="extendedplanets">
+        <item>ಮಾಂದಿ</item>
+    </array>
+    <array name="gana">
+        <item>ದೇವ</item>
+        <item>ಮನುಷ್ಯ</item>
+        <item>ರಾಕ್ಷಷ</item>
+    </array>
+    <array name="gothra">
+        <item>ಕಾಶ್ಯಪ</item>
+        <item>ವಾಸಿಷ್ಠ</item>
+        <item>ಭಾರದ್ವಾಜ</item>
+        <item>ಅತ್ರಿ</item>
+        <item>ಕೌಶಿಕ</item>
+        <item>ಶಂಕಪಿಂಗಲಕಾಂಶ</item>
+        <item>ವತ್ಸ</item>
+    </array>
+    <array name="grahaSamaya">
+        <item>ಸ್ನಾನ</item>
+        <item>ವಸ್ತ್ರಧಾರಣ</item>
+        <item>ತಿಲಕ</item>
+        <item>ಜಪ</item>
+        <item>ಶಿವ ಪೂಜೆ</item>
+        <item>ಹೋಮ</item>
+        <item>ಜಯ</item>
+        <item>ವಿಪ್ರರಾಧನೆ</item>
+        <item>ನಮಸ್ಕಾರ</item>
+        <item>ಗಿರಿ ಪ್ರದಕ್ಷಿಣೆ</item>
+        <item>ವೈಶ್ವದೇವ</item>
+        <item>ಅತಿಥಿ ಪೂಜೆ</item>
+        <item>ಭೋಜನ</item>
+        <item>ವಿದ್ಯಾ ಪ್ರಸಂಗ</item>
+        <item>ಅಹಂಕಾರ</item>
+        <item>ತಾಂಬೂಲ</item>
+        <item>ರಾಜವಿಲಾಸ</item>
+        <item>ಕಿರೀಟ ಧಾರಣೆ</item>
+        <item>ಜಲಪಾನ</item>
+        <item>ಆಲಸ್ಯ</item>
+        <item>ನಿದ್ರಾ</item>
+        <item>ಮದ್ಯಪಾನ</item>
+        <item>ಗಂಧಲೇಪನ</item>
+        <item>ಧನಾರ್ಜನೆ</item>
+        <item>ಕೀರ್ತಿ</item>
+        <item>ಗಾಢ ನಿದ್ರೆ</item>
+        <item>ರತ್ನ ಪರೀಕ್ಷೆ</item>
+    </array>
+    <array name="grahaShadbala">
+        <item>ಸ್ಥಾನ ಬಲ</item>
+        <item>ಉಚ್ಚ</item>
+        <item>ಸಪ್ತವರ್ಗಜಾ</item>
+        <item>ಓಜಾ-ಯುಗ್ಮ</item>
+        <item>ಕೇಂದ್ರ</item>
+        <item>ದ್ರೇಕ್ಕಾಣ</item>
+        <item>ಕಾಲ ಬಲ</item>
+        <item>ನತೋನ್ನತ</item>
+        <item>ಪಕ್ಷ</item>
+        <item>ತ್ರಿಭಾಗ</item>
+        <item>ಅಬ್ದ/ವರ್ಷ</item>
+        <item>ಮಾಸ</item>
+        <item>ವಾರ</item>
+        <item>ಹೋರ</item>
+        <item>ಅಯನ</item>
+        <item>ಯುದ್ಧ</item>
+        <item>ದಿಗ್ಬಲ</item>
+        <item>ಚೇಷ್ಠ ಬಲ</item>
+        <item>ದ್ರಿಕ್ ಬಲ</item>
+        <item>ರವಿ ದೃಷ್ಠಿ</item>
+        <item>ಚಂದ್ರ ದೃಷ್ಠಿ</item>
+        <item>ಕುಜ ದೃಷ್ಠಿ</item>
+        <item>ಬುಧ ದೃಷ್ಠಿ</item>
+        <item>ಗುರು ದೃಷ್ಠಿ</item>
+        <item>ಶುಕ್ರ ದೃಷ್ಠಿ</item>
+        <item>ಶನಿ ದೃಷ್ಠಿ</item>
+        <item>ನೈಸರ್ಗಿಕ ಬಲ</item>
+        <item>ಒಟ್ಟು ಬಲ</item>
+        <item>ಕನಿಷ್ಠ ಬಲ</item>
+        <item>ಬಲ ಪ್ರಮಾಣ</item>
+    </array>
+    <array name="gunatatva">
+        <item>ಸಾತ್ವಿಕ</item>
+        <item>ರಾಜಸಿಕ</item>
+        <item>ತಾಮಸಿಕ</item>
+    </array>
+    <array name="house1">
+        <item>ಉತ್ತಮ ಆರೋಗ್ಯ</item>
+        <item>1 5,11</item>
+        <item>ಅನಾರೋಗ್ಯದ ಜೀವನ</item>
+        <item>1 6,8,12</item>
+        <item>ವಾತ್ಸಲ್ಯ ಮತ್ತು ಬಾಂಧವ್ಯದ ಜೀವನ</item>
+        <item>1 3,5,7,9,11</item>
+        <item>ವಾತ್ಸಲ್ಯ ಮತ್ತು ಬಾಂಧವ್ಯ ರಹಿತ ಜೀವನ</item>
+        <item>12,4,6,8,10,12</item>
+        <item>ನಂಬಿಕೆ ಮತ್ತು ವಿಶ್ವಾಸದ ಜೀವನ</item>
+        <item>1 5,9</item>
+        <item>ನಂಬಿಕೆ ಮತ್ತು ವಿಶ್ವಾಸ ರಹಿತ ಜೀವನ</item>
+        <item>1 8,12</item>
+        <item>ಪ್ರಸಿದ್ಧ ವ್ಯಕ್ತಿಯಾಗಿ ಸ್ಥಾನಮಾನದ ಜೀವನ</item>
+        <item>1 3,6,10</item>
+        <item>ಪ್ರಸಿದ್ಧ ವ್ಯಕ್ತಿಯ ಸ್ಥಾನಮಾನವನ್ನು ಕಳೆದುಕೊಳ್ಳುವ ಬಗ್ಗೆ</item>
+        <item>1 5,8,10</item>
+        <item>ಸಾಹಸ ಮತ್ತು ಧೈರ್ಯವಂತ ವ್ಯಕ್ತಿತ್ವ</item>
+        <item>1 3,6</item>
+        <item>ಹೇಡಿಯಂತಹ ವ್ಯಕ್ತಿತ್ವ</item>
+        <item>1 3,8</item>
+        <item>ಯಾವಾಗಲೂ ಜಗಳವಾಡುವ ಪ್ರವೃತ್ತಿ</item>
+        <item>1,2,8</item>
+        <item>ಯಾವಾಗಲೂ ಶಾಂತಿಯನ್ನು ಸೃಷ್ಟಿಸುವ ಪ್ರವೃತ್ತಿ</item>
+        <item>1 3,7</item>
+        <item>ಮಾದಕ ವ್ಯಸನ, ಮದ್ಯ, ಮಹಿಳೆಯರ ಚಟ</item>
+        <item>1 5,7 ಶುಕ್ರ, ಮಂಗಳ</item>
+        <item>ಯಾವುದೇ ಚಟವಿಲ್ಲದಿರುವುದು</item>
+        <item>1, 4,6 ಶನಿ, ಕೇತು</item>
+        <item>ಹೆಂಗಸರ ಬೆನ್ನಟ್ಟುವುದು</item>
+        <item>1 5,7,9,11 ಶುಕ್ರ, ಮಂಗಳ</item>
+        <item>ಲೈಂಗಿಕ ಸಂಬಂಧಗಳ ಬಗ್ಗೆ ಆಸಕ್ತಿ ಇಲ್ಲದಿರುವುದು</item>
+        <item>1,4,6,8,10 ಶನಿ, ಕೇತು</item>
+        <item>ಇತರರೊಂದಿಗೆ ಹೊಂದಾಣಿಕೆ (ಒಪ್ಪಂದ, ಏಕತೆ)</item>
+        <item>1, 7,11 1</item>
+        <item>ಇತರರೊಂದಿಗೆ ಸಾಮರಸ್ಯ, ಏಕತೆ, ಇಷ್ಟವಿಲ್ಲದಿರುವುದು</item>
+        <item>1,6,10</item>
+        <item>ದೀರ್ಘಾಯುಷ್ಯ - ಅಲ್ಪಾವಧಿ</item>
+        <item>1,3,8</item>
+        <item>ದೀರ್ಘಾಯುಷ್ಯ - ಮಧ್ಯಮ ಅವಧಿ</item>
+        <item>1 2,7</item>
+        <item>ದೀರ್ಘಾಯುಷ್ಯ – ದೀರ್ಘಾವದಿ</item>
+        <item>1 5,9</item>
+        <item>ವಾಸಿಸುವ ಸ್ಥಳದಿಂದ ಓಡಿಹೋಗುವ ಮನೋಭಾವ</item>
+        <item>1 8,12</item>
+        <item>ಒಬ್ಬರ ಸ್ವಂತ ನಿವಾಸದ ಹೊರಗೆ ವಾಸಿಸುವುದು</item>
+        <item>1 3,9</item>
+        <item>ಉನ್ನತ ಶಿಕ್ಷಣ ಪಡೆದ ವ್ಯಕ್ತಿ</item>
+        <item>1 4,9,11</item>
+        <item>ಶಿಕ್ಷಣದ ಬಗ್ಗೆ ವಿಮುಖತೆ (ಅನಕ್ಷರಸ್ಥ ವ್ಯಕ್ತಿ)</item>
+        <item>1 3,8</item>
+        <item>ಸಂಶೋಧನಾ ಕ್ಷೇತ್ರದಲ್ಲಿ ವಿದ್ವಾಂಸ ಮತ್ತು ಅಧಿಕಾರ</item>
+        <item>1 9,12</item>
+        <item>ಸಂಶೋಧನೆ ಮಾಡುವ ಯಾವುದೇ ಸಾಮರ್ಥ್ಯವನ್ನು ಹೊಂದಿಲ್ಲದಿರುವುದು</item>
+        <item>1 8,11</item>
+        <item>ಅವಿಭಕ್ತ ಕುಟುಂಬದಲ್ಲಿ ವಾಸಿಸುವ ವ್ಯಕ್ತಿ</item>
+        <item>1 4,10</item>
+        <item>ಒಬ್ಬಂಟಿಯಾಗಿ ವಾಸಿಸುವ ವ್ಯಕ್ತಿ</item>
+        <item>1 3,9</item>
+        <item>ಇತರರೊಂದಿಗೆ ಅವಲಂಬಿತರಾಗಿ ಬದುಕುವ ವ್ಯಕ್ತಿ</item>
+        <item>1 7</item>
+        <item>ಸ್ವತಂತ್ರವಾಗಿ ಜೀವನ ಮುನ್ನಡೆಸುವ ವ್ಯಕ್ತಿ</item>
+        <item>1 6</item>
+        <item>ದೇಹವನ್ನು ಯಾವುದಕ್ಕೂ ಒಗ್ಗಿಕೊಳ್ಳುವ / ಹೊಂದಿಕೊಳ್ಳುವ ಸಾಮರ್ಥ್ಯ</item>
+        <item>1 2,11</item>
+        <item>ದೇಹ ಯಾವುದಕ್ಕೂ ಹೊಂದಿಕೊಳ್ಳದ ವ್ಯಕ್ತಿ</item>
+        <item>1 2,8,12</item>
+        <item>ದೇಹದ ಭಾಗಗಳ ಸುಗಮ ಕಾರ್ಯನಿರ್ವಹಣೆ</item>
+        <item>1,5,11</item>
+    </array>
+    <array name="house10">
+        <item>ಶ್ರೇಣಿ ಮತ್ತು ಸ್ಥಾನದೊಂದಿಗೆ ಉದ್ಯೋಗ/ಸೇವೆ</item>
+        <item>10 1,6</item>
+        <item>ಯಾವುದೇ ಶ್ರೇಣಿ ಮತ್ತು ಸ್ಥಾನವಿಲ್ಲದೆ ಉದ್ಯೋಗ/ಸೇವೆ</item>
+        <item>10 5</item>
+        <item>ಶಾಶ್ವತ ಕೆಲಸ / ಸೇವೆ</item>
+        <item>10 2,6</item>
+        <item>ತಾತ್ಕಾಲಿಕ ಕೆಲಸ / ಸೇವೆ</item>
+        <item>10 5,8</item>
+        <item>ದೈನಂದಿನ ವೇತನದ ಆಧಾರದ ಮೇಲೆ ಕೆಲಸ/ಸೇವೆ</item>
+        <item>10 4,6</item>
+        <item>ಅಪಾರ ಆದಾಯದೊಂದಿಗೆ ವೃತ್ತಿ/ಸೇವೆ</item>
+        <item>10 2, 11</item>
+        <item>ಲಂಚ/ಭ್ರಷ್ಟಾಚಾರವನ್ನು ಸ್ವೀಕರಿಸಲು ಉದ್ಯೋಗ/ಸೇವೆ ಒಲವು</item>
+        <item>10 2,8</item>
+        <item>ಉತ್ಪಾದನೆ ಆಧಾರಿತ ವ್ಯಾಪಾರ ವೃತ್ತಿ/ಸೇವೆ</item>
+        <item>10 4, 10</item>
+        <item>ಇತರರೊಂದಿಗೆ ಜಂಟಿ ವ್ಯಾಪಾರ ಉದ್ಯಮ</item>
+        <item>10 7,4</item>
+        <item>ನಿರುದ್ಯೋಗಿಗಳು/ಯಾವುದೇ ಸೇವೆಯನ್ನು ಪಡೆಯಲು ಸಾಧ್ಯವಾಗದಿರುವುದು</item>
+        <item>10 5,9</item>
+        <item>ಬಹು ಸೇವೆ/ಉದ್ಯೋಗ ಚಟುವಟಿಕೆಗಳು</item>
+        <item>10 12, 2</item>
+        <item>ಆಗಾಗ್ಗೆ ಸ್ಥಳಾಂತರಗಳು / ವರ್ಗಾವಣೆಗಳೊಂದಿಗೆ ಕೆಲಸ</item>
+        <item>10 3, 12</item>
+        <item>ವೃತ್ತಿ/ಸೇವೆಯ ಮೂಲಕ ತೊಂದರೆ</item>
+        <item>10 5</item>
+        <item>ವ್ಯಾಪಾರ ಘಟಕಗಳ ಆಗಾಗ್ಗೆ ಸ್ಥಗಿತ</item>
+        <item>10 9</item>
+        <item>ವ್ಯಾಪಾರ/ಸೇವೆಯಲ್ಲಿ ಎಂದೆಂದಿಗೂ ನಿರಂತರ ಬೆಳವಣಿಗೆ</item>
+        <item>10 2,6</item>
+        <item>ವ್ಯಾಪಾರ/ವೃತ್ತಿಯಲ್ಲಿ ಬೆಳವಣಿಗೆ ಇಲ್ಲ (ನಿಶ್ಚಲತೆ)</item>
+        <item>10 8</item>
+        <item>ದೊಡ್ಡ ವ್ಯಾಪಾರ ಘಟಕಗಳು/ಕೈಗಾರಿಕೆಗಳ ಮೂಲಕ ತೊಂದರೆ</item>
+        <item>10 8, 12</item>
+        <item>ವ್ಯಾಪಾರದಲ್ಲಿ ಸ್ಪರ್ಧೆಗಳು</item>
+        <item>10 4,7</item>
+        <item>ವ್ಯಾಪಾರ ಸ್ಥಗಿತ</item>
+        <item>10 1,7</item>
+        <item>ವ್ಯಾವಹಾರಿಕ ಘಟಕ/ಉದ್ಯಮದ ಅಡಚಣೆ/ವಶಪಡಿಸಿಕೊಳ್ಳುವಿಕೆ</item>
+        <item>10 3,5,8,12</item>
+        <item>ಅಕ್ರಮ ವ್ಯಾಪಾರ ಚಟುವಟಿಕೆ</item>
+        <item>10 8,12</item>
+        <item>ಮೋಸದ ವ್ಯಾಪಾರ (ಗ್ರಾಹಕರನ್ನು ಮೋಸಗೊಳಿಸುವ ಉದ್ದೇಶ)</item>
+        <item>10 8</item>
+        <item>ಹೋರ್ಡರ್ ಆಗಿ ವ್ಯಾಪಾರ ಮಾಡುವುದು (ವಸ್ತುಗಳನ್ನು ಸಂಗ್ರಹಿಸುವ ಮತ್ತು ಅಕ್ರಮವಾಗಿ ಅವುಗಳನ್ನು ಮರೆಮಾಡುವ ವ್ಯಕ್ತಿ)</item>
+        <item>10 4, 12</item>
+        <item>ಒಬ್ಬರ ಆಪ್ತ ಸಹಾಯಕನ ಸಲುವಾಗಿ ಒಬ್ಬರ ಹೆಸರಿನ ಮೇಲೆ ವ್ಯಾಪಾರ ಮಾಡುವುದು</item>
+        <item>10 7, 12</item>
+        <item>ವೇಶ್ಯಾಗೃಹವನ್ನು ನಡೆಸಲು (ವೇಶ್ಯಾವಾಟಿಕೆ)</item>
+        <item>10 2,5,9</item>
+        <item>ಸಂಯೋಜಕರು / ಮೇಸನ್ ಮೇಲ್ವಿಚಾರಕರು</item>
+        <item>10 3,7</item>
+        <item>ವ್ಯಾಪಾರ ಹೂಡಿಕೆದಾರರು / ಬಂಡವಾಳಶಾಹಿಗಳು</item>
+        <item>10 2, 12</item>
+        <item>ಅಕೌಂಟೆಂಟ್ ಮತ್ತು ಲೆಕ್ಕಪರಿಶೋಧಕರು</item>
+        <item>10 6, 12</item>
+        <item>ಕ್ಯಾಷಿಯರ್ (ಕೋಶಾಧಿಕಾರಿ )</item>
+        <item>10 2,8</item>
+        <item>ವೈದ್ಯರು</item>
+        <item>10 1,6</item>
+        <item>ಶಸ್ತ್ರಚಿಕಿತ್ಸಕರು</item>
+        <item>10 6,8</item>
+        <item>ಮಹಿಳಾ ಮಧ್ಯವರ್ತಿ</item>
+        <item>10 3,5,7,9,11</item>
+    </array>
+    <array name="house11">
+        <item>ಸಂತೋಷ/ಆನಂದಭರಿತ ವ್ಯಕ್ತಿ</item>
+        <item>11 1,11</item>
+        <item>ಚುರುಕಾದ ಮನುಷ್ಯ (ಜಾಲಿ, ಹೆಚ್ಚು ಉತ್ಸಾಹಭರಿತ)</item>
+        <item>11 5,11</item>
+        <item>ಒಬ್ಬರ ಜೀವನದ ಎಲ್ಲಾ ಅಂಶಗಳಲ್ಲಿ ಯಶಸ್ವಿ ವ್ಯಕ್ತಿ</item>
+        <item>11 1,6</item>
+        <item>ಜೀವನದ ಎಲ್ಲಾ ವಿಭಾಗಗಳಲ್ಲಿ ಉತ್ತಮ ಸ್ಪರ್ಧಿ</item>
+        <item>11 8,12</item>
+        <item>ಅತೃಪ್ತ ಮನುಷ್ಯ</item>
+        <item>11 4,10</item>
+        <item>ಸ್ನೇಹಿತರ ಮೂಲಕ ದುಃಖಗಳು</item>
+        <item>11 3,8</item>
+        <item>ಸ್ನೇಹಿತರ ಮೂಲಕ ಸಂತಸದ ಕ್ಷಣಗಳು</item>
+        <item>11 3,5</item>
+        <item>ಸೊಸೆ, ಅಳಿಯನ ಮೂಲಕ ತೊಂದರೆಗಳು</item>
+        <item>11 4, 10</item>
+        <item>ಅಳಿಯ/ಸೊಸೆಯ ಮೂಲಕ ಸಂತೋಷ</item>
+        <item>11 3,9</item>
+        <item>ಒಕ್ಕೂಟಗಳ ನಡುವೆ ಒಪ್ಪಂದ / ಏಕೀಕರಣ</item>
+        <item>11 3,5,9</item>
+        <item>ಒಕ್ಕೂಟಗಳ ನಡುವೆ ವಿಸರ್ಜನೆಗಳು / ವಿಘಟನೆ</item>
+        <item>11 4,8,10</item>
+        <item>ಸ್ವಯಂ ಆಸೆಗಳಲ್ಲಿ / ಒಬ್ಬರ ನಿರೀಕ್ಷೆಯಲ್ಲಿ ಯಶಸ್ವಿಯಾಗಿದ್ದಾರೆ</item>
+        <item>11 3,6</item>
+        <item>ಸ್ವಯಂ ಆಸೆ/ಒಬ್ಬರ ನಿರೀಕ್ಷೆಯಲ್ಲಿ ವಿಫಲತೆ</item>
+        <item>11 5,8</item>
+        <item>ವಿಟಮಿನ್ ಕೊರತೆಯಿಂದ ಬಳಲುವುದು (ಒಂದು ರೀತಿಯ ರೋಗ)</item>
+        <item>11 6</item>
+        <item>ವಿಟಮಿನ್ ಕೊರತೆಯಿಂದ ಚೇತರಿಸಿಕೊಳ್ಳುವುದು (ಒಂದು ರೀತಿಯ ರೋಗ)</item>
+        <item>11, 5, 10</item>
+        <item>ಈ ಹಿಂದೆ ಯಾರಿಗೆ ತನ್ನ ಪ್ರೀತಿಯನ್ನು ತೋರಿಸಿದ್ದಾರೋ ಅವರೊಂದಿಗಿನ ಪ್ರೀತಿ</item>
+        <item>11 3,5</item>
+        <item>ಈ ಹಿಂದೆ ಯಾರಿಗೆ ತನ್ನ ಪ್ರೀತಿಯನ್ನು ತೋರಿಸಿದ್ದಾರೋ ಅವರೊಂದಿಗಿನ ಪ್ರೀತಿಯಲ್ಲಿ ನಿರಾಕರಣೆ</item>
+        <item>11 4, 10</item>
+        <item>ಒಬ್ಬರ ಇಚ್ಛೆಯಂತೆ ತೃಪ್ತಿಕರ ಮಗುವಿನ ಜನನ</item>
+        <item>11 1,5</item>
+        <item>ಒಬ್ಬರ ಇಚ್ಛೆಗೆ ವಿರುದ್ಧವಾಗಿ ಅತೃಪ್ತಿಕರ ಮಗುವಿನ ಜನನ</item>
+        <item>11 4,10</item>
+        <item>ಆಸಕ್ತಿ/ಮೆಚ್ಚಿನ ಕಲೆ(ಗಳ) ಮೇಲೆ ಬುದ್ಧಿವಂತಿಕೆಯನ್ನು ಪಡೆಯಲು)</item>
+        <item>11 5,9</item>
+        <item>ಯಾವುದೇ ರೀತಿಯ / ಪ್ರಕಾರದ ಕಲೆಯ ಕಲಿಕೆಯಲ್ಲಿ ಜ್ಞಾನವಿಲ್ಲದಿರುವುದು</item>
+        <item>11 4,8</item>
+        <item>ಸ್ವಂತ ಇಚ್ಛೆಯಂತೆ ಕೆಲಸ / ಸೇವೆಯ ಫಲಪ್ರದತೆ</item>
+        <item>11 2,6</item>
+        <item>ಬಯಸಿದ ಉದ್ಯೋಗಕ್ಕೆ ಅವಕಾಶ ಸಿಗುತ್ತಿಲ್ಲ</item>
+        <item>11 5,9</item>
+        <item>ಸ್ವಂತ ಇಚ್ಛೆ/ಇಷ್ಟದಂತೆ ಯಾರೊಂದಿಗಾದರೂ ಮದುವೆ</item>
+        <item>11 5,7</item>
+        <item>ಸ್ವಂತ ಇಚ್ಛೆಯಂತೆ ಯಾರೊಂದಿಗಾದರೂ ಮದುವೆಯಾಗಲು ಸಾಧ್ಯವಾಗದಿರುವುದು</item>
+        <item>11 4, 6,10</item>
+        <item>ಸ್ವಂತ ಇಚ್ಛೆ / ಆಸೆಯಂತೆ ವ್ಯಾಪಾರ ಪಾಲುದಾರರನ್ನು ಪಡೆಯುವುದು</item>
+        <item>11 4,7,10</item>
+        <item>ಅತೃಪ್ತಿಕರ ವ್ಯಾಪಾರ ಪಾಲುದಾರ</item>
+        <item>11 5,8,12</item>
+        <item>ಒಬ್ಬರ ಸ್ವಂತ ಇಚ್ಛೆ/ಇಷ್ಟದ ವ್ಯಕ್ತಿಯೊಂದಿಗೆ ಬಾಂಧವ್ಯ</item>
+        <item>11 3,7</item>
+        <item>ಇಷ್ಟಪಡದ ವ್ಯಕ್ತಿಯೊಂದಿಗೆ ಬಾಂಧವ್ಯ</item>
+        <item>11 6, 10</item>
+        <item>ತೃಪ್ತಿಕರ ಘಟನೆಗಳಲ್ಲಿ ಒಬ್ಬರಿಗೆ ಅನುಕೂಲಕರ ಪರಿಸ್ಥಿತಿ</item>
+        <item>11 5</item>
+        <item>ತೃಪ್ತಿಕರ ಘಟನೆಗಳಲ್ಲಿ ಒಬ್ಬರಿಗೆ ಪ್ರತಿಕೂಲ ಪರಿಸ್ಥಿತಿ</item>
+        <item>11 6,8</item>
+        <item>ಒಬ್ಬರ ಸ್ವಂತ ಆಸೆಗಳನ್ನು ಈಡೇರಿಸಲು ಸಾಧ್ಯವಾಗದಿರುವುದು</item>
+        <item>11 8, 12</item>
+        <item>ಒಬ್ಬರ ಸ್ವಂತ ಇಚ್ಛೆಯ ವ್ಯಕ್ತಿಯೊಂದಿಗೆ ಅಕ್ರಮ ಸಂಬಂಧಗಳು</item>
+        <item>11 5,9</item>
+        <item>ಅಕ್ರಮ ವ್ಯವಹಾರಗಳಿಂದ ತೊಂದರೆಗಳು</item>
+        <item>11 4,8</item>
+        <item>ಒಬ್ಬರ ಇಚ್ಛೆಯಂತೆ ಪ್ರತಿಷ್ಠಿತ ಹುದ್ದೆಯನ್ನು ಪಡೆಯಲು</item>
+        <item>11 1,9</item>
+        <item>ಒಬ್ಬರ ಪ್ರತಿಷ್ಠಿತ ಹುದ್ದೆಯಿಂದ ವಶಪಡಿಸಿಕೊಳ್ಳುವುದು/ಕಳೆದುಕೊಳ್ಳುವುದು</item>
+        <item>11 4,8</item>
+        <item>ಒಬ್ಬರ ಇಚ್ಛೆಯ ಪ್ರಕಾರ ಸ್ಥಿತಿ ಶ್ರೇಣಿ ಮತ್ತು ಕೇಡರ್ ನ್ನು ತಲುಪಲು</item>
+        <item>11 1, 10</item>
+        <item>ಒಬ್ಬರ ಸ್ಥಿತಿ, ಶ್ರೇಣಿ ಮತ್ತು ಕೇಡರ್‌ನಿಂದ ಕಳೆದುಕೊಳ್ಳುವುದು</item>
+        <item>11 5,9</item>
+        <item>ಸ್ವಾಭಿಮಾನದ ಜೊತೆಗೆ ಒಬ್ಬರ ಸ್ಥಿತಿ, ಶ್ರೇಣಿ ಮತ್ತು ಕೇಡರ್‌ನಿಂದ ಕಳೆದುಕೊಳ್ಳುವುದು</item>
+        <item>11 5,8</item>
+        <item>ಒಬ್ಬರ ಸ್ವಂತ ಆಸೆಯನ್ನು ಪೂರೈಸಲು</item>
+        <item>11, 1, 11</item>
+        <item>ಒಬ್ಬರ ಸ್ವಯಂ ಬಯಕೆಯಿಂದಾಗಿ ಹತಾಶೆ</item>
+        <item>11 1,8</item>
+        <item>ದುರಾಸೆಯೊಂದಿಗೆ ಕೊನೆಗೊಳ್ಳುವ ಬಯಕೆಯನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಿಕೊಳ್ಳುವುದು</item>
+        <item>11 2, 12</item>
+        <item>ದುರಾಸೆಯಿಂದ ತೊಂದರೆಗಳು/ನಷ್ಟಗಳು ಉಂಟಾಗುವುದು</item>
+        <item>11 8, 12</item>
+    </array>
+    <array name="house12">
+        <item>ಗುಪ್ತ ಮನೋಭಾವದ ಮನುಷ್ಯ</item>
+        <item>12 1, 11</item>
+        <item>ಗುಪ್ತ ಮನೋಭಾವದಿಂದ ತೊಂದರೆಗಳು</item>
+        <item>12 1,8</item>
+        <item>ಹೂಡಿಕೆಯ ಮೂಲಕ ಲಾಭ</item>
+        <item>12, 2</item>
+        <item>ಹೂಡಿಕೆಯ ಮೂಲಕ ತೊಂದರೆಗಳು</item>
+        <item>12, 7</item>
+        <item>ರಹಸ್ಯ ಸಂವಹನಗಳು / ಸಂಪರ್ಕಗಳು</item>
+        <item>12, 3,9</item>
+        <item>ರಹಸ್ಯ ಸಂವಹನಗಳು, ಸಂಪರ್ಕಗಳ ಮೂಲಕ ತೊಂದರೆಗಳು</item>
+        <item>12, 3,8</item>
+        <item>ರಹಸ್ಯ ಯೋಜನೆಯಲ್ಲಿ ಯಶಸ್ಸು</item>
+        <item>12, 4, 10</item>
+        <item>ರಹಸ್ಯ ಯೋಜನೆಯಲ್ಲಿ ತೊಂದರೆ</item>
+        <item>12,4,7</item>
+        <item>ಬೇನಾಮಿ ಆಸ್ತಿ</item>
+        <item>12, 4,6</item>
+        <item>ಬೇನಾಮಿ ಆಸ್ತಿಯಲ್ಲಿ ತೊಂದರೆ</item>
+        <item>12, 4, 7</item>
+        <item>ರಹಸ್ಯ ಪ್ರೇಮ ವ್ಯವಹಾರಗಳು</item>
+        <item>12, 5, 11</item>
+        <item>ರಹಸ್ಯ ಪ್ರೇಮ ವ್ಯವಹಾರಗಳಿಂದ ತೊಂದರೆ</item>
+        <item>12,4,7</item>
+        <item>ರಹಸ್ಯ ಹೆರಿಗೆ (ಮಗುವಿನ ಜನನ)</item>
+        <item>12, 3, 5</item>
+        <item>ರಹಸ್ಯ ಗರ್ಭಪಾತಕ್ಕೆ ಒಳಗಾಗಲು</item>
+        <item>12, 3, 10</item>
+        <item>ರಹಸ್ಯ ರೋಗಗಳು</item>
+        <item>12, 1, 6</item>
+        <item>ರಹಸ್ಯ ರೋಗಗಳಿಂದ ಚೇತರಿಸಿಕೊಳ್ಳಲು</item>
+        <item>12, 5, 11</item>
+        <item>ರಹಸ್ಯ ಸಾಲ ಪಡೆಯಲು</item>
+        <item>12, 6, 2</item>
+        <item>ರಹಸ್ಯ ಸಾಲದಲ್ಲಿ ಅಡೆತಡೆಗಳು</item>
+        <item>12,7,8</item>
+        <item>ರಹಸ್ಯ ಸಾಲದ ಪರಿಹಾರ / ಮರುಪಾವತಿ ಮಾಡಲು</item>
+        <item>12, 5, 11</item>
+        <item>ರಹಸ್ಯ ಕೆಲಸಗಳು / ಕಾರ್ಯಗಳನ್ನು ಸ್ಥಾಪಿಸಲು</item>
+        <item>12,6, 10</item>
+        <item>ರಹಸ್ಯ ಕಾರ್ಯಗಳ ಅಲಭ್ಯತೆ</item>
+        <item>12, 5,9</item>
+        <item>ರಹಸ್ಯ ಮದುವೆಗಾಗಿ</item>
+        <item>12, 5, 7</item>
+        <item>ರಹಸ್ಯ ವಿವಾಹದಲ್ಲಿ ತೊಂದರೆಗಳು</item>
+        <item>12, 4, 6</item>
+        <item>ರಹಸ್ಯ ಏಜೆಂಟ್ / ಸ್ಪೈ</item>
+        <item>12, 1, 7</item>
+        <item>ರಹಸ್ಯ ಏಜೆಂಟ್ ಅನ್ನು ತನ್ನಿಂದ ಬೇರ್ಪಡಿಸುವುದು</item>
+        <item>12,1,6</item>
+        <item>ಯಾರೋ ರಹಸ್ಯವಾಗಿ ಬೆದರಿಕೆ ಹಾಕುತ್ತಿರುವುದು</item>
+        <item>12,7</item>
+        <item>ಒಬ್ಬರ ರಹಸ್ಯ ಕಾರ್ಯವನ್ನು ಬಾಹ್ಯವಾಗಿ ಬಹಿರಂಗಪಡಿಸಲು</item>
+        <item>12, 7, 8</item>
+        <item>ಒಬ್ಬರ ರಹಸ್ಯವನ್ನು ಸೆರೆಹಿಡಿಯಲು / ಕದಿಯಲು</item>
+        <item>12, 3, 8</item>
+        <item>ರಹಸ್ಯಗಳಿಂದ ಅಪಾಯ</item>
+        <item>12, 1,8</item>
+        <item>ರಹಸ್ಯ ಲೂಟಿ</item>
+        <item>12, 2, 8</item>
+        <item>ರಹಸ್ಯ ಅಕ್ರಮ ಸಂಬಂಧಗಳು</item>
+        <item>12,5,9</item>
+        <item>ರಹಸ್ಯ ಅಕ್ರಮ ಸಂಬಂಧಗಳ ಮೂಲಕ ತೊಂದರೆಗಳು</item>
+        <item>12,4,7</item>
+        <item>ವಿದೇಶದಲ್ಲಿ ನೆಲೆಸಲು</item>
+        <item>12,3,9</item>
+        <item>ತಾಯ್ನಾಡಿಗೆ / ವಿದೇಶದಿಂದ ಹಿಂತಿರುಗುವುದು</item>
+        <item>12,2, 8</item>
+        <item>ಸಂಶೋಧನಾ ಅಧ್ಯಯನವನ್ನು ಸಾಧಿಸಲು</item>
+        <item>12,9</item>
+        <item>ಸಂಶೋಧನಾ ಅಧ್ಯಯನದಲ್ಲಿ ಅಡೆತಡೆಗಳು</item>
+        <item>12 8</item>
+        <item>ವ್ಯಾಪಾರದಲ್ಲಿ ವ್ಯಭಿಚಾರ</item>
+        <item>12,8, 10</item>
+        <item>ಕಲಬೆರಕೆ ಮಾಡುವಾಗ ಸಿಕ್ಕಿಬೀಳುವುದು</item>
+        <item>12,7,9</item>
+        <item>ರಹಸ್ಯ ವ್ಯವಹಾರ ನಡೆಸಲು</item>
+        <item>12,10</item>
+        <item>ಅಕ್ರಮವಾಗಿ ದಾಸ್ತಾನುಗಳನ್ನು ಅನಧಿಕೃತವಾಗಿ ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳುವುದು</item>
+        <item>12,4,6</item>
+        <item>ಅನಧಿಕೃತ ಅಕ್ರಮ ದಾಸ್ತಾನು ವಸ್ತುಗಳನ್ನು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳುವಲ್ಲಿ ತೊಂದರೆ</item>
+        <item>12 3,7</item>
+        <item>ರಹಸ್ಯವನ್ನು ಬೆಳಕಿಗೆ / ಸ್ಪಾಟ್‌ಲೈಟ್‌ಗೆ ತರಲು</item>
+        <item>12, 9, 11</item>
+        <item>ರಹಸ್ಯಗಳನ್ನು ರಹಸ್ಯವಾಗಿ ಉಳಿಸಿಕೊಳ್ಳಲು</item>
+        <item>12, 3, 10</item>
+        <item>ರಹಸ್ಯ ಕಾರ್ಯಗಳಿಂದ ಹೊರಬರಲು</item>
+        <item>12, 5, 11</item>
+        <item>ಒಬ್ಬರ ಕೈಯಿಂದ ಗುಪ್ತ ಲೇಖನವನ್ನು ತ್ಯಜಿಸಲು</item>
+        <item>12 3, 12</item>
+        <item>ಹೂಡಿಕೆಯಿಂದ ನಷ್ಟವನ್ನು ಅನುಭವಿಸಲು</item>
+        <item>12,8, 12</item>
+    </array>
+    <array name="house2">
+        <item>ಸ್ಥಿರವಾದ ಹಣ ಇರುವುದು</item>
+        <item>2 6, 10</item>
+        <item>ಹಣದ ಲಭ್ಯತೆ ಹೆಚ್ಚು ಕಡಿಮೆ ಆಗುವುದು (ಅಸ್ಥಿರ)</item>
+        <item>2 5,9</item>
+        <item>ಚಿನ್ನದ ಆಭರಣಗಳನ್ನು ಹೆಚ್ಚು ಖರೀದಿಸುವುದು</item>
+        <item>2 4,12</item>
+        <item>ಚಿನ್ನ ಮತ್ತು ಇತರ ಆಭರಣಗಳನ್ನು ಮಾರಾಟ ಮಾಡಲು</item>
+        <item>2 3,12</item>
+        <item>ದರೋಡೆಯಿಂದ ಚಿನ್ನಾಭರಣಗಳ ನಷ್ಟ</item>
+        <item>2 7,12</item>
+        <item>ಕೆಟ್ಟ ವಿಧಾನಗಳಿಂದ ಇತರರ ಆಭರಣಗಳನ್ನು ಲಪಟಾಯಿಸುವುದು</item>
+        <item>2 8,12</item>
+        <item>ಹಣ ಸಿಕ್ಕುಹಾಕಿಕೊಂಡಿರುವುದು/ಸ್ಥಗಿತವಾಗಿರುವುದು</item>
+        <item>2 8</item>
+        <item>ಸುರಕ್ಷತೆಗಾಗಿ ಬೇರೆಯವರ ಬಳಿ ಹಣ ಠೇವಣಿ ಇಡುವುದು</item>
+        <item>2 7</item>
+        <item>ವಹಿವಾಟಿನ ವಿನಿಮಯ, ಚೆಕ್ ಆಗುವ ಹಣ</item>
+        <item>2 3,6</item>
+        <item>ಜೂಜಿನ ಉದ್ದೇಶಗಳಿಗಾಗಿ ಅಡವಿಟ್ಟ ಹಣ</item>
+        <item>2 5,12</item>
+        <item>ಹಣದ ಬ್ಯಾಂಕಿಂಗ್ ವಹಿವಾಟುಗಳು</item>
+        <item>2 6,12</item>
+        <item>ಹಣವನ್ನು ದೇಣಿಗೆ/ಉಡುಗೊರೆಯಾಗಿ ನೀಡುವುದು</item>
+        <item>2 5,9</item>
+        <item>ಕಣ್ಣು, ಹಲ್ಲು, ಗಂಟಲಿನ ತೊಂದರೆಗಳು/ನರಳುವುದು</item>
+        <item>2 6,8,12</item>
+        <item>ಆರೋಗ್ಯಕರ ಕಣ್ಣು, ಹಲ್ಲು, ಗಂಟಲಿಗೆ</item>
+        <item>2 5,7,11</item>
+        <item>ನಿಧಿ ಮತ್ತು ಹಣದ ಹರಿವು - ನಿರ್ಬಂಧ (ಬಾಧ್ಯತೆ)</item>
+        <item>2 9</item>
+        <item>ನಿಧಿಯ ಮುಕ್ತ ಹರಿವಿಗಾಗಿ ಮತ್ತು ನಿರ್ಬಂಧದಿಂದ ಹಣದ ಹರಿವು</item>
+        <item>2 4</item>
+        <item>ಹಣವನ್ನು ಬಂಡವಾಳವಾಗಿಟ್ಟುಕೊಂಡು ವ್ಯಾಪಾರ ಆರಂಭಿಸುವುದು</item>
+        <item>2 10</item>
+        <item>ಹಣ ಹೂಡಿಕೆ ಮಾಡಿ ಪ್ರಾರಂಭವಾದ ವ್ಯಾಪಾರದಲ್ಲಿ ನಷ್ಟ</item>
+        <item>2 5,9</item>
+        <item>ಚಿನ್ನ ಮತ್ತು ಆಭರಣ ವ್ಯಾಪಾರವನ್ನು ನಡೆಸಲು</item>
+        <item>2 4,10</item>
+        <item>ಚಿನ್ನ ಮತ್ತು ಆಭರಣ ವ್ಯಾಪಾರದಲ್ಲಿ ನಷ್ಟ</item>
+        <item>2 3,5,9</item>
+        <item>ದೇಣಿಗೆ/ಉಡುಗೊರೆ/ಅಭಿನಂದನೆಗಳನ್ನು ಸ್ವೀಕರಿಸುವುದು</item>
+        <item>2 8,11</item>
+        <item>ಇತರರಿಂದ ಸಹಾಯ/ನೆರವು ಪಡೆಯಲು</item>
+        <item>2 7,11</item>
+        <item>ಸಾಲಗಾರನಿಗೆ ಹಣವನ್ನು ಹಿಂತಿರುಗಿಸಲು ಆಗದಿರುವುದು</item>
+        <item>2 5,11</item>
+        <item>ಹೆಚ್ಚುವರಿ / ಅಸಹಜ ಹಣದ ರಸೀದಿಗಳು</item>
+        <item>2 11</item>
+        <item>ಅನಗತ್ಯ ವೆಚ್ಚಗಳು</item>
+        <item>2 8,12</item>
+        <item>ಹಣ/ನಿಧಿಯನ್ನು ಹೂಡಿಕೆಯಾಗಿ ಉಳಿತಾಯ ಮಾಡುವುದು</item>
+        <item>2 12</item>
+        <item>ವಿದ್ಯಾರ್ಥಿವೇತನವನ್ನು ಪಡೆಯುವುದಕ್ಕಾಗಿ</item>
+        <item>2 4,9</item>
+        <item>ಆದಾಯ ತೆರಿಗೆ ಇಲಾಖೆಯೊಂದಿಗೆ ತೊಂದರೆಗೆ ಸಿಲುಕಲು</item>
+        <item>2 12,7</item>
+        <item>ಆದಾಯ ತೆರಿಗೆ ಇಲಾಖೆಯಿಂದ ತಪ್ಪಿಸಿಕೊಳ್ಳಲು/ಬಚಾವ್ ಆಗಲು</item>
+        <item>2 11,6</item>
+        <item>2 ನೇ ಭಾವಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ದೇಹದ ಭಾಗಗಳು ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿಯಲ್ಲಿರಲು</item>
+        <item>2 5,11</item>
+        <item>ಸಣ್ಣ ಸಾಲಗಳು</item>
+        <item>2 3,11</item>
+        <item>ಸಾಲ ಪಡೆದಿರುವುದು</item>
+        <item>2 6,11</item>
+        <item>ಲೋನ್ ಗಳು</item>
+        <item>2 6,8,11</item>
+        <item>ವಿಮೆ/ಇನ್ಸೂರೆನ್ಸ್ ಹಣ ಪಡೆಯಲು</item>
+        <item>2, 8,11 ಶನಿ</item>
+        <item>ಮನೆಗಳ ಖರೀದಿ</item>
+        <item>2 4,6,11</item>
+        <item>ಕುಟುಂಬದ ಯಾರಿಂದವಾದರೂ ಬೇರ್ಪಡುವುದು</item>
+        <item>2 3,12</item>
+        <item>ಸಂಬಂಧಿಕರ ಭೇಟಿ</item>
+        <item>2 4,11</item>
+        <item>ಸರಕು/ವಸ್ತುಗಳಿಗೆ ಖರ್ಚು</item>
+        <item>2 5,11,12</item>
+        <item>ಹೂಡಿಕೆಗಳು</item>
+        <item>2 10,12</item>
+    </array>
+    <array name="house3">
+        <item>ನಡಿಗೆಯಲ್ಲಿ ಹೊರಗೆ ಹೋಗಲು</item>
+        <item>3</item>
+        <item>ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ/ಜಾಗದಲ್ಲಿ ಉಳಿಯಲು</item>
+        <item>3 2,4</item>
+        <item>ಪ್ರಯಾಣ/ಪ್ರವಾಸಕ್ಕಾಗಿ</item>
+        <item>3 9</item>
+        <item>ಪ್ರಯಾಣದಲ್ಲಿ ಅಡಚಣೆ</item>
+        <item>3 2,8</item>
+        <item>ಪತ್ರಗಳ ಮೂಲಕ ವ್ಯವಹಾರ ನಡೆಸುವುದು</item>
+        <item>3 9</item>
+        <item>ಪತ್ರಗಳ ಮೂಲಕ ಸಂವಾದಿಸಲು ಸಾಧ್ಯವಾಗದಿರುವುದು</item>
+        <item>3 8,12</item>
+        <item>ಫೋನ್ ಮೂಲಕ ವ್ಯವಹಾರ ನಡೆಸುವುದು</item>
+        <item>3 7,9</item>
+        <item>ಫೋನ್ ಮೂಲಕ ಸಂವಾದಿಸಲು ಸಾಧ್ಯವಾಗದಿರುವುದು</item>
+        <item>3 6,8</item>
+        <item>ಕರಾರು ಪತ್ರ/ಒಪ್ಪಂದಗಳಿಗೆ ಸಹಿ ಮಾಡಲು</item>
+        <item>3 9,11</item>
+        <item>ಕರಾರು ಪತ್ರ/ಒಪ್ಪಂದಗಳನ್ನು ರದ್ದು ಮಾಡಲು</item>
+        <item>3 8,10</item>
+        <item>ಚೆಕ್‌ಗಳ ಸ್ವೀಕೃತಿ / ಸಂಗ್ರಹಣೆ</item>
+        <item>3 2,6</item>
+        <item>ಚೆಕ್‌ಗಳ ಮೂಲಕ ಹಣ ಪಾವತಿಗೆ</item>
+        <item>3 2, 8,12</item>
+        <item>ಮೊಕದ್ದಮೆ ಹೂಡುವುದು</item>
+        <item>3 6,11</item>
+        <item>ಮೊಕದ್ದಮೆಯನ್ನು ಸಲ್ಲಿಸಲು / ನೋಂದಾಯಿಸಲು ಸಾಧ್ಯವಾಗದಿರುವುದು</item>
+        <item>3 5,10</item>
+        <item>ಮನಿ ಆರ್ಡರ್ ಸ್ವೀಕರಿಸಲು</item>
+        <item>3 9,2</item>
+        <item>ಮನಿ ಆರ್ಡರ್ ಮೂಲಕ ವಂಚನೆ</item>
+        <item>3 8</item>
+        <item>ಒಂದು ಸ್ಥಳದಿಂದ ಇನ್ನೊಂದಕ್ಕೆ ಸ್ಥಳಾಂತರಿಸಲು</item>
+        <item>3 9</item>
+        <item>ಸ್ಥಳಾಂತರಿಸಲು ಅಡಚಣೆ</item>
+        <item>3 2,8</item>
+        <item>ಮಾನಸಿಕ ಅಸ್ವಸ್ಥತೆ / ಅಥವಾ ಖಿನ್ನತೆಯ ಸ್ಥಿತಿ</item>
+        <item>3 6,8</item>
+        <item>ಬಲವಾದ ಇಚ್ಛಾ ಶಕ್ತಿಯನ್ನು ಹೊಂದಲು</item>
+        <item>3 6</item>
+        <item>ಕಿವಿ/ಮೂಗಿನ ರೋಗಗಳು</item>
+        <item>3 6,8,10</item>
+        <item>ಸಂವೇದನೆಯ ನಷ್ಟ (ಮರಗಟ್ಟುವಿಕೆ)/ನರಗಳ ದುರ್ಬಲತೆ</item>
+        <item>3 6,8,12</item>
+        <item>ಹೃದಯಾಘಾತ</item>
+        <item>3 6,8</item>
+        <item>3ನೇ ಭಾವದಲ್ಲಿ ಬರುವ ದೇಹದ ಭಾಗಗಳ ಸುಗಮ ಕಾರ್ಯನಿರ್ವಹಣೆಗಾಗಿ</item>
+        <item>3 5,9,11</item>
+        <item>ದಾಖಲೆ ಬರಹಗಾರರಾಗಲು(ಡಾಕ್ಯುಮೆಂಟ್ ರೈಟರ್)</item>
+        <item>3 6,10</item>
+        <item>ಟೆಲಿಫೋನ್ ಬೂತ್/ಸೆಂಟರ್ ಅನ್ನು ಸ್ಥಾಪಿಸಲು</item>
+        <item>3 9,10</item>
+        <item>To involve in the profession of broker</item>
+        <item>3 10</item>
+        <item>To perform as a secret Agent /or act as Spy</item>
+        <item>3 9,12</item>
+        <item>To succeed in obtaining Tenders</item>
+        <item>3 6,9,11</item>
+        <item>ಕಮಿಷನ್ ಬ್ರೋಕರ್ ಆಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸಲು</item>
+        <item>3 5,10</item>
+        <item>ಕಾಲ್ನಡಿಗೆಯ ಮೂಲಕ ತೀರ್ಥಯಾತ್ರೆ ಹೋಗಲು</item>
+        <item>3 5,9</item>
+        <item>ಜಾಮೀನು(ಷ್ಯುರಿಟಿ) ದಾಖಲೆಗಳಿಗೆ ಸಹಿ ಮಾಡಲು</item>
+        <item>3 7,11</item>
+        <item>ಷ್ಯುರಿಟಿಯಾಗಿ ಸ್ಟ್ಯಾಂಡ್‌ಬೈ ಕಾರಣದಿಂದಾಗಿ ತೊಂದರೆ</item>
+        <item>3 8,12</item>
+        <item>ಮೂಲ ದಾಖಲೆಗಳನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು</item>
+        <item>3 9,11</item>
+        <item>ಸುಳ್ಳು/ನಕಲಿ ದಾಖಲೆಗಳು</item>
+        <item>3 8,10</item>
+        <item>ಸುದ್ದಿ - ನಿಜ, ನೈಜ ಮತ್ತು ವಾಸ್ತವಿಕ ಸ್ವಭಾವ</item>
+        <item>3 7,11</item>
+        <item>ಸುಳ್ಳು ಸುದ್ದಿ / ವಿಚಾರ</item>
+        <item>3 8,12</item>
+        <item>ಒಬ್ಬರ ದೇಹದಿಂದ ಶಕ್ತಿಯನ್ನು ಕಳೆದುಕೊಳ್ಳಲು</item>
+        <item>3 8,12</item>
+        <item>ವಿದೇಶ ಪ್ರಯಾಣಕ್ಕಾಗಿ</item>
+        <item>3 9,12</item>
+    </array>
+    <array name="house4">
+        <item>ಭೂಮಿಗೆ ಸಂಭಂದಿಸಿದ ಆಸ್ಥಿಯನ್ನು ಖರೀದಿಸಲು</item>
+        <item>4 12</item>
+        <item>ಭೂಮಿಗೆ ಸಂಭಂದಿಸಿದ ಆಸ್ಥಿಗಳ ಮಾರಾಟ</item>
+        <item>4 3,12</item>
+        <item>ವಾಹನಗಳನ್ನು ಖರೀದಿಸಲು</item>
+        <item>4 6</item>
+        <item>ವಾಹನಗಳ ಮಾರಾಟ ಮಾಡಲು</item>
+        <item>4 3,12</item>
+        <item>ಭಾರೀ ವಾಹನಗಳನ್ನು ಖರೀದಿಸಲು</item>
+        <item>4 6,10</item>
+        <item>ಭಾರೀ ವಾಹನಗಳ ಮಾರಾಟ ಮಾಡಲು</item>
+        <item>4 3,9,12</item>
+        <item>ಗೃಹೋಪಯೋಗಿ ವಸ್ತುಗಳನ್ನು ಖರೀದಿಸಲು</item>
+        <item>4 5,11</item>
+        <item>ಗೃಹೋಪಯೋಗಿ ವಸ್ತುಗಳ ಮಾರಾಟ ಮಾಡಲು</item>
+        <item>4 3,12</item>
+        <item>ನಿರ್ಮಿಸಿದ ಮನೆ ಖರೀದಿಸಲು</item>
+        <item>4 10,12</item>
+        <item>ಭೋಗ್ಯಕ್ಕೆ ಮನೆ ತೆಗೆದುಕೊಳ್ಳಲು</item>
+        <item>4 3,9</item>
+        <item>ಮನೆ ಬಾಡಿಗೆಗೆ ತೆಗೆದುಕೊಳ್ಳಲು</item>
+        <item>4 6,12</item>
+        <item>ಮಧ್ಯಮ ಮಟ್ಟದ ಶಿಕ್ಷಣ</item>
+        <item>4 11</item>
+        <item>ಮಧ್ಯಮ ಮಟ್ಟದ ಶಿಕ್ಷಣದಲ್ಲಿ ಅಡೆತಡೆಗಳು</item>
+        <item>4 3,10</item>
+        <item>ಉನ್ನತ ಮಟ್ಟದ ಶಿಕ್ಷಣ</item>
+        <item>4 9,11</item>
+        <item>Ph.d/ ಸಂಶೋಧನಾ ವಿದ್ವಾಂಸ</item>
+        <item>4 9,12,11</item>
+        <item>ಕಾರ್ಖಾನೆಗಳು/ಕೈಗಾರಿಕೆಗಳಲ್ಲಿ ಉದ್ಯೋಗಿಯಾಗಲು</item>
+        <item>4 6,10</item>
+        <item>ಕಾರ್ಖಾನೆ ಮುಷ್ಕರ</item>
+        <item>4 5,10</item>
+        <item>ಫ್ಯಾಕ್ಟರಿ ಲಾಕ್ ಔಟ್</item>
+        <item>4 3,9</item>
+        <item>ಕಾರ್ಖಾನೆಗಳಲ್ಲಿ ದಿನನಿತ್ಯದ ಸಂಬಳದ ಕೆಲಸಗಾರ</item>
+        <item>4 6,8</item>
+        <item>ಇಂಜಿನಿಯರ್</item>
+        <item>4 6,10</item>
+        <item>ವಾಸ್ತುಶಿಲ್ಪಿ/ ಆರ್ಕಿಟೆಕ್ಟ್</item>
+        <item>4 6,10</item>
+        <item>ಉತ್ಪಾದನಾ ಆಧಾರಿತ ವೃತ್ತಿ</item>
+        <item>4 10</item>
+        <item>ಉತ್ಪಾದನಾ ಆಧಾರಿತ ವೃತ್ತಿ - ಲಾಕ್ ಔಟ್</item>
+        <item>4 3,9</item>
+        <item>ಕೃಷಿ</item>
+        <item>4 2 6,10</item>
+        <item>ಬಾಡಿಗೆ ಲೇಖನಗಳು</item>
+        <item>4 2,6</item>
+        <item>ಗುತ್ತಿಗೆ ಭೂಮಿ ಖರೀದಿಸಲು</item>
+        <item>4 3,9</item>
+        <item>ಕೆಳದರ್ಜೆಯ ಶಾಲಾ ಶಿಕ್ಷಕ</item>
+        <item>4 6,10</item>
+        <item>ಸ್ಥಿರ ಆಸ್ಥಿಗಳು</item>
+        <item>4 2,6,12</item>
+        <item>ಅಸ್ಥಿರ ಆಸ್ಥಿಗಳು</item>
+        <item>4 3,6,12</item>
+        <item>ಆಸ್ತಿಯಲ್ಲಿ ಹೊರೆ</item>
+        <item>4 3,11</item>
+        <item>ವಾಹನಕ್ಕೆ ಹಾನಿ</item>
+        <item>4 8,11</item>
+        <item>ವಾಹನ ಅಪಘಾತ</item>
+        <item>4 8</item>
+        <item>ವಾಹನಗಳು ಕಾಣೆಯಾಗುವುದು</item>
+        <item>4 3,8,12</item>
+        <item>ವಾಹನಗಳ ವಿನಿಮಯ</item>
+        <item>4 3,9,12</item>
+        <item>ಉತ್ಪಾದಕ ಭಾಗ ಹಾನಿ</item>
+        <item>4 8</item>
+        <item>ಉತ್ಪಾದಕ ಭಾಗವನ್ನು ತೆಗೆಯುವುದು</item>
+        <item>4 3,12</item>
+        <item>ಉತ್ಪಾದಕ ಭಾಗ ಬದಲಿಸುವುದು</item>
+        <item>4 3,9,12</item>
+    </array>
+    <array name="house5">
+        <item>ಆರೋಗ್ಯವಂತ ಮಗುವಿನ ಜನನ</item>
+        <item>5 11</item>
+        <item>ಅನಾರೋಗ್ಯ ಮಗುವಿನ ಜನನ</item>
+        <item>5 4,10</item>
+        <item>ಮಗುವಿನ ಅಲ್ಪಾಯುಷ್ಯ</item>
+        <item>5 12</item>
+        <item>ಅವಳಿ ಮಕ್ಕಳ ಜನನ</item>
+        <item>5 7, 11</item>
+        <item>ಕಲೆಯಲ್ಲಿ ತರಬೇತಿ ಪಡೆಯಲು</item>
+        <item>5 1,11</item>
+        <item>ಕಲೆಯನ್ನು ಕಲಿಸಲು</item>
+        <item>5 4,10</item>
+        <item>ಕ್ರೀಡೆಯಲ್ಲಿ ವಿಜೇತರಾಗಲು</item>
+        <item>5 6,11</item>
+        <item>ಅವಮಾನವನ್ನು ಅನುಭವಿಸಲು</item>
+        <item>5 8</item>
+        <item>ಜೂಜಿನಲ್ಲಿ ಗಳಿಸಲು</item>
+        <item>5 2,11</item>
+        <item>ಜೂಜಿನಲ್ಲಿ ಸೋಲಲು</item>
+        <item>5 8,12</item>
+        <item>ಪ್ರೀತಿಯಲ್ಲಿ ಬೀಳುವುದು</item>
+        <item>5 11</item>
+        <item>ಪ್ರೀತಿಯಲ್ಲಿ ವೈಫಲ್ಯ</item>
+        <item>5 4,10</item>
+        <item>ಪ್ರೇಮ ವಿವಾಹ</item>
+        <item>5 7,11</item>
+        <item>ಪ್ರೇಮ ವಿವಾಹದಲ್ಲಿ ವಿಚ್ಛೇದನ</item>
+        <item>5 4,10</item>
+        <item>ಅಕ್ರಮ ಪ್ರೇಮ ವ್ಯವಹಾರಗಳು</item>
+        <item>5 7, 11</item>
+        <item>ಪರೋಕ್ಷ ಪ್ರೇಮ ಸಂಬಂಧಗಳು</item>
+        <item>5 9,12</item>
+        <item>ರಕ್ತ ಕಣಗಳಿಂದ ಉಂಟಾಗುವ ರೋಗ</item>
+        <item>5 1,6</item>
+        <item>ಆರೋಗ್ಯಕರ ರಕ್ತ ಕಣಗಳನ್ನು ಹೊಂದಲು</item>
+        <item>5 9,11</item>
+        <item>ರಕ್ತದಾನ</item>
+        <item>5 3,12</item>
+        <item>ಹಾಳಾಗುವ ಸ್ಥಿತಿಯಲ್ಲಿ ರಕ್ತ ಕಣಗಳು</item>
+        <item>5 12</item>
+        <item>ಸಿನಿ ಕ್ಷೇತ್ರದಲ್ಲಿ ಒಬ್ಬರ ಯಶಸ್ವಿ ಜೀವನ</item>
+        <item>5 6,10</item>
+        <item>ಸಿನಿ ಕ್ಷೇತ್ರದಲ್ಲಿ ಒಬ್ಬರ ಸೋಲು ಜೀವನ</item>
+        <item>5 4,10,12</item>
+        <item>ರಾಜಕೀಯದಲ್ಲಿ ಜನಪ್ರಿಯತೆ ಗಳಿಸಲು</item>
+        <item>5 10</item>
+        <item>ರಾಜಕೀಯ ತೊರೆಯಲು</item>
+        <item>5 4,9</item>
+        <item>ಅಶ್ಲೀಲ / ಅಸಭ್ಯ ನಟ</item>
+        <item>5 8,10</item>
+        <item>ಅಶ್ಲೀಲ/ಅಸಭ್ಯ ಕ್ರಿಯೆಯಿಂದಾಗಿ ಅವಮಾನ</item>
+        <item>5 8,12</item>
+        <item>ಕಮಿಷನ್ ವ್ಯವಹಾರ ಮಾಡಲು</item>
+        <item>5 2,6</item>
+        <item>ವೃತ್ತಿಪರ ಜ್ಯೋತಿಷಿ</item>
+        <item>5 2,10</item>
+        <item>ಜ್ಯೋತಿಷ್ಯದಲ್ಲಿ ಶಿಕ್ಷಕ</item>
+        <item>5 4,10</item>
+        <item>ಜ್ಯೋತಿಷ್ಯದಲ್ಲಿ ಸಂಶೋಧಕ</item>
+        <item>5 9,11</item>
+        <item>ಜನಪ್ರಿಯ/ಪ್ರಸಿದ್ಧ ಜ್ಯೋತಿಷಿ</item>
+        <item>5 1,10</item>
+        <item>ಜ್ಯೋತಿಷಿಯ ಅಡಿಯಲ್ಲಿ ಸಹಾಯಕರಾಗಿ ಕೆಲಸ ಮಾಡಲು</item>
+        <item>5 2,6</item>
+        <item>ದೇವಸ್ಥಾನದ ಅರ್ಚಕ</item>
+        <item>5 9,2</item>
+        <item>ದೇವಸ್ಥಾನದ ಧರ್ಮದರ್ಶಿ</item>
+        <item>5 9,11</item>
+        <item>ಆಧ್ಯಾತ್ಮಿಕತೆಯನ್ನು ಸಾಧಿಸಲು</item>
+        <item>5 9</item>
+        <item>ಶಿಲ್ಪಿ</item>
+        <item>5 4,10</item>
+        <item>ಕಲಾವಿದ</item>
+        <item>5 3,10</item>
+        <item>ಕ್ರೀಡಾಪಟು (ಆಟಗಾರ)</item>
+        <item>5 3,6,11</item>
+        <item>ಜೂಜಿನ ಮನೆ</item>
+        <item>5 2,10</item>
+        <item>ಲಾಟರಿ ವ್ಯಾಪಾರ</item>
+        <item>5 3,10</item>
+        <item>ಅನಿಯಮಿತ ಋತುಚಕ್ರಕ್ಕೆ</item>
+        <item>5 4,10</item>
+        <item>ನಿಯಮಿತ ಋತುಚಕ್ರಕ್ಕಾಗಿ</item>
+        <item>5 3,9</item>
+        <item>ಅಸಹಜ ಮುಟ್ಟಿನ ರಕ್ತಸ್ರಾವ</item>
+        <item>5 8,12</item>
+        <item>ಋತುಬಂಧ (ಋತುಚಕ್ರಕ್ಕೆ ಅಂತ್ಯ)</item>
+        <item>5 2,4,6</item>
+        <item>ಒಬ್ಬರ ಪ್ರಜ್ಞೆಯನ್ನು ಕಳೆದುಕೊಳ್ಳಲು; ಒಬ್ಬರ ಆಳವಾದ ಜ್ಞಾನದ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಲು,</item>
+        <item>5 3,8,12</item>
+        <item>ತಪಸ್ವಿಯಾಗಲು; ಸಂತ; (ಏಕಾಂತ ಜೀವನ)</item>
+        <item>5 4,10 ಶನಿ</item>
+    </array>
+    <array name="house6">
+        <item>ರೋಗ</item>
+        <item>6 1</item>
+        <item>ರೋಗದಿಂದ ಚೇತರಿಸಿಕೊಳ್ಳಲು</item>
+        <item>6 5,11</item>
+        <item>ತೊಂದರೆದಾಯಕ ರೋಗ</item>
+        <item>6 1,8</item>
+        <item>ತೊಂದರೆದಾಯಕ ಕಾಯಿಲೆಯಿಂದ ಮುಕ್ತಿ ಹೊಂದಲು</item>
+        <item>6 7,11</item>
+        <item>ಸ್ವಯಂ ಪ್ರಜ್ಞೆ ಇಲ್ಲದಿರುವುದು</item>
+        <item>6 1,8,12</item>
+        <item>ಕೋಮಾ ಹಂತದಿಂದ ಚೇತರಿಸಿಕೊಳ್ಳಲು</item>
+        <item>6 5,7,11</item>
+        <item>ಎರವಲು (ಸಾಲ ಪಡೆಯಲು)</item>
+        <item>6 2,10</item>
+        <item>ಸಾಲ ಪಡೆಯುವಲ್ಲಿ ವಿಫಲತೆ (ವೈಫಲ್ಯ)</item>
+        <item>6 5,9</item>
+        <item>ಸಾಲಗಳ ವಾಪಸಾತಿ (ಸಾಲ ಮರುಪಾವತಿ)</item>
+        <item>6 5,8,12</item>
+        <item>ಹಿಂದಿನ ಸಾಲವನ್ನು ಮರುಪಾವತಿಸಲು ಹಣವನ್ನು ಎರವಲು ಪಡೆಯುವುದು</item>
+        <item>6 12</item>
+        <item>ಇತರ ವ್ಯವಹಾರಕ್ಕಾಗಿ ಎರವಲು ಪಡೆದ ಹಣ(ಗಳು)</item>
+        <item>6 2,12</item>
+        <item>ಸಾಲದ ವ್ಯವಹಾರದಲ್ಲಿ ಸಮಸ್ಯೆ</item>
+        <item>6 2,9</item>
+        <item>ಕೈ ಸಾಲ ಪಡೆಯಲು (ಬಡ್ಡಿಯಿಲ್ಲದ ಹಣ)</item>
+        <item>6 3,11</item>
+        <item>ಕೈ ಸಾಲದ ಕಾರಣ ಸಮಸ್ಯೆ</item>
+        <item>6 3,8</item>
+        <item>ಹೊಸ ಉಡುಗೆ ಸಾಮಗ್ರಿಗಳ ಖರೀದಿ</item>
+        <item>6 4,11</item>
+        <item>ಆಹಾರ ಪದಾರ್ಥಗಳು ಮತ್ತು ಸಂಬಂಧಿತ ವಸ್ತುಗಳ ಖರೀದಿ</item>
+        <item>6 4, 2</item>
+        <item>ಔಷಧಗಳು ಮತ್ತು ಸಂಬಂಧಿತ ವಸ್ತುಗಳ ಖರೀದಿ</item>
+        <item>6 5,11</item>
+        <item>ಕಾನೂನು ಮೊಕದ್ದಮೆಗಳಲ್ಲಿ ಗೆಲ್ಲಲು (ವ್ಯಾಜ್ಯಗಳು)</item>
+        <item>6 11</item>
+        <item>ಸೇವೆ - ಉದ್ಯೋಗಿಯಾಗಿ</item>
+        <item>6 2,10</item>
+        <item>ದಿನಗೂಲಿ ಕೆಲಸಗಾರರು</item>
+        <item>6 8,10</item>
+        <item>ಅಡುಗೆ ವ್ಯಾಪಾರ ಮಾಡಲು (ಕ್ಯಾಟೆರಿಂಗ್ )</item>
+        <item>6 4,10</item>
+        <item>ಸೆಕೆಂಡ್ ಹ್ಯಾಂಡ್ (ಬಳಸಿದ) ಲೇಖನಗಳು/ಐಟಂಗಳನ್ನು ಖರೀದಿಸಿವುದು</item>
+        <item>6 4,8</item>
+        <item>ದೊಡ್ಡ ಸಾಲ ಪಡೆಯಲು</item>
+        <item>6 8,10</item>
+        <item>ಅತಿ ದೊಡ್ಡ ಸಾಲ ಪಡೆಯಲು - (ಕೋಟಿಗಳಲ್ಲಿ)</item>
+        <item>6,8,10,12</item>
+        <item>ಶಾಶ್ವತವಾಗಿ ಅನಾರೋಗ್ಯ ಉಳಿಯಲು</item>
+        <item>6 4,8</item>
+        <item>ಅಪ್ರೆಂಟಿಸ್ ಆಗಿ ಕೆಲಸ ಮಾಡಲು (ಕಲಿಯುವವರು)</item>
+        <item>6 8,10</item>
+        <item>ಮಹಾ ಭೋಜನಕ್ಕೆಕ್ಕೆ ಹಾಜರಾಗಲು (ವಿಶೇಷ ಸಂದರ್ಭಕ್ಕಾಗಿ ಆಹಾರ)</item>
+        <item>6 5,11</item>
+        <item>ವಾಯುಗಾಮಿ(ಏರ್ ಬೋನ್) ರೋಗ (ವಾಡಾ)</item>
+        <item>6 3,8</item>
+        <item>ಗುಣಪಡಿಸಲಾಗದ ರೋಗ</item>
+        <item>6 4,10</item>
+        <item>ಆನುವಂಶಿಕ ಕಾಯಿಲೆ</item>
+        <item>6 4,9</item>
+        <item>ದುಷ್ಟ ನಿಗೂಢ ಪ್ರಕ್ರಿಯೆಯಿಂದಾಗಿ ಮಾನಸಿಕವಾಗಿ/ದೈಹಿಕವಾಗಿ ಪರಿಣಾಮ ಬೀರುವುದು (ಬೇರೆಯವರ ಕೆಟ್ಟ ಪ್ರಭಾವದಿಂದ ದುಷ್ಟ ಕ್ರಿಯೆ)</item>
+        <item>6 5,8,12</item>
+    </array>
+    <array name="house7">
+        <item>ಮದುವೆಗೆ</item>
+        <item>7 5,11</item>
+        <item>ವಿಚ್ಛೇದನಕ್ಕಾಗಿ</item>
+        <item>7 6,12</item>
+        <item>ಶತ್ರುಗಳಿಂದ ತೊಂದರೆ</item>
+        <item>7 8,12</item>
+        <item>ಶತ್ರುಗಳ ಮೇಲೆ ಗೆಲುವು / ಯಶಸ್ಸು</item>
+        <item>7 6,11</item>
+        <item>ಅತಿಥಿಗಳ ಆಗಮನ</item>
+        <item>7 4</item>
+        <item>ಅತಿಥಿಗಳಿಂದ ತೊಂದರೆಗಳು</item>
+        <item>7 4,12</item>
+        <item>ವ್ಯಾಪಾರದಲ್ಲಿ ಪಾಲುದಾರಿಕೆ</item>
+        <item>7 4,10</item>
+        <item>ಪಾಲುದಾರಿಕೆ ವ್ಯವಹಾರದಿಂದ ಪ್ರತ್ಯೇಕತೆ</item>
+        <item>7 3,6,9</item>
+        <item>ಸಾಂಕ್ರಾಮಿಕ ರೋಗಗಳು</item>
+        <item>7 6,12</item>
+        <item>ಸಾಂಕ್ರಾಮಿಕ ರೋಗದಿಂದ ಚೇತರಿಸಿಕೊಳ್ಳಲು</item>
+        <item>7 5,11</item>
+        <item>ಒಪ್ಪಂದಕ್ಕೆ ಪ್ರವೇಶಿಸಲು / ಕಾಂಟ್ರ್ಯಾಕ್ಟ್ ತೆಗೆದುಕೊಳ್ಳಲು</item>
+        <item>7 3,9</item>
+        <item>ಒಪ್ಪಂದದಿಂದ ನಿರ್ಗಮಿಸಲು / ತ್ಯಜಿಸಲು</item>
+        <item>7 2,8</item>
+        <item>ಮಧ್ಯವರ್ತಿ / ಸಮಾಲೋಚಕರಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸಲು</item>
+        <item>7 5,11</item>
+        <item>ಪ್ರತ್ಯೇಕತೆ / ಸಮಾಲೋಚನೆಯಲ್ಲಿ ವಿಫಲತೆ</item>
+        <item>7 4,10</item>
+        <item>ಸಾರ್ವಜನಿಕ ಸಂಬಂಧವನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳುವವನು</item>
+        <item>7 3,9</item>
+        <item>ಸಾರ್ವಜನಿಕ ಸಂಬಂಧವನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳದವನು</item>
+        <item>7 4,10</item>
+        <item>ಕಳ್ಳ</item>
+        <item>7 2,12</item>
+        <item>ಕಳ್ಳನನ್ನು ಹಿಡಿಯಲು</item>
+        <item>7 2,11</item>
+        <item>ವಿಶ್ವಾಸಾರ್ಹ ವ್ಯಕ್ತಿ(ಗಳು)ನ್ನು ಆಯ್ಕೆ ಮಾಡಲು/ಆಯ್ಕೆ ಮಾಡಲು</item>
+        <item>7 9,11</item>
+        <item>ವಿಶ್ವಾಸಾರ್ಹವಲ್ಲದವರನ್ನು ಆಯ್ಕೆ ಮಾಡಲು/ಆಯ್ಕೆ ಮಾಡಲು)</item>
+        <item>7 8,12</item>
+        <item>ಇತರರನ್ನು ನಮ್ಮ ಸ್ವಯಂ ನಿಯಂತ್ರಣಕ್ಕೆ ತರಲು</item>
+        <item>7 2,11</item>
+        <item>ಇತರರನ್ನು ನಮ್ಮ ಸ್ವಯಂ ನಿಯಂತ್ರಣಕ್ಕೆ ತರಲು ವಿಫಲವಾಗುವುದು</item>
+        <item>7 5,8</item>
+        <item>ತಾತ್ಕಾಲಿಕ ಪ್ರತ್ಯೇಕತೆ</item>
+        <item>7 3,9</item>
+        <item>ಯಾವತ್ತಿಗೊ ಅತೃಪ್ತ ವ್ಯಕ್ತಿ</item>
+        <item>7 4,10</item>
+        <item>ಬಹಳ ವ್ಯವಹಾರಗಳಲ್ಲಿ ತೊಡಗಿಸಿಕೊಳ್ಳುವವನು</item>
+        <item>7 9,11</item>
+        <item>ಗುಪ್ತ / ಪರೋಕ್ಷ ಶತ್ರುಗಳು</item>
+        <item>7 12</item>
+        <item>ಒಕ್ಕೂಟದ ಒಪ್ಪಂದ</item>
+        <item>7 5,11</item>
+        <item>ಸಹಕಾರ ಒಕ್ಕೂಟದ ಒಪ್ಪಂದ</item>
+        <item>7 3,5,9,11</item>
+        <item>ಧಾರ್ಮಿಕ ಸಂಬಂಧಿತ ಒಕ್ಕೂಟ ಒಪ್ಪಂದ</item>
+        <item>7 1,5,9</item>
+        <item>ವಾಣಿಜ್ಯ ಒಕ್ಕೂಟಗಳು</item>
+        <item>7 3,9</item>
+        <item>ವಾದಗಳು/ಚರ್ಚೆಗಳು</item>
+        <item>7 2,8</item>
+        <item>ಇತರರೊಂದಿಗೆ ಹೊಂದಾಣಿಕೆ ಮಾಡಿಕೊಳ್ಳುವುದು</item>
+        <item>7 5,11</item>
+    </array>
+    <array name="house8">
+        <item>ಅನಿರೀಕ್ಷಿತ ಸಂತೋಷ</item>
+        <item>8 1, 11</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ದುಃಖ/ಶೋಕ</item>
+        <item>8 1, 12</item>
+        <item>ಸಾವಿನಿಂದ ಅನಿರೀಕ್ಷಿತ ಪಾರು</item>
+        <item>8 1,2</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಹಠಾತ್ ಸಾವು</item>
+        <item>8 3, 10</item>
+        <item>ಹಣದ ಅನಿರೀಕ್ಷಿತ ಲಾಭ</item>
+        <item>8 2, 11</item>
+        <item>ಹಣದ ಹರಿವಿನಲ್ಲಿ ಅನಿರೀಕ್ಷಿತ ನಿರ್ಬಂಧಗಳು</item>
+        <item>8 2, 9</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಒಪ್ಪಂದದ ಅಗ್ರೀಮೆಂಟ್</item>
+        <item>8 3, 7, 9</item>
+        <item>ಒಪ್ಪಂದದಲ್ಲಿ ಅನಿರೀಕ್ಷಿತ ವಿರಾಮ</item>
+        <item>8 3,9</item>
+        <item>ಆಸ್ತಿಗಳ ಅನಿರೀಕ್ಷಿತ ಖರೀದಿ</item>
+        <item>8 4, 12</item>
+        <item>ಆಸ್ತಿಯಿಂದ ಅನಿರೀಕ್ಷಿತ ವಿವಾದ/ಭಾರ</item>
+        <item>8,3, 11</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಅಪಘಾತ</item>
+        <item>8 4,8</item>
+        <item>ಅಪಘಾತದಿಂದ ಅನಿರೀಕ್ಷಿತ ಪಾರು</item>
+        <item>8 4,7</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಅವಮಾನ</item>
+        <item>8 5,8</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಅವಮಾನದಿಂದ ಪಾರಾಗುವುದು</item>
+        <item>8 5,11</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಪ್ರೇಮ ಪ್ರಕರಣಗಳು</item>
+        <item>8 5,11</item>
+        <item>ಪ್ರೀತಿಯ ವ್ಯವಹಾರಗಳಿಂದ ಅನಿರೀಕ್ಷಿತ ಪ್ರತ್ಯೇಕತೆ</item>
+        <item>8 4, 10</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಪ್ರೇಮ ಪ್ರಕರಣಗಳಿಂದ ನಷ್ಟ</item>
+        <item>8 5,12</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಪ್ರೇಮ ವ್ಯವಹಾರಗಳಿಂದ ಲಾಭ</item>
+        <item>8 2, 5, 1</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಹಠಾತ್ ರೋಗ</item>
+        <item>8 1,6</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಹಠಾತ್ ಕಾಯಿಲೆಯಿಂದ ಚೇತರಿಸಿಕೊಳ್ಳುವುದು</item>
+        <item>8 1, 5, 11</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಕಣ್ಣಿನ ಪರಿಣಾಮ (ಸಂಕಟ)</item>
+        <item>8 2,4,8</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಮಾನಸಿಕ ಅಸ್ವಸ್ಥತೆ (ರೋಗ)</item>
+        <item>8 3,6</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಮಾನಸಿಕ ಅಸ್ವಸ್ಥತೆ / ಸಂಕಟ</item>
+        <item>8 3,8</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಹಠಾತ್ ಮದುವೆ</item>
+        <item>8 7,11</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಹಠಾತ್ ಪ್ರತ್ಯೇಕತೆ (ವಿಚ್ಛೇದನ)</item>
+        <item>8 6, 12</item>
+        <item>ಪಾಲುದಾರರಿಂದ ಅನಿರೀಕ್ಷಿತ ತೊಂದರೆ / ಅನಾನುಕೂಲತೆ</item>
+        <item>8 7,8</item>
+        <item>ನೋವು / ಸಂಕಟದಿಂದಾಗಿ ಅನಿರೀಕ್ಷಿತ ಸಂಕಟಗಳು</item>
+        <item>8 1,8</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಹಠಾತ್ ಆತ್ಮಹತ್ಯೆ</item>
+        <item>8 1,8</item>
+        <item>ವಂಶಪಾರಂಪರ್ಯವಾಗಿ ಬಂದ ಆಸ್ತಿಗಳಿಂದ ಅನಿರೀಕ್ಷಿತ ಫಲ</item>
+        <item>8 4,9</item>
+        <item>ವಂಶಪಾರಂಪರ್ಯವಾಗಿ ಬಂದ ಆಸ್ತಿಗಳಿಂದ ಅನಿರೀಕ್ಷಿತ ಹೊರೆ</item>
+        <item>8 4,11</item>
+        <item>ವಿಮಾ ಮೊತ್ತದ ಅನಿರೀಕ್ಷಿತ ಫಲ</item>
+        <item>8 2,6</item>
+        <item>ವಿಮಾ ಮೊತ್ತದಿಂದ ಅನಿರೀಕ್ಷಿತ ನಷ್ಟ</item>
+        <item>8 2, 12</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಅನೈತಿಕ ವ್ಯವಹಾರಗಳು</item>
+        <item>8 5,9</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಅನೈತಿಕ ವ್ಯವಹಾರಗಳಿಂದ ತೊಂದರೆ</item>
+        <item>8 4,9</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಹಠಾತ್ ಸಂಶೋಧನಾ ಚಟುವಟಿಕೆ</item>
+        <item>8 9,12</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಉನ್ನತ ಶಿಕ್ಷಣ</item>
+        <item>8 9,11</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಪೂಜೆ (ವಿಗ್ರಹದ ಪ್ರತಿಮೆ)</item>
+        <item>8 5,11</item>
+        <item>ಉದ್ಯೋಗದಲ್ಲಿ ಅನಿರೀಕ್ಷಿತ ಹಠಾತ್ ಫಲ</item>
+        <item>8, 6, 10</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಹಠಾತ್ ಕಾರ್ಮಿಕ ಮುಷ್ಕರ</item>
+        <item>8,5,9</item>
+        <item>ಲಂಚ/ಭ್ರಷ್ಟ ಹಣದ ಅನಿರೀಕ್ಷಿತ ಫಲ</item>
+        <item>8 2, 10</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಮಾನಸಿಕ ತೃಪ್ತಿ</item>
+        <item>8 3, 11</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ನಷ್ಟ (ಸ್ವಯಂ ಹಿಡುವಳಿ / ಸ್ವಾಧೀನ)</item>
+        <item>8 3, 12</item>
+        <item>ವಾಸಿಸುವ ಸ್ಥಳದಿಂದ ಅನಿರೀಕ್ಷಿತ ಪಲಾಯನ (ಪರಾರಿ)</item>
+        <item>8, 3, 12</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಗುಪ್ತ ಜೀವನ</item>
+        <item>8 1, 12</item>
+        <item>ಅನಿರೀಕ್ಷಿತ ಸ್ವಯಂ (ಕಷ್ಟಗಳು / ಕಠಿಣತೆ / ಸಂಕಟಗಳು)</item>
+        <item>8 1, 8, 12</item>
+    </array>
+    <array name="house9">
+        <item>ಉನ್ನತ ಶಿಕ್ಷಣ</item>
+        <item>9 11</item>
+        <item>ಉನ್ನತ ಶಿಕ್ಷಣದಲ್ಲಿ ಅಡಚಣೆ</item>
+        <item>9 8, 12</item>
+        <item>ವಂಶಪಾರಂಪರ್ಯ ಸಂಪತ್ತಿನ ಫಲ/ಸ್ವಾಧೀನ</item>
+        <item>9 2,11</item>
+        <item>ಪಾರಂಪರಿಕ ಸಂಪತ್ತಿನ ನಷ್ಟ</item>
+        <item>9 8, 11</item>
+        <item>ಪಾರಂಪರಿಕ ಉತ್ತರಾಧಿಕಾರ ಹಕ್ಕುಗಳ ಫಲ/ಸ್ವಾಧೀನ</item>
+        <item>9 3, 11</item>
+        <item>ಆನುವಂಶಿಕ ಉತ್ತರಾಧಿಕಾರ ಹಕ್ಕುಗಳ ನಷ್ಟ</item>
+        <item>9 3,8,12</item>
+        <item>ಗುತ್ತಿಗೆ/ಕಾಂಟ್ರ್ಯಾಕ್ಟ್ ಒಪ್ಪಂದವನ್ನು ಪಡೆಯಲು</item>
+        <item>9 3,11</item>
+        <item>ಗುತ್ತಿಗೆ/ ಕಾಂಟ್ರ್ಯಾಕ್ಟ್ ಒಪ್ಪಂದವನ್ನು ಪಡೆಯುವಲ್ಲಿ ತೊಂದರೆ</item>
+        <item>9 3,8</item>
+        <item>ವಂಶಪಾರಂಪರ್ಯವಾಗಿ ಬಂದ ಆಸ್ತಿಗಳ ಫಲ</item>
+        <item>9 4,12</item>
+        <item>ಆನುವಂಶಿಕ ಆಸ್ತಿಗಳಲ್ಲಿ ಅಡಚಣೆ</item>
+        <item>9 3, 11</item>
+        <item>ಆನುವಂಶಿಕ ವಾಹನಗಳು ಮತ್ತು ವ್ಯಾಪಾರ ಸ್ವತ್ತುಗಳನ್ನು ಪಡೆಯಲು</item>
+        <item>9 4, 10</item>
+        <item>ಆನುವಂಶಿಕ ವಾಹನಗಳು ಮತ್ತು ವ್ಯಾಪಾರ ಸ್ವತ್ತುಗಳನ್ನು ಪಡೆಯುವಲ್ಲಿ ತೊಂದರೆ</item>
+        <item>9 3, 10</item>
+        <item>ಮೊದಲ ಗೌರವವನ್ನು ಪಡೆಯಲು (ಆನುವಂಶಿಕ)</item>
+        <item>9 5, 11</item>
+        <item>ಮೊದಲ ಗೌರವವನ್ನು ಕಳೆದುಕೊಳ್ಳಲು (ಆನುವಂಶಿಕ)</item>
+        <item>9 4,10</item>
+        <item>ಪ್ರೇಮಿಯೊಂದಿಗೆ ಅನೈತಿಕ / ಕಾನೂನುಬಾಹಿರ ಸಂಬಂಧಗಳನ್ನು ನಿರ್ವಹಿಸಲು</item>
+        <item>9 5, 7, 11</item>
+        <item>ಪ್ರೇಮಿಯೊಂದಿಗೆ ಅನೈತಿಕ / ಅಕ್ರಮ ಸಂಬಂಧಗಳಿಂದ ತೊಂದರೆ</item>
+        <item>9 4, 12</item>
+        <item>ದೈವಿಕ ಅನುಗ್ರಹದಿಂದ / ಪ್ರಭಾವದಿಂದ ರೋಗದಿಂದ ಪರಿಹಾರ</item>
+        <item>9 5, 11</item>
+        <item>ದೈವಿಕ ತೀರ್ಪು / ಕ್ರಿಯೆಯಿಂದಾಗಿ ಶಿಕ್ಷೆಗೆ ಒಳಗಾಗುವುದು</item>
+        <item>9 5, 8, 12</item>
+        <item>ದೈವಿಕ ಸೇವೆಯನ್ನು ಮಾಡಲು</item>
+        <item>9 5, 11</item>
+        <item>ತೀರ್ಥಯಾತ್ರೆಗೆ</item>
+        <item>9 3, 5,11</item>
+        <item>ವಿಶ್ವಾಸಾರ್ಹ ರಾಜಕೀಯ ನಾಯಕನಾಗಲು</item>
+        <item>9 5, 11</item>
+        <item>ಆನುವಂಶಿಕ ಸಾಲದ ಹೊರೆ</item>
+        <item>9 6,12</item>
+        <item>ಆನುವಂಶಿಕ ಸಾಲಗಳನ್ನು ಮರುಪಾವತಿಸಲು/ಇತ್ಯರ್ಥಪಡಿಸಲು</item>
+        <item>9 5,12</item>
+        <item>ವಿದೇಶದಲ್ಲಿ ಉದ್ಯೋಗ/ಸೇವಾ ಅವಕಾಶ</item>
+        <item>9 6, 10</item>
+        <item>ವಿದೇಶದಲ್ಲಿ ವಿದೇಶಿ ಸೇವೆ/ಉದ್ಯೋಗದ ಮುಕ್ತಾಯ</item>
+        <item>9 5,8</item>
+        <item>ಆನುವಂಶಿಕ ಕಾಯಿಲೆ</item>
+        <item>9 6</item>
+        <item>ಆನುವಂಶಿಕ ಕಾಯಿಲೆಯಿಂದ ಚೇತರಿಸಿಕೊಳ್ಳಲು</item>
+        <item>9 5,8</item>
+        <item>ಎರಡನೇ ಮದುವೆಗೆ</item>
+        <item>9 7</item>
+        <item>ಎರಡನೇ ಮದುವೆಗೆ ಅಡ್ಡಿ</item>
+        <item>9 6,8</item>
+        <item>ಅನೈತಿಕ / ಕಾನೂನುಬಾಹಿರ ವ್ಯವಹಾರಗಳು</item>
+        <item>9 12</item>
+        <item>ಅನೈತಿಕ/ಅಕ್ರಮ ವ್ಯವಹಾರಗಳಿಂದ ತೊಂದರೆ</item>
+        <item>9 12,7</item>
+        <item>ಬಹು ವ್ಯವಹಾರಗಳಲ್ಲಿ ತೊಡಗಿಸಿಕೊಳ್ಳುವವನು</item>
+        <item>9 7,11</item>
+        <item>ರಫ್ತು ವ್ಯವಹಾರವನ್ನು ನಿರ್ವಹಿಸಲು</item>
+        <item>9 10,12</item>
+        <item>ಪ್ರೊಫೆಸರ್ ಆಗಿ ಒಬ್ಬರ ಸೇವೆಯನ್ನು ಮಾಡಲು</item>
+        <item>9 4, 10</item>
+        <item>ಒಬ್ಬರ ಶಿಕ್ಷಣಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಉದ್ಯೋಗ / ಸೇವೆ</item>
+        <item>9 4, 10</item>
+        <item>ಪೋಷಕರ ಸ್ಥಳ / ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಉದ್ಯೋಗವನ್ನು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳುವುದು</item>
+        <item>9 6, 10</item>
+        <item>ಹಣಕಾಸು ಸಂಸ್ಥೆಗಳಲ್ಲಿ ಉದ್ಯೋಗಿಯಾಗಲು</item>
+        <item>9 2,6,10</item>
+        <item>ಸ್ನೇಹಿತರ ನಡುವೆ ಸಂತೋಷದಿಂದ ಬದುಕಲು</item>
+        <item>9 3,11</item>
+        <item>ರಹಸ್ಯ ಲಿಂಕ್‌ಗಳು / ಸಂಬಂಧಗಳು</item>
+        <item>9 12</item>
+        <item>ರಹಸ್ಯ ಸಂಶೋಧನೆಯಲ್ಲಿ ತೊಡಗಿಸಿಕೊಳ್ಳುವುದು</item>
+        <item>9 12, 6</item>
+        <item>ರಹಸ್ಯ ಏಜೆಂಟ್ / CID ಆಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸಲು</item>
+        <item>9 3, 12</item>
+    </array>
+    <array name="jaathi">
+        <item>ಶೂದ್ರ</item>
+        <item>ವೈಶ್ಯ</item>
+        <item>ಕ್ಷತ್ರಿಯ</item>
+        <item>ಬ್ರಾಹ್ಮಣ</item>
+        <item>ಅನುಲೋಮಜ</item>
+        <item>ಪ್ರತಿಲೋಮಜ</item>
+    </array>
+    <array name="jagruthaavasthe">
+        <item>ಜಾಗೃತ</item>
+        <item>ಸ್ವಪ್ನ</item>
+        <item>ನಿದ್ರಾ</item>
+    </array>
+    <array name="jaiminiMisc">
+        <item>ಹೋರಾ ಲಗ್ನ</item>
+        <item>ಭಾವ ಲಗ್ನ</item>
+        <item>ಘಟಿಕಾ ಲಗ್ನ</item>
+        <item>ಪ್ರಾಣಪದ ಲಗ್ನ</item>
+        <item>ವರ್ಣದ ಲಗ್ನ</item>
+    </array>
+    <array name="kaksha">
+        <item>3</item>
+        <item>6</item>
+        <item>2</item>
+        <item>5</item>
+        <item>1</item>
+        <item>4</item>
+        <item>@null</item>
+        <item>@null</item>
+        <item>@null</item>
+        <item>7</item>
+    </array>
+    <array name="karna">
+        <item>ಬವ</item>
+        <item>ಬಾಲವ</item>
+        <item>ಕೌಲವ</item>
+        <item>ತೈತುಲಾ</item>
+        <item>ಗರಜೆ</item>
+        <item>ವಣಿಜೆ</item>
+        <item>ವಿಷ್ಠಿ</item>
+        <item>ಶಕುನಿ</item>
+        <item>ಚತುಷ್ಪಾದ</item>
+        <item>ನಾಗ</item>
+        <item>ಕಿಂಸ್ತುಘ್ನ</item>
+    </array>
+    <array name="karnaDeity">
+        <item>ವಿಷ್ಣು</item>
+        <item>ಬ್ರಹ್ಮ</item>
+        <item>ಇಂದ್ರ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ವಾಸುದೇವ</item>
+        <item>ಮಣಿಭದ್ರ</item>
+        <item>ಮೃತ್ಯು</item>
+        <item>ಗರುಡ</item>
+        <item>ವೃಷಭ</item>
+        <item>ನಾಗ</item>
+        <item>ಕುಬೇರ</item>
+    </array>
+    <array name="karnaLord">
+        <item>ಕುಜ</item>
+        <item>ರಾಹು</item>
+        <item>ಶನಿ</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಸೂರ್ಯ</item>
+        <item>ಕೇತು</item>
+        <item>ಶನಿ</item>
+        <item>ಗುರು</item>
+        <item>ರಾಹು</item>
+        <item>ಬುಧ</item>
+    </array>
+    <array name="ketuparihara">
+        <item>ಸ್ವ ಯಂಭು (ಉದ್ಭವ )ವಿನಾಯಕ - ಪ್ರಾರ್ಥಿಸಿ 5am</item>
+        <item>ಚೆಲ್ವ (ಕುಭೇರ )ವಿನಾಯಕ - ಪ್ರಾರ್ಥಿಸಿ 5am</item>
+        <item>ಮುಚ್ಹಂದಿ (ಕಣ್ ದೃಷ್ಟಿ )ವಿನಾಯಕ - ಪ್ರಾರ್ಥಿಸಿ 12pm</item>
+        <item>ಮರ್ಥಡಿ (ಕರ್ಪಕ )ವಿನಾಯಕ - ಪ್ರಾರ್ಥಿಸಿ 12pm</item>
+        <item>ಪಂಚಮುಖ (ಐದು ಮುಖ )ವಿನಾಯಕ - ಪ್ರಾರ್ಥಿಸಿ 6pm</item>
+        <item>ಋಣ ಮೋಚನ (ಸಾಲ ನಿವಾರಕ )ವಿನಾಯಕ - ಪ್ರಾರ್ಥಿಸಿ 6pm</item>
+        <item>ಕಲ್ಯಾಣ (ವಿವಾಹ )ವಿನಾಯಕ - ಪ್ರಾರ್ಥಿಸಿ 6pm</item>
+        <item>ಭಾಧಾಳ (ಪಾತಾಲ )ವಿನಾಯಕ - ಪ್ರಾರ್ಥಿಸಿ 8pm</item>
+        <item>ಕಣ್ಣಿಮುಖ (ಸಿದ್ಧಿ ವಿನಾಯಕ ) - ಪ್ರಾರ್ಥಿಸಿ 8pm</item>
+        <item>ಕರ್ಮ (ಕಾರ್ಯ ಸಿದ್ಧಿ )ವಿನಾಯಕ - ಪ್ರಾರ್ಥಿಸಿ 8pm</item>
+        <item>ಮೂಷಿಕ (ಇಲಿ )ವಿನಾಯಕ - ಪ್ರಾರ್ಥಿಸಿ 8pm</item>
+        <item>ಉಚ್ಛಿ ಪಿಲೈ (ಉಚ್ಛಿಷ್ಠ )ವಿನಾಯಕ - ಪ್ರಾರ್ಥಿಸಿ 8pm</item>
+    </array>
+    <array name="lat_direction">
+        <item>N</item>
+        <item>S</item>
+    </array>
+    <array name="linga">
+        <item>ಪುಲ್ಲಿಂಗ</item>
+        <item>ಸ್ತ್ರೀಲಿಂಗ</item>
+        <item>ನಪುಂಸಕ</item>
+    </array>
+    <array name="lingakoota">
+        <item>ಅಧಮ</item>
+        <item>ಅತಿಉತ್ತಮ</item>
+        <item>ಉತ್ತಮ</item>
+        <item>ಅತಿಕಷ್ಟ</item>
+        <item>ನಿಂದಿತ</item>
+        <item>ಕಷ್ಟ</item>
+        <item>ಮಧ್ಯಮ</item>
+    </array>
+    <array name="ln_direction">
+        <item>E</item>
+        <item>W</item>
+    </array>
+    <array name="lunarmonth">
+        <item>ಚೈತ್ರ</item>
+        <item>ವೈಶಾಖ</item>
+        <item>ಜ್ಯೇಷ್ಠ</item>
+        <item>ಆಷಾಡ</item>
+        <item>ಶ್ರಾವಣ</item>
+        <item>ಭಾದ್ರಪದ</item>
+        <item>ಆಶ್ವಯುಜ</item>
+        <item>ಕಾರ್ತಿಕ</item>
+        <item>ಮಾರ್ಗಶಿರ</item>
+        <item>ಪುಷ್ಯ</item>
+        <item>ಮಾಘ</item>
+        <item>ಫಾಲ್ಗುಣ</item>
+    </array>
+    <array name="menu_ashtakavarga">
+        <item>ಅಷ್ಟಕವರ್ಗ</item>
+        <item>ಬಿನ್ನಾಷ್ಟಕವರ್ಗ</item>
+        <item>ಪ್ರಷ್ಠಾರಾಷ್ಟಕವರ್ಗ</item>
+        <item>ಕಕ್ಷಾ ವಿವರ</item>
+        <item>Application</item>
+        <item>ಆಯುರ್ದಾಯ</item>
+    </array>
+    <array name="menu_chakra">
+        <item>ಸುದರ್ಶನ</item>
+        <item>ಸುದರ್ಶನ ವಿವರ</item>
+        <item>ಸುದರ್ಶನ ಕುಂಡಲಿ</item>
+        <item>ಸರ್ವತೋಭದ್ರ</item>
+    </array>
+    <array name="menu_dasha">
+        <item>ವಿಂಶೋತ್ತರಿ ದಶಾ</item>
+        <item>ಯೋಗಿನಿ</item>
+        <item>ಚರ ದಶಾ</item>
+        <item>ಕಾಲ ಚಕ್ರ ದಶಾ</item>
+    </array>
+    <array name="menu_events">
+        <item>ಘಟನೆಗಳ ದಾಖಲೆ</item>
+    </array>
+    <array name="menu_jaimini">
+        <item>ಜೈಮಿನಿ ಕುಂಡಲಿ</item>
+        <item>ಜೈಮಿನಿ ವಿವರ</item>
+        <item>ಚರ ದಶಾ</item>
+    </array>
+    <array name="menu_mainchart">
+        <item>ಕುಂಡಲಿ</item>
+        <item>ವಿವರಗಳು</item>
+        <item>ಗ್ರಹಗಳ ವಿವರ</item>
+        <item>ಪಂಚಾಂಗ</item>
+        <item>ಮುಹೂರ್ತ ವಿವರ</item>
+        <item>ಭಾವ ವಿವರ ಮತ್ತು ಕುಂಡಲಿ</item>
+        <item>ಭಾವದ ವರ್ಗ ಕುಂಡಲಿ</item>
+        <item>ವಿಂಶೋತ್ತರಿ ದಶಾ</item>
+        <item>ಷಡ್ಬಲ ಸಾರಾಂಶ</item>
+        <item>ಅಷ್ಟಕವರ್ಗ</item>
+        <item>ಗ್ರಹಗಳ ಸಂಬಂಧ</item>
+        <item>ನವತಾರ ಚಕ್ರ</item>
+    </array>
+    <array name="menu_muhurtha">
+        <item>ಜಾತಕನಿಗೆ ಮುಹೂರ್ತವನ್ನು ಹೊಂದಿಸಿ</item>
+    </array>
+    <array name="menu_others">
+        <item>ಇತರ ಸ್ಪುಟ</item>
+        <item>ಜನನ ಸಹಂ</item>
+        <item>ಪಿಂಡಾಯು-ಅಂಶಾಯು</item>
+        <item>ನವಾಂಶಗಳ ಅಂತರ</item>
+    </array>
+    <array name="menu_shadbala">
+        <item>ಷಡ್ಬಲ ಸಾರಾಂಶ</item>
+        <item>ಷಡ್ಬಲ ಉನ್ನತ ಸಾರಾಂಶ</item>
+        <item>ಗ್ರಹಬಲ ವಿವರ</item>
+        <item>ಭಾವಬಲ ವಿವರ</item>
+        <item>ವಿಂಶೋಪಾಕಬಲ</item>
+        <item>ವೈಶೇಶಿಕಾಂಶ</item>
+        <item>ಅವಸ್ಥೆ</item>
+    </array>
+    <array name="menu_tajaka">
+        <item>ತಾಜಕ ಕುಂಡಲಿ</item>
+        <item>ತಾಜಕ ವಿವರ</item>
+        <item>ತಾಜಕ ಗ್ರಹರ ವಿವರ</item>
+        <item>ತಾಜಕ ವಿಂಶೋಪಕ ಬಲ</item>
+        <item>ಪಾತ್ಯಾಯಿನಿ ದಶ</item>
+        <item>ಮುದ್ದ ವಿಂಶೋತ್ತರಿ ದಶಾ</item>
+        <item>ಮುದ್ದ ಯೋಗಿನಿ ದಶಾ</item>
+        <item>ತಾಜಕ ಸಹಂ</item>
+    </array>
+    <array name="menu_transit">
+        <item>ಗೋಚಾರ ಕುಂಡಲಿ</item>
+        <item>ಗೋಚಾರ ಭಾವ ಕುಂಡಲಿ</item>
+        <item>ಗೋಚಾರ ಗ್ರಹರ ವಿವರ</item>
+        <item>ವೇಧಗಳ ವಿವರ</item>
+        <item>ಗೋಚರ ಗ್ರಹರ ಸಂಬಂಧ</item>
+        <item>ಗೋಚರ ಕಕ್ಷಾ ವಿವರ</item>
+        <item>ದಿನ ನಿತ್ಯ ದಶೆ</item>
+    </array>
+    <array name="menu_yoga">
+        <item>ಯೋಗಗಳು</item>
+    </array>
+    <array name="miscellaneous">
+        <item>ಯೋಗಿ</item>
+        <item>ಅವಯೋಗಿ</item>
+        <item>ಸಹಯೋಗಿ</item>
+        <item>ಗುಳಿಕ</item>
+        <item>ಕಾಲ</item>
+        <item>ಪರಿಧಿ</item>
+        <item>ಮೃತ್ಯು</item>
+        <item>ಅರ್ಧ ಪ್ರಹಾರ</item>
+        <item>ಯಮಘಂಟಕ</item>
+        <item>ಕೋದಂಡ</item>
+        <item>ಧೂಮ</item>
+        <item>ವ್ಯತೀಪಾತ</item>
+        <item>ಪರಿವೇಷ</item>
+        <item>ಇಂದ್ರ ಚಾಪ</item>
+        <item>ಉಪಕೇತು</item>
+        <item>ಕ್ಷೇತ್ರ</item>
+        <item>ಭೀಜ</item>
+        <item>ಸಂತಾನ ತಿಥಿ</item>
+        <item>ಬ್ರಿಗೂ ಬಿಂದು</item>
+        <item>ಪರಾಶರ \10ಇಂದು ಲಗ್ನ</item>
+    </array>
+    <array name="month">
+        <item>Jan</item>
+        <item>Feb</item>
+        <item>Mar</item>
+        <item>Apr</item>
+        <item>May</item>
+        <item>Jun</item>
+        <item>Jul</item>
+        <item>Aug</item>
+        <item>Sep</item>
+        <item>Oct</item>
+        <item>Nov</item>
+        <item>Dec</item>
+    </array>
+    <array name="muhurthaName">
+        <item>Rudra</item>
+        <item>ಉರಗ ಸರ್ಪ</item>
+        <item>ಮಿತ್ರ</item>
+        <item>ಪಿತೃ</item>
+        <item>ವಾಸು</item>
+        <item>ಜಲ (ವರಂ)</item>
+        <item>ವಿಶ್ವದೇವ</item>
+        <item>ಬ್ರಹ್ಮ-ವಿಧಿ</item>
+        <item>ಸೂರ್ಯ-ಬ್ರಹ್ಮ</item>
+        <item>ಇಂದ್ರ</item>
+        <item>ಪುರ್-ಅಗ್ನಿ (ಹುತಾಶನಾ)</item>
+        <item>ರಾಕ್ಷಸ</item>
+        <item>ವರುಣ</item>
+        <item>ಆರ್ಯಮನ್</item>
+        <item>ಭಾಗ ಈಶ್ವರ</item>
+        <item>ರುದ್ರ-ಈಶ್ವರ</item>
+        <item>ಅಜಪತಿ ಭದ್ರ/ಚರಣ</item>
+        <item>ಅಹಿರ್ಬುದ್ ಬಡ್ನಿ</item>
+        <item>ಪುಷ</item>
+        <item>ಅಶ್ವ-ಅಸತ್ಯ</item>
+        <item>ಯಮ-ಅಂತಕ</item>
+        <item>ಅಗ್ನಿ-ವಹ್ನಿ</item>
+        <item>ಬ್ರಹ್ಮ-ದಾತ</item>
+        <item>ಚಂದ್ರ ಸೌಮ್ಯ</item>
+        <item>ಅದಿತಿ-ಆದಿತ್ಯ</item>
+        <item>ಗುರು-ಜೀವ</item>
+        <item>ವಿಷ್ಣು-ಅಚ್ಯುತ</item>
+        <item>ಸೂರ್ಯ ಹಸ್ತ-ಅರ್ಕ</item>
+        <item>ತ್ವಷ್ಟ</item>
+        <item>ವಾಯು ಸಮೀರಾ (ಸಮೀಕರಣ)</item>
+    </array>
+    <array name="muhurthaPrakriti">
+        <item>ಪಿತ್ತ</item>
+        <item>ಕಫ</item>
+        <item>ಕಫ</item>
+        <item>ಕಫ</item>
+        <item>ಪಿತ್ತ</item>
+        <item>ವಾತ</item>
+        <item>ವಾತ</item>
+        <item>ಪಿತ್ತ</item>
+        <item>ಕಫ</item>
+        <item>ಕಫ</item>
+        <item>ಕಫ</item>
+        <item>ಪಿತ್ತ</item>
+        <item>ವಾತ</item>
+        <item>ವಾತ</item>
+        <item>ಪಿತ್ತ</item>
+        <item>ವಾತ</item>
+        <item>ಪಿತ್ತ</item>
+        <item>ಕಫ</item>
+        <item>ಕಫ</item>
+        <item>ಕಫ</item>
+        <item>ಪಿತ್ತ</item>
+        <item>ವಾತ</item>
+        <item>ವಾತ</item>
+        <item>ಪಿತ್ತ</item>
+        <item>ಕಫ</item>
+        <item>ಕಫ</item>
+        <item>ಕಫ</item>
+        <item>ಪಿತ್ತ</item>
+        <item>ವಾತ</item>
+        <item>ವಾತ</item>
+    </array>
+    <array name="muhurthaQuality">
+        <item>ದಾರುಣ ಕ್ರೂರ</item>
+        <item>ದಾರುಣ ಕ್ರೂರ</item>
+        <item>ಮೃದು</item>
+        <item>ಉಗ್ರಹ</item>
+        <item>ಕ್ಷಿಪ್ರ, ಚರ ಕಾರ್ಯ</item>
+        <item>ಉಗ್ರ</item>
+        <item>ಸ್ಥಿರ ಕಾರ್ಯ</item>
+        <item>ಸ್ಥಿರ ಕಾರ್ಯ</item>
+        <item>ಪೂರ್ತಿ ಶುಭ</item>
+        <item>ದಾರುಣ ಕ್ರೂರ</item>
+        <item>ಸಾದಾರಣ ಉಗ್ರ</item>
+        <item>ದಾರುಣ ಕ್ರೂರ</item>
+        <item>ಚರ ಕಾರ್ಯ</item>
+        <item>ಸ್ಥಿರ ಕಾರ್ಯ</item>
+        <item>ಉಗ್ರ ಕಾರ್ಯ</item>
+        <item>ದಾರುಣ</item>
+        <item>ಉಗ್ರ ಕಾರ್ಯ</item>
+        <item>ಸ್ಥಿರ ಕಾರ್ಯ</item>
+        <item>ಮೃದು ಶುಭ</item>
+        <item>ಕ್ಷಿಪ್ರ ಕಾರ್ಯ</item>
+        <item>ಉಗ್ರ ಕಾರ್ಯ</item>
+        <item>ಸಾದಾರಣ ಉಗ್ರ</item>
+        <item>ಸ್ಥಿರ ಕಾರ್ಯ</item>
+        <item>ಮೃದು ಶುಭ</item>
+        <item>ಚರ ಕಾರ್ಯ</item>
+        <item>ಕ್ಷಿಪ್ರ</item>
+        <item>ಚರ ಕಾರ್ಯ</item>
+        <item>ಕ್ಷಿಪ್ರ</item>
+        <item>ಮೃದು</item>
+        <item>ಚರ ಕಾರ್ಯ</item>
+    </array>
+    <array name="muhurthaSpin">
+        <item>ವರ್ಷ</item>
+        <item>ತಿಂಗಳು</item>
+        <item>ದಿನ</item>
+        <item>ಗಂಟೆ</item>
+        <item>ನಿಮಿಷ</item>
+    </array>
+    <array name="muhurthaStar">
+        <item>ಆರಿದ್ರ</item>
+        <item>ಆಶ್ಲೇಷ</item>
+        <item>ಅನುರಾಧ</item>
+        <item>ಮಖ</item>
+        <item>ಧನಿಷ್ಠ</item>
+        <item>ಪೂರ್ವಾಷಾಢ</item>
+        <item>ಉತ್ತರಾಷಾಡ</item>
+        <item>ರೋಹಿಣಿ</item>
+        <item>ಅಭಿಜಿತ್</item>
+        <item>ಜ್ಯೇಷ್ಠ</item>
+        <item>ವಿಶಾಖ</item>
+        <item>ಮೂಲ</item>
+        <item>ಶತಭಿಷಾ</item>
+        <item>ಉತ್ತರ</item>
+        <item>ಪುಬ್ಬಾ</item>
+        <item>ಆರಿದ್ರ</item>
+        <item>ಪೂರ್ವಭಾದ್ರ</item>
+        <item>ಉತ್ತರಾಭಾದ್ರ</item>
+        <item>ರೇವತಿ</item>
+        <item>ಅಶ್ವಿನಿ</item>
+        <item>ಭರಣಿ</item>
+        <item>ಕೃತಿಕಾ</item>
+        <item>ರೋಹಿಣಿ</item>
+        <item>ಮೃಗಶಿರಾ</item>
+        <item>ಪುನರ್ವಸು</item>
+        <item>ಪುಷ್ಯ</item>
+        <item>ಶ್ರವಣ</item>
+        <item>ಹಸ್ತ</item>
+        <item>ಚಿತ್ರ</item>
+        <item>ಸ್ವಾತಿ</item>
+    </array>
+    <array name="murthy">
+        <item>ಸ್ವರ್ಣ</item>
+        <item>ರಜತ</item>
+        <item>ತಾಮ್ರ</item>
+        <item>ಲೋಹ</item>
+    </array>
+    <array name="nadi">
+        <item>ಆದಿ</item>
+        <item>ಮಧ್ಯ</item>
+        <item>ಅಂತ್ಯ</item>
+    </array>
+    <array name="nadiSutras">
+        <item>5L from Mo + 5L from Ju</item>
+        <item>LL + 4L + 11L</item>
+        <item>LL + 2L + 11L</item>
+        <item>MARS + 2L + 5L</item>
+        <item>LL + 5L + 7L</item>
+        <item>2L + 10L + 11L</item>
+        <item>2L + 10L + 11L</item>
+        <item>LL + 2L + 4L + 11L</item>
+        <item>2L + 9L + 12L</item>
+        <item>LL + 5L + 12L</item>
+    </array>
+    <array name="nadiSutrasResults">
+        <item>ಗೋಚಾರ ಶನಿ ಸಂಬಂಧವು ಸಂತಾನ ಕೊಡುತ್ತದೆ</item>
+        <item>ಗೋಚಾರ ಶನಿ ಸಂಬಂಧವು ಸುಖ, ಆಸ್ತಿ ಮತ್ತು ಇತರ ೪ನೇ ಭಾವದ ವಿಚಾರಗಳ ಅನುಭವ</item>
+        <item>ಗೋಚಾರ ಗುರು ಸಂಬಂಧವು ಉತ್ತಮ ಆರೋಗ್ಯ, ಉತ್ತಮ ಲಾಭ ಮತ್ತು ಧಾನ್ಯ ಕೊಡುತ್ತದೆ</item>
+        <item>ಗೋಚಾರ ಶನಿ ಸಂಬಂಧವು ಆಸ್ತಿ ನಷ್ಟ, ನಷ್ಟ, ಧಾನ್ಯ ನಾಶ ಮತ್ತು ಇತರ ೪ನೇ ಭಾವದ ವಿಚಾರಗಳಲ್ಲಿ ನಷ್ಟ ಅನುಭವ</item>
+        <item>ಗೋಚಾರ ಶನಿ ಸಂಬಂಧವು ಕೆಲಸ, ಅಧಿಕಾರ, ಬಡ್ತಿ ಸಿಗುವುದು</item>
+        <item>ಗೋಚಾರ ಶನಿ ಸಂಬಂಧವು ವಿವಾಹ ಆಗುವುದು</item>
+        <item>ಗೋಚಾರ ಗುರು ಸಂಬಂಧವು ಉತ್ತಮ ಲಾಭದ ಅನುಭವ</item>
+        <item>ಗೋಚಾರ ಶನಿ ಸಂಬಂಧವು ವಿವಾಹ, ಲಾಭ, ಆಸ್ತಿ ಮತ್ತು ವಾಹನ ಸಿಗುವುದು</item>
+        <item>ಗೋಚಾರ ಶನಿ ಸಂಬಂಧವು ಆಸ್ತಿ ನಷ್ಟ, ಸಂತಾಪ, ಕಷ್ಟ ಅನುಭವ</item>
+        <item>ಗೋಚಾರ ಶನಿ ಸಂಬಂಧವು ಸಂತಾನ ಮತ್ತು ನಷ್ಟಗಳು ಆಗುತ್ತದೆ</item>
+    </array>
+    <array name="nadiamsha">
+        <item>Vasudha</item>
+        <item>Vaishnavi</item>
+        <item>Brahmi</item>
+        <item>Koakuta</item>
+        <item>Shankari</item>
+        <item>Sudhakari</item>
+        <item>Sama</item>
+        <item>Somya</item>
+        <item>Sura</item>
+        <item>Maya</item>
+        <item>Manohara</item>
+        <item>Madhvi</item>
+        <item>Manjuswana</item>
+        <item>Ghora</item>
+        <item>Kumbhini</item>
+        <item>Kutila</item>
+        <item>Prabha</item>
+        <item>Para</item>
+        <item>Payaswani</item>
+        <item>Mala</item>
+        <item>Jagti</item>
+        <item>Jhajhara</item>
+        <item>Dhruva</item>
+        <item>Musala</item>
+        <item>Mudgara</item>
+        <item>Pasha</item>
+        <item>Champaka</item>
+        <item>Damaka</item>
+        <item>Mahi</item>
+        <item>Kalusha</item>
+        <item>Kamla</item>
+        <item>Kanta</item>
+        <item>Kala</item>
+        <item>Karikara</item>
+        <item>Kshama</item>
+        <item>Durdhara</item>
+        <item>Durbhaga</item>
+        <item>Vishya</item>
+        <item>Vishirna</item>
+        <item>Vikata</item>
+        <item>Avila</item>
+        <item>Vibhrama</item>
+        <item>Sukhda</item>
+        <item>Snigdha</item>
+        <item>Sodara</item>
+        <item>Sursundri</item>
+        <item>Amritplavini</item>
+        <item>Khala</item>
+        <item>Kamdhruk</item>
+        <item>Karaqvirni</item>
+        <item>Gahvara</item>
+        <item>Kundini</item>
+        <item>Rudra</item>
+        <item>Vishakhya</item>
+        <item>Vishnashini</item>
+        <item>Nirmada</item>
+        <item>Shitla</item>
+        <item>Nimna</item>
+        <item>Perita</item>
+        <item>Priyavardhini</item>
+        <item>Managhna</item>
+        <item>Durvaga</item>
+        <item>Chitra</item>
+        <item>Chitrini</item>
+        <item>Chiranjeevni</item>
+        <item>Bhupa</item>
+        <item>Gadhara</item>
+        <item>Nala</item>
+        <item>Nalini</item>
+        <item>Nirmala</item>
+        <item>Nadee</item>
+        <item>Sudhaamritanshu</item>
+        <item>Kalushankura</item>
+        <item>Trarlokyamohankari</item>
+        <item>Mahamari</item>
+        <item>Sushitla</item>
+        <item>Sukhda</item>
+        <item>Suprabha</item>
+        <item>Shobha</item>
+        <item>Shobhna</item>
+        <item>Shivada</item>
+        <item>Shiva</item>
+        <item>Bala</item>
+        <item>Jwala</item>
+        <item>Gada</item>
+        <item>Gadla</item>
+        <item>Nutana</item>
+        <item>Sumonohara</item>
+        <item>Somvali</item>
+        <item>Somlata</item>
+        <item>Mangala</item>
+        <item>Mudrika</item>
+        <item>Shudha</item>
+        <item>Mokkhshpavarga</item>
+        <item>Valaya</item>
+        <item>Navnita</item>
+        <item>Nishachari</item>
+        <item>Nivrutti</item>
+        <item>Nigda</item>
+        <item>Sara</item>
+        <item>Sangita</item>
+        <item>Samda</item>
+        <item>Sama</item>
+        <item>Vishambhra</item>
+        <item>Kumari</item>
+        <item>Kokila</item>
+        <item>Kunjakruti</item>
+        <item>Aindra</item>
+        <item>Swaha</item>
+        <item>Swara</item>
+        <item>Brahmi</item>
+        <item>Prita</item>
+        <item>Rakshajalplabha</item>
+        <item>Varuni</item>
+        <item>Madira</item>
+        <item>Maitri</item>
+        <item>Haarini</item>
+        <item>Hrini</item>
+        <item>Marut</item>
+        <item>Dananjya</item>
+        <item>Dhankari</item>
+        <item>Dhanada</item>
+        <item>Kachchpa</item>
+        <item>Ambiya</item>
+        <item>Manshani</item>
+        <item>Shulini</item>
+        <item>Raudri</item>
+        <item>Shiva</item>
+        <item>Shivakari</item>
+        <item>Kala</item>
+        <item>Kumda</item>
+        <item>Mukunda</item>
+        <item>Varata</item>
+        <item>Hasita</item>
+        <item>Kadli</item>
+        <item>Smra</item>
+        <item>Kndla</item>
+        <item>Kokila</item>
+        <item>Papa</item>
+        <item>Kamini</item>
+        <item>Kalshodbhava</item>
+        <item>Vriprasu</item>
+        <item>Sangada</item>
+        <item>Shatyagna</item>
+        <item>Shatavari</item>
+        <item>Prahavi</item>
+        <item>Patlini</item>
+        <item>Naga</item>
+        <item>Pankaja</item>
+        <item>Parameswari</item>
+    </array>
+    <array name="nadikaStarSpecial">
+        <item>ಜ್ಯೋತ್ಸ್ನಾ</item>
+        <item>ಸಂಧ್ಯಾ</item>
+        <item>ಮೈತ್ರಿ</item>
+    </array>
+    <array name="nakshatraDeity">
+        <item>ಅಶ್ವಿನಿ</item>
+        <item>ಯಮ</item>
+        <item>ಅಗ್ನಿ</item>
+        <item>ಬ್ರಹ್ಮ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ರುದ್ರ</item>
+        <item>ಅಧಿತಿ</item>
+        <item>ಬೃಹಸ್ಪತಿ</item>
+        <item>ಸರ್ಪ</item>
+        <item>ಪಿತೃ</item>
+        <item>ಭಾಗ</item>
+        <item>ಅರ್ಯಮ</item>
+        <item>ಸೂರ್ಯ</item>
+        <item>ವಿಶ್ವಕರ್ಮ</item>
+        <item>ಮಾರುತ್</item>
+        <item>ಇಂದ್ರಾಗ್ನಿ</item>
+        <item>ಮಿತ್ರ</item>
+        <item>ಇಂದ್ರ</item>
+        <item>ನಿರ್ರ್ತಿ</item>
+        <item>ಆಪ</item>
+        <item>ವಿಸ್ವೇದೇವ</item>
+        <item>ವಿಷ್ಣು</item>
+        <item>ವಾಸು</item>
+        <item>ವರುಣ</item>
+        <item>ಅಜಿಕಪಾದ</item>
+        <item>ಅಹಿರ್ಬುಧ್ನ್ಯ</item>
+        <item>ಪೂಸ</item>
+    </array>
+    <array name="nakshatraGuna">
+        <item>ಚರ</item>
+        <item>ಸ್ಥಿರ</item>
+        <item>ಕ್ಷಿಪ್ರ</item>
+        <item>ಉಗ್ರ</item>
+        <item>ಮ್ರಿದು</item>
+        <item>ಕ್ರೂರ</item>
+        <item>ಮಿಶ್ರ</item>
+    </array>
+    <array name="nakshatraImpacts">
+        <item>ದೋಷ ಇಲ್ಲ</item>
+        <item>ಸ್ವಯಂ</item>
+        <item>ಹೆತ್ತವರು</item>
+        <item>ತಂದೆ</item>
+        <item>ತಾಯಿ</item>
+        <item>ಸಂಪತ್ತು</item>
+        <item>ಮಾಮ</item>
+        <item>ಸ್ವಯಂ ತಂದೆ ತಾಯಿ ಸಂಪತ್ತು ಮಾಮ</item>
+    </array>
+    <array name="nakshatraLord">
+        <item>ಕೇತು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ರವಿ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಕುಜ</item>
+        <item>ರಾಹು</item>
+        <item>ಗುರು</item>
+        <item>ಶನಿ</item>
+        <item>ಬುಧ</item>
+        <item>ಕೇತು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ರವಿ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಕುಜ</item>
+        <item>ರಾಹು</item>
+        <item>ಗುರು</item>
+        <item>ಶನಿ</item>
+        <item>ಬುಧ</item>
+        <item>ಕೇತು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ರವಿ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಕುಜ</item>
+        <item>ರಾಹು</item>
+        <item>ಗುರು</item>
+        <item>ಶನಿ</item>
+        <item>ಬುಧ</item>
+    </array>
+    <array name="nakshatraMukha">
+        <item>ಊರ್ಧ್ವ</item>
+        <item>ಅಧೋ</item>
+        <item>ತ್ರಿಯಾಂಗ್</item>
+    </array>
+    <array name="nakshatraVaara">
+        <item>ಅಮೃತ-ಸಿದ್ಧಿ</item>
+        <item>ಸರ್ವಾರ್ಥ-ಸಿದ್ದಿ</item>
+        <item>ದಗ್ಧ</item>
+        <item>ಯಮಗಂಡ</item>
+    </array>
+    <array name="padas">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </array>
+    <array name="pakshi">
+        <item>ಹದ್ದು</item>
+        <item>ಗೂಬೆ</item>
+        <item>ಕಾಗೆ</item>
+        <item>ಕೋಳಿ</item>
+        <item>ನವಿಲು</item>
+    </array>
+    <array name="panchaka">
+        <item>-</item>
+        <item>ಮೃತ್ಯು</item>
+        <item>ಅಗ್ನಿ</item>
+        <item>-</item>
+        <item>ರಾಜ</item>
+        <item>-</item>
+        <item>ಚೋರ</item>
+        <item>-</item>
+        <item>ರೋಗ</item>
+    </array>
+    <array name="pindaheading">
+        <item>ಗ್ರಹ ಆಯು</item>
+        <item>ಚಕ್ರಪಾತ ಹರಣ</item>
+        <item>ಶತ್ರುಕ್ಷೇತ್ರ ಹರಣ</item>
+        <item>ಅಸ್ತಂಗತ ಹರಣ</item>
+        <item>ಕ್ರೂರೋದಯ ಹರಣ</item>
+        <item>ಸ್ಪಷ್ಟಾಯು</item>
+    </array>
+    <array name="planetDetails">
+        <item>ಹೆಸರು</item>
+        <item>ದಿಕ್ಕು</item>
+        <item>ಅಸ್ತ?</item>
+        <item>ಸ್ಪುಟ</item>
+        <item>ಅಕ್ಷಾಂಶ</item>
+        <item>ಚಲನೆಯ ಗತಿ</item>
+        <item>ರಾಶಿ</item>
+        <item>ರಾಶ್ಯಾಧಿಪತಿ</item>
+        <item>ಜನ್ಮ ಭಾವ</item>
+        <item>ನಕ್ಷತ್ರ</item>
+        <item>ಪಾದ</item>
+        <item>೨೨ನೇ ದ್ರೇಕ್ಕಾಣ</item>
+        <item>೬೪ನೇ ನವಾಂಶ</item>
+        <item>ಷಷ್ಠಿಯಂಶ</item>
+        <item>ಶುಭ ಷಡ್ವರ್ಗ</item>
+        <item>ಅಶುಭ ಷಡ್ವರ್ಗ</item>
+        <item>ವೈಶೇಷಿಕಾಂಶ [10]</item>
+        <item>ಇಷ್ಟ ಫಲ</item>
+        <item>ಕಷ್ಟ ಫಲ</item>
+        <item>ನಕ್ಷತ್ರಾಧಿಪತಿ</item>
+        <item>Sub Lord</item>
+        <item>Sub-Sub Lord</item>
+        <item>ಗ್ರಹ ಸಮಯ</item>
+    </array>
+    <array name="planetTable">
+        <item>ಗ್ರಹಗಳು</item>
+        <item>ಲಗ್ನ</item>
+        <item>ರವಿ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಕುಜ</item>
+        <item>ಬುಧ</item>
+        <item>ಗುರು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ಶನಿ</item>
+        <item>ರಾಹು</item>
+        <item>ಕೇತು</item>
+        <item>ಮಾಂದಿ</item>
+    </array>
+    <array name="planetTable2">
+        <item>ಗ್ರಹಗಳು</item>
+        <item>ರವಿ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಕುಜ</item>
+        <item>ಬುಧ</item>
+        <item>ಗುರು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ಶನಿ</item>
+        <item>ರಾಹು</item>
+        <item>ಕೇತು</item>
+    </array>
+    <array name="planets">
+        <item>ರವಿ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಕುಜ</item>
+        <item>ಬುಧ</item>
+        <item>ಗುರು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ಶನಿ</item>
+        <item>ರಾಹು</item>
+        <item>ಕೇತು</item>
+        <item>ಲಗ್ನ</item>
+    </array>
+    <array name="planetsSymbol">
+        <item>A</item>
+        <item>B</item>
+        <item>E</item>
+        <item>C</item>
+        <item>F</item>
+        <item>D</item>
+        <item>G</item>
+        <item>L</item>
+        <item>M</item>
+    </array>
+    <array name="planets_shortform">
+        <item>ರ</item>
+        <item>ಚಂ</item>
+        <item>ಕು</item>
+        <item>ಬು</item>
+        <item>ಗು</item>
+        <item>ಶು</item>
+        <item>ಶ</item>
+        <item>ರಾ</item>
+        <item>ಕೇ</item>
+        <item>ಲಗ್ನ</item>
+    </array>
+    <array name="rajju">
+        <item>ಪಾದರಜ್ಜು</item>
+        <item>ಕಟೀರಜ್ಜು</item>
+        <item>ಉದರರಜ್ಜು</item>
+        <item>ಕಂಠರಜ್ಜು</item>
+        <item>ಶಿರೋರಜ್ಜು</item>
+    </array>
+    <array name="relation">
+        <item>ಅತೀ ಶತೃ</item>
+        <item>ಶತೃ</item>
+        <item>ಸಮ</item>
+        <item>ಮಿತ್ರ</item>
+        <item>ಅಧಿಮಿತ್ರ</item>
+    </array>
+    <array name="ruthu">
+        <item>ವಸಂತ</item>
+        <item>ಗ್ರೀಷ್ಮ</item>
+        <item>ವರ್ಷ</item>
+        <item>ಶರದ್</item>
+        <item>ಹೇಮಂತ</item>
+        <item>ಶಿಶಿರ</item>
+    </array>
+    <array name="sahams">
+        <item>ಪುಣ್ಯ</item>
+        <item>ವಿದ್ಯಾ</item>
+        <item>ಯಶಸ್</item>
+        <item>ಮಿತ್ರ</item>
+        <item>ಮಹಾತ್ಮ್ಯ</item>
+        <item>ಆಶಾ</item>
+        <item>ಸಮರ್ಥ</item>
+        <item>ಭ್ರಾತೃ</item>
+        <item>ಗೌರವ</item>
+        <item>ಪಿತೃ</item>
+        <item>ರಾಜ್ಯ</item>
+        <item>ಮಾತೃ</item>
+        <item>ಪುತ್ರ</item>
+        <item>ಜೀವ</item>
+        <item>ಕರ್ಮ</item>
+        <item>ರೋಗ</item>
+        <item>ಕಲಿ</item>
+        <item>ಶಾಸ್ತ್ರ</item>
+        <item>ಬಂಧು</item>
+        <item>ಮೃತ್ಯು</item>
+        <item>ಪರದೇಶ</item>
+        <item>ಅರ್ಥ</item>
+        <item>ಪರದಾರ</item>
+        <item>ವಣಿಕ್</item>
+        <item>ಕಾರ್ಯಸಿದ್ಧಿ</item>
+        <item>ವಿವಾಹ</item>
+        <item>ಸಂತಾಪ</item>
+        <item>ಶ್ರದ್ಧಾ</item>
+        <item>ಪ್ರೀತಿ</item>
+        <item>ಜಾಡ್ಯ</item>
+        <item>ವ್ಯಾಪಾರ</item>
+        <item>ಶತೃ</item>
+        <item>ಜಲಪತನ</item>
+        <item>ಬಂಧನ</item>
+        <item>ಅಪಮೃತ್ಯು</item>
+        <item>ಲಾಭ</item>
+    </array>
+    <array name="samvathsara">
+        <item>ಪ್ರಭವ</item>
+        <item>ವಿಭವ</item>
+        <item>ಶುಕ್ಲ</item>
+        <item>ಪ್ರಮೋದೂತ</item>
+        <item>ಪ್ರಜಾಪತಿ</item>
+        <item>ಅಂಗಿರಸ</item>
+        <item>ಶ್ರೀಮುಖ</item>
+        <item>ಭವ</item>
+        <item>ಯುವ</item>
+        <item>ಧಾತೃ</item>
+        <item>ಈಶ್ವರ</item>
+        <item>ಬಹುಧಾನ್ಯ</item>
+        <item>ಪ್ರಮಾಥಿ</item>
+        <item>ವಿಕ್ರಮ</item>
+        <item>ವೃಷಪ್ರಜ</item>
+        <item>ಚಿತ್ರಭಾನು</item>
+        <item>ಸುಭಾನು</item>
+        <item>ತಾರಣ</item>
+        <item>ಪಾರ್ಥಿವ</item>
+        <item>ಪಾರ್ಥಿವ</item>
+        <item>ಸರ್ವಜಿತ್</item>
+        <item>ಸರ್ವಧಾರಿ</item>
+        <item>ವಿರೋಧಿ</item>
+        <item>ವಿಕೃತಿ</item>
+        <item>ಖರ</item>
+        <item>ನಂದನ</item>
+        <item>ವಿಜಯ</item>
+        <item>ಜಯ</item>
+        <item>ಮನ್ಮಥ</item>
+        <item>ದುರ್ಮುಖ</item>
+        <item>ಹೇಮಲಂಬಿ</item>
+        <item>ವಿಳಂಬಿ</item>
+        <item>ವಿಕಾರಿ</item>
+        <item>ಶಾರ್ವರೀ</item>
+        <item>ಪ್ಲವ</item>
+        <item>ಶುಭಕೃತು</item>
+        <item>ಶೋಭನ</item>
+        <item>ಕ್ರೋಧಿನ್</item>
+        <item>ವಿಶ್ವಾವಸು</item>
+        <item>ಪರಾಭವ</item>
+        <item>ಪ್ಲವಂಗ</item>
+        <item>ಕೀಲಕ</item>
+        <item>ಸೌಮ್ಯ</item>
+        <item>ಸಾಧಾರಣ</item>
+        <item>ವಿರೋಧಿಕೃತ್</item>
+        <item>ಪರಿಧಾವಿ</item>
+        <item>ಪ್ರಮಾದಿ</item>
+        <item>ಆನಂದ</item>
+        <item>ರಾಕ್ಷಸ</item>
+        <item>ನಲ/ಅನಲ</item>
+        <item>ಪಿಂಗಲ</item>
+        <item>ಕಾಲಯುಕ್ತ</item>
+        <item>ಸಿದ್ಧಾರ್ಥೀ</item>
+        <item>ರೌದ್ರ</item>
+        <item>ದುರ್ಮತೀ</item>
+        <item>ದುಂದುಭೀ</item>
+        <item>ರುಧಿರೋದ್ಗಾರೀ</item>
+        <item>ರಕ್ತಾಕ್ಷೀ</item>
+        <item>ಕ್ರೋಧನ</item>
+        <item>ಕ್ಷಯ</item>
+    </array>
+    <array name="sarvatobhadra">
+        <item>EE</item>
+        <item>ಧನಿಷ್ಠ</item>
+        <item>ಶತಭಿಷಾ</item>
+        <item>ಪೂರ್ವಭಾದ್ರ</item>
+        <item>ಉತ್ತರಾಭಾದ್ರ</item>
+        <item>ರೇವತಿ</item>
+        <item>ಅಶ್ವಿನಿ</item>
+        <item>ಭರಣಿ</item>
+        <item>A</item>
+        <item>ಶ್ರವಣ</item>
+        <item>REE</item>
+        <item>Ga</item>
+        <item>Sa</item>
+        <item>Da</item>
+        <item>Cha</item>
+        <item>La</item>
+        <item>oo</item>
+        <item>ಕೃತಿಕಾ</item>
+        <item>ಅಭಿಜಿತ್</item>
+        <item>Kha</item>
+        <item>AEI</item>
+        <item>ಕುಂಭ</item>
+        <item>ಮೀನ</item>
+        <item>ಮೇಷ</item>
+        <item>LRI</item>
+        <item>A</item>
+        <item>ರೋಹಿಣಿ</item>
+        <item>ಉತ್ತರಾಷಾಡ</item>
+        <item>Ja</item>
+        <item>ಮಕರ</item>
+        <item>AHA</item>
+        <item>ರಿಕ್ತ\10ಶುಕ್ರವಾರ</item>
+        <item>o</item>
+        <item>ವೃಷಭ</item>
+        <item>Va</item>
+        <item>ಮೃಗಶಿರಾ</item>
+        <item>ಪೂರ್ವಾಷಾಢ</item>
+        <item>Bha</item>
+        <item>ಧನು</item>
+        <item>ಜಯ\10ಗುರುವಾರ</item>
+        <item>ಪೂರ್ಣ\10ಶನಿವಾರ</item>
+        <item>ನಂದ\10ಭಾನುವಾರ\10ಮಂಗಳವಾರ</item>
+        <item>ಮಿಥುನ</item>
+        <item>Ka</item>
+        <item>ಆರಿದ್ರ</item>
+        <item>ಮೂಲ</item>
+        <item>Ya</item>
+        <item>ವೃಶ್ಚಿಕ</item>
+        <item>AM</item>
+        <item>ಭದ್ರ\10ಸೋಮವಾರ\10ಬುಧವಾರ</item>
+        <item>OU</item>
+        <item>ಕರ್ಕಾಟಕ</item>
+        <item>Ha</item>
+        <item>ಪುನರ್ವಸು</item>
+        <item>ಜ್ಯೇಷ್ಠ</item>
+        <item>Na</item>
+        <item>ae</item>
+        <item>ತುಲಾ</item>
+        <item>ಕನ್ಯಾ</item>
+        <item>ಸಿಂಹ</item>
+        <item>LREE</item>
+        <item>Da</item>
+        <item>ಪುಷ್ಯ</item>
+        <item>ಅನುರಾಧ</item>
+        <item>RE</item>
+        <item>Ta</item>
+        <item>Ra</item>
+        <item>Pa</item>
+        <item>Ta</item>
+        <item>Ma</item>
+        <item>OO</item>
+        <item>ಆಶ್ಲೇಷ</item>
+        <item>e</item>
+        <item>ವಿಶಾಖ</item>
+        <item>ಸ್ವಾತಿ</item>
+        <item>ಚಿತ್ರ</item>
+        <item>ಹಸ್ತ</item>
+        <item>ಉತ್ತರ</item>
+        <item>ಪುಬ್ಬಾ</item>
+        <item>ಮಾಘ</item>
+        <item>AA</item>
+    </array>
+    <array name="satellites">
+        <item>ಮಾ</item>
+        <item>ಯ</item>
+        <item>ಅ</item>
+        <item>ಮೃ</item>
+        <item>ಕಾ</item>
+        <item>ಧೂ</item>
+        <item>ವ್ಯ</item>
+        <item>ಪ</item>
+        <item>ಇಂ</item>
+        <item>ಉ</item>
+    </array>
+    <array name="satellitesfull">
+        <item>ಮಾಂದಿ</item>
+        <item>ಯಮಘಂಟಕ</item>
+        <item>ಅರ್ಧ ಪ್ರಹಾರ</item>
+        <item>ಮೃತ್ಯು</item>
+        <item>ಕಾಲ</item>
+        <item>ಧೂಮ</item>
+        <item>ವ್ಯತೀಪಾತ</item>
+        <item>ಪರಿವೇಷ</item>
+        <item>ಇಂದ್ರ ಚಾಪ</item>
+        <item>ಉಪಕೇತು</item>
+    </array>
+    <array name="sayanadhiAvasthe">
+        <item>ಶಯನ</item>
+        <item>ಉಪವೇಶನ</item>
+        <item>ನೇತ್ರಪಾಣಿ</item>
+        <item>ಪ್ರಕಾಶನ</item>
+        <item>ಗಮನ</item>
+        <item>ಆಗಮನ</item>
+        <item>ಸಭಾ</item>
+        <item>ಆಗಮ</item>
+        <item>ಭೋಜನ</item>
+        <item>ನೃತ್ಯಲಿಪ್ಸ</item>
+        <item>ಕೌತುಕ</item>
+        <item>ನಿದ್ರಾ</item>
+    </array>
+    <array name="shashtiamsa_deity">
+        <item>1. ಘೋರ</item>
+        <item>2. ರಾಕ್ಷಸ</item>
+        <item>3. ದೇವಾ</item>
+        <item>4. ಕುಬೇರ</item>
+        <item>5. ಯಕ್ಷ</item>
+        <item>6. ಕಿನ್ನರ</item>
+        <item>7. ಭ್ರಷ್ಟ</item>
+        <item>8. ಕುಲಘ್ನ</item>
+        <item>9. ಗರಲ</item>
+        <item>10. ಅಗ್ನಿ</item>
+        <item>11. ಮಾಯಾ</item>
+        <item>12. ಯಮ</item>
+        <item>13. ಅಪಾಂಪತಿ</item>
+        <item>14. ಇಂದ್ರ</item>
+        <item>15. ಕಲಾ</item>
+        <item>16. ಸರ್ಪ</item>
+        <item>17. ಅಮೃತ</item>
+        <item>18. ಚಂದ್ರ</item>
+        <item>19. ಮೃದು</item>
+        <item>20. ಕೋಮಲ</item>
+        <item>21. ಪದ್ಮ</item>
+        <item>22. ವಿಷ್ಣು</item>
+        <item>23. ವಾಗೀಶ</item>
+        <item>24. ದಿಗಂಬರ</item>
+        <item>25. ದೇವಾ</item>
+        <item>26. ಆರ್ದ್ರಾ</item>
+        <item>27. ಕಲಿನಾಶ</item>
+        <item>28. ಕ್ಷಿತೀಶ</item>
+        <item>29. ಕಮಲಾಕರ</item>
+        <item>30. ಮಂದಾತ್ಮಜ</item>
+        <item>31. ಮೃತ್ಯು</item>
+        <item>32. ಕಾಲ</item>
+        <item>33. ದಾವಾಗ್ನಿ</item>
+        <item>34. ಘೋರ</item>
+        <item>35. ಅಧಮ</item>
+        <item>36. ಕಂಟಕ</item>
+        <item>37. ಸುಧಾ</item>
+        <item>38. ಅಮೃತ</item>
+        <item>39. ಪೂರ್ಣಚಂದ್ರ</item>
+        <item>40. ವಿಷದಗ್ಧ</item>
+        <item>41. ಕುಲನಾಶ</item>
+        <item>42. ಮುಖ್ಯ</item>
+        <item>43. ವಂಶಕ್ಷಯ</item>
+        <item>44. ಉತ್ಪಾತ</item>
+        <item>45. ಕಲಾರೂಪ</item>
+        <item>46. ಸೌಮ್ಯ</item>
+        <item>47. ಮೃದು</item>
+        <item>48. ಸುಶೀತಲ</item>
+        <item>49. ದಂಷ್ಟ್ರಾಕರಾಲ</item>
+        <item>50. ಇಂದುಮುಖ</item>
+        <item>51. ಪ್ರವೀಣ</item>
+        <item>52. ಕಾಲಾಗ್ನಿ</item>
+        <item>53. ದಂಡಾಯುಧ</item>
+        <item>54. ನಿರ್ಮಲ</item>
+        <item>55. ಶುಭ</item>
+        <item>56. ಅಶುಭ</item>
+        <item>57. ಅತಿಶೀತಲ</item>
+        <item>58. ಸುಧಾಪಯಃ</item>
+        <item>59. ಭ್ರಮಣ</item>
+        <item>60. ಇಂದುರೇಖಾ</item>
+    </array>
+    <array name="sign">
+        <item>ಮೇಷ</item>
+        <item>ವೃಷಭ</item>
+        <item>ಮಿಥುನ</item>
+        <item>ಕರ್ಕಾಟಕ</item>
+        <item>ಸಿಂಹ</item>
+        <item>ಕನ್ಯಾ</item>
+        <item>ತುಲಾ</item>
+        <item>ವೃಶ್ಚಿಕ</item>
+        <item>ಧನು</item>
+        <item>ಮಕರ</item>
+        <item>ಕುಂಭ</item>
+        <item>ಮೀನ</item>
+    </array>
+    <array name="signTatva">
+        <item>Fire</item>
+        <item>Earth</item>
+        <item>Air</item>
+        <item>Water</item>
+    </array>
+    <array name="sign_san">
+        <item>ಮೇಷ</item>
+        <item>ವೃಷಭ</item>
+        <item>ಮಿಥುನ</item>
+        <item>ಕರ್ಕಾಟಕ</item>
+        <item>ಸಿಂಹ</item>
+        <item>ಕನ್ಯಾ</item>
+        <item>ತುಲಾ</item>
+        <item>ವೃಶ್ಚಿಕ</item>
+        <item>ಧನು</item>
+        <item>ಮಕರ</item>
+        <item>ಕುಂಭ</item>
+        <item>ಮೀನ</item>
+    </array>
+    <array name="solarmonth">
+        <item>ಮೇಷ</item>
+        <item>ವೃಷಭ</item>
+        <item>ಮಿಥುನ</item>
+        <item>ಕರ್ಕಾಟಕ</item>
+        <item>ಸಿಂಹ</item>
+        <item>ಕನ್ಯಾ</item>
+        <item>ತುಲಾ</item>
+        <item>ವೃಶ್ಚಿಕ</item>
+        <item>ಧನು</item>
+        <item>ಮಕರ</item>
+        <item>ಕುಂಭ</item>
+        <item>ಮೀನ</item>
+    </array>
+    <array name="starLords">
+        <item>ಕೇತು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ರವಿ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಕುಜ</item>
+        <item>ರಾಹು</item>
+        <item>ಗುರು</item>
+        <item>ಶನಿ</item>
+        <item>ಬುಧ</item>
+    </array>
+    <array name="starRashi">
+        <item>ಅಶ್ವಿನಿ, ಮೇಷ</item>
+        <item>ಭರಣಿ, ಮೇಷ</item>
+        <item>ಕೃತ್ತಿಕಾ, ಮೇಷ</item>
+        <item>ಕೃತ್ತಿಕಾ, ವೃಷಭ</item>
+        <item>ರೋಹಿಣಿ, ವೃಷಭ</item>
+        <item>ಮೃಗಶಿರಾ, ವೃಷಭ</item>
+        <item>ಮೃಗಶಿರಾ, ಮಿಥುನ</item>
+        <item>ಆರಿದ್ರ, ಮಿಥುನ</item>
+        <item>ಪುನರ್ವಸು, ಮಿಥುನ</item>
+        <item>ಪುನರ್ವಸು, ಕರ್ಕಾಟಕ</item>
+        <item>ಪುಷ್ಯ, ಕರ್ಕಾಟಕ</item>
+        <item>ಆಶ್ಲೇಷ, ಕರ್ಕಾಟಕ</item>
+        <item>ಮಘಾ, ಸಿಂಹ</item>
+        <item>ಪುಬ್ಬಾ, ಸಿಂಹ</item>
+        <item>ಉತ್ತರ, ಸಿಂಹ</item>
+        <item>ಉತ್ತರ, ಕನ್ಯಾ</item>
+        <item>ಹಸ್ತ, ಕನ್ಯಾ</item>
+        <item>ಚಿತ್ರ, ಕನ್ಯಾ</item>
+        <item>ಚಿತ್ರ, ತುಲಾ</item>
+        <item>ಸ್ವಾತಿ, ತುಲಾ</item>
+        <item>ವಿಶಾಖ, ತುಲಾ</item>
+        <item>ವಿಶಾಖ, ವೃಶ್ಚಿಕ</item>
+        <item>ಅನುರಾಧ, ವೃಶ್ಚಿಕ</item>
+        <item>ಜ್ಯೇಷ್ಠ, ವೃಶ್ಚಿಕ</item>
+        <item>ಮೂಲ, ಧನು</item>
+        <item>ಪೂರ್ವಾಷಾಢ, ಧನು</item>
+        <item>ಉತ್ತರಾಷಾಡ, ಧನು</item>
+        <item>ಉತ್ತರಾಷಾಡ, ಮಕರ</item>
+        <item>ಶ್ರವಣ, ಮಕರ</item>
+        <item>ಧನಿಷ್ಠ, ಮಕರ</item>
+        <item>ಧನಿಷ್ಠ, ಕುಂಭ</item>
+        <item>ಶತಭಿಷಾ, ಕುಂಭ</item>
+        <item>ಪೂರ್ವಭಾದ್ರ, ಕುಂಭ</item>
+        <item>ಪೂರ್ವಭಾದ್ರ, ಮೀನ</item>
+        <item>ಉತ್ತರಾಭಾದ್ರ, ಮೀನ</item>
+        <item>ರೇವತಿ, ಮೀನ</item>
+    </array>
+    <array name="star_list">
+        <item>ಒತ್ತಡ/ಉದ್ವೇಗ</item>
+        <item>ಅದೃಷ್ಟ ಒಲಿಯುವುದು</item>
+        <item>ಪ್ರಯಾಣ ಮಾಡುವಾಗ ಜಾಗರೂಕರಾಗಿರಿ</item>
+        <item>ವಿಕೃತ ಸಂತೋಷ</item>
+        <item>ಕೆಲಸದಲ್ಲಿ ಜಯ ದೊರೆಯುವುದಿಲ್ಲ</item>
+        <item>ನಿಮ್ಮ ಪರವಾದ ದಿನ</item>
+        <item>ಮಾನಸಿಕ ತೊಂದರೆ/ನೋವು</item>
+        <item>ಗೆಳೆತನ ಅಭಿವೃದ್ಧಿ</item>
+        <item>ಪ್ರೀತಿಸುವ ಗೆಳೆಯರ ಭೇಟಿ</item>
+        <item>ಕರ್ಮ</item>
+        <item>ಸಾಮಾಜಿಕ ಬಹಿಷ್ಕಾರ</item>
+        <item>ತೊಂದರೆದಾಯಕ ದಿನ</item>
+        <item>ಅತ್ತ್ಯುತ್ತಮ</item>
+        <item>ಪ್ರತಿನಿತ್ಯದ ಕಾರ್ಯದಲ್ಲಿ ತೊಂದರೆ</item>
+        <item>ಭಾಂದವ್ಯ ದಲ್ಲಿ ಹೆಚ್ಚಳ</item>
+        <item>ಜಗಳ</item>
+        <item>ಕಲ್ಯಾಣ/ನೆಮ್ಮದಿ</item>
+        <item>ಸಂಪತ್ತಿಗೆ ಆಸೆ ಪಡದಿರು</item>
+        <item>ಖಿನ್ನತೆ/ಜಿಗುಪ್ಸೆ/ನಿರಾಶೆ</item>
+        <item>ಎಲ್ಲವೂ ಒಳಿತಾಗುವುದು</item>
+        <item>ಸರಿಯಾದ ಸಮಯಕ್ಕೆ ಒದಗದು</item>
+        <item>ಅಶುಭ</item>
+        <item>ತೊಂದರೆ ಆಗುವುದು</item>
+        <item>ಸ್ಥಾನ/ಮಾನ/ಗೌರವ</item>
+        <item>ಘನತೆ/ಪ್ರತಿಷ್ಠೆ ಉಂಟಾಗುವುದು</item>
+        <item>ತಾನು ತಿಳಿದದ್ದೇ ಸತ್ಯ ಎಂಬ ವಾದ</item>
+        <item>ಗೌರವಿಸಲ್ಪಡುವುದು</item>
+    </array>
+    <array name="stars">
+        <item>ಅಶ್ವಿನಿ</item>
+        <item>ಭರಣಿ</item>
+        <item>ಕೃತ್ತಿಕಾ</item>
+        <item>ರೋಹಿಣಿ</item>
+        <item>ಮೃಗಶಿರಾ</item>
+        <item>ಆರಿದ್ರ</item>
+        <item>ಪುನರ್ವಸು</item>
+        <item>ಪುಷ್ಯ</item>
+        <item>ಆಶ್ಲೇಷ</item>
+        <item>ಮಘಾ</item>
+        <item>ಪುಬ್ಬಾ</item>
+        <item>ಉತ್ತರ</item>
+        <item>ಹಸ್ತ</item>
+        <item>ಚಿತ್ರ</item>
+        <item>ಸ್ವಾತಿ</item>
+        <item>ವಿಶಾಖ</item>
+        <item>ಅನುರಾಧ</item>
+        <item>ಜ್ಯೇಷ್ಠ</item>
+        <item>ಮೂಲ</item>
+        <item>ಪೂರ್ವಾಷಾಢ</item>
+        <item>ಉತ್ತರಾಷಾಡ</item>
+        <item>ಶ್ರವಣ</item>
+        <item>ಧನಿಷ್ಠ</item>
+        <item>ಶತಭಿಷಾ</item>
+        <item>ಪೂರ್ವಭಾದ್ರ</item>
+        <item>ಉತ್ತರಾಭಾದ್ರ</item>
+        <item>ರೇವತಿ</item>
+    </array>
+    <array name="sthridheerga">
+        <item>ಅಧಮ</item>
+        <item>ಮಧ್ಯಮ</item>
+        <item>ಉತ್ತಮ</item>
+    </array>
+    <array name="sudharshanaDivisions">
+        <item>ಗ್ರಹಗಳು</item>
+        <item>ರಾಶಿ - ವ1</item>
+        <item>ಹೋರಾ - ವ2</item>
+        <item>ದ್ರೇಕ್ಕಾಣ - ವ3</item>
+        <item>ಸಪ್ತಾಂಶ - ವ7</item>
+        <item>ನವಾಂಶ - ವ9</item>
+        <item>ದ್ವಾದಶಾಂಶ - ವ12</item>
+        <item>ತ್ರಿಂಶಾಂಶ - ವ30</item>
+        <item>ಶುಭ</item>
+        <item>ಅಶುಭ</item>
+        <item>ಪರಿಣಾಮ</item>
+    </array>
+    <array name="swara">
+        <item>ಚು, ಚೆ, ಚೊ, ಲ</item>
+        <item>ಲಿ, ಲು, ಲೆ, ಲೊ</item>
+        <item>ಅ, ಇ, ಉ, ಎ</item>
+        <item>ಒ, ವ, ವಿ, ವು</item>
+        <item>ವೆ, ವೊ, ಕ, ಕಿ</item>
+        <item>ಕು, ಘ, ಙ, ಛ</item>
+        <item>ಕೆ, ಕೊ, ಹ, ಹಿ</item>
+        <item>ಹೂ, ಹೆ, ಹೊ, ಡ</item>
+        <item>ಡಿ, ಡು, ಡೆ, ಡೊ</item>
+        <item>ಮ, ಮಿ, ಮು, ಮೆ</item>
+        <item>ಮೊ, ಟ, ಟಿ, ಟು</item>
+        <item>ಟೆ, ಟೊ, ಪ, ಪಿ</item>
+        <item>ಪು, ಷ, ಣ, ಠ</item>
+        <item>ಪೆ, ಪೊ, ರ, ರಿ</item>
+        <item>ರು, ರೆ, ರೊ, ತ</item>
+        <item>ತಿ, ತು, ತೆ, ತೊ</item>
+        <item>ನ, ನಿ, ನು, ನೆ</item>
+        <item>ನೊ, ಯ, ಯಿ, ಯು</item>
+        <item>ಯೆ, ಯೊ, ಬ, ಬಿ</item>
+        <item>ಬು, ಧ, ಭ, ಢ</item>
+        <item>ಬೆ, ಬೊ, ಜ, ಜಿ</item>
+        <item>ಶಿ, ಶೂ, ಶೆ, ಶೊ</item>
+        <item>ಗ, ಗಿ, ಗು, ಗೆ</item>
+        <item>ಗೊ, ಸ, ಸಿ, ಸು</item>
+        <item>ಸೆ, ಸೊ, ದ, ದಿ</item>
+        <item>ದು, ಖ, ಝ, ಥ</item>
+        <item>ದೆ, ದೊ, ಚ, ಚಿ</item>
+    </array>
+    <array name="tara">
+        <item>ಜನ್ಮ</item>
+        <item>ಸಂಪತ್</item>
+        <item>ವಿಪ್ಪತ್</item>
+        <item>ಕ್ಷೇಮ</item>
+        <item>ಪ್ರತ್ಯಕ್</item>
+        <item>ಸಾಧನ</item>
+        <item>ವದ</item>
+        <item>ಮಿತ್ರ</item>
+        <item>ಪರಮ ಮಿತ್ರ</item>
+    </array>
+    <array name="tarabala">
+        <item>Not good\10\10 \10Good for devotional tasks, physical body effort might require. Not Good - mind problems - mental torture - (Third pada - worse).\10 \10Remedy : Saka Danam --Yellow Pumpkin, Leafy Vegetable</item>
+        <item>Very good\10 \10Excellent for business – comforts – Financial gains – (Budha)</item>
+        <item>Bad\10 \10Suggesting no business deals – expenditure – discredited – people might mis understands – Work may not get finished – clashes indicated.\10 \10Remedy : Jaggery Danam</item>
+        <item>Good\10 \10Mental Confidence – Work can be finished – comforts – happy life indicated – good for journeys – safe – no bad – no negative.</item>
+        <item>Not Good\10 \10Not suggested for business deals – Not good – Danger – Accidents – harm for business deals indicated – harm for career path indicated.\10 \10Remedy : Salt Danam</item>
+        <item>Very Good\10 \10Very good – wealth – fame – work will be done – help others will get you wealth and fame – new deals/contracts – pending work from others might be done.</item>
+        <item>Totally Bad\10 \10Bad day for new work – Not Good – Financial losses – Difficulties – unnecessary expenses will be more - wandering – Totally bad.\10 \10Remedy: Should be avoided. If inevitable Tila Sahita Suvrana Danam (Seseme seeds + Gold)</item>
+        <item>Good\10 \10Good – can help in new friendships – comfort –happiness - creative – unexpected happiness indicated - sexual pleasure indicated</item>
+        <item>Good\10 \10Good – pending work will be done – financial gains indicated – effort is required – new friendships.</item>
+    </array>
+    <array name="tatva">
+        <item>ಅಗ್ನಿ[ಗ]</item>
+        <item>ವಾಯು[ಹೆ]</item>
+        <item>ಆಕಾಶ[ಗ]</item>
+        <item>ಪೃಥ್ವಿ[ಗ]</item>
+        <item>ಜಲ[ಹೆ]</item>
+    </array>
+    <array name="tatvalord">
+        <item>ರವಿ/ಕುಜ</item>
+        <item>ಶನಿ</item>
+        <item>ಗುರು</item>
+        <item>ಬುಧ</item>
+        <item>ಚಂದ್ರ/ಶುಕ್ರ</item>
+    </array>
+    <array name="thithi">
+        <item>ಶುಕ್ಲ ಪ್ರತಿಪತ್</item>
+        <item>ಶುಕ್ಲ ದ್ವಿತೀಯ</item>
+        <item>ಶುಕ್ಲ ತೃತೀಯ</item>
+        <item>ಶುಕ್ಲ ಚತುರ್ಥಿ</item>
+        <item>ಶುಕ್ಲ ಪಂಚಮಿ</item>
+        <item>ಶುಕ್ಲ ಷಷ್ಠಿ</item>
+        <item>ಶುಕ್ಲ ಸಪ್ತಮಿ</item>
+        <item>ಶುಕ್ಲ ಅಷ್ಟಮಿ</item>
+        <item>ಶುಕ್ಲ ನವಮಿ</item>
+        <item>ಶುಕ್ಲ ದಶಮಿ</item>
+        <item>ಶುಕ್ಲ ಏಕಾದಶಿ</item>
+        <item>ಶುಕ್ಲ ದ್ವಾದಶಿ</item>
+        <item>ಶುಕ್ಲ ತ್ರಯೋದಶಿ</item>
+        <item>ಶುಕ್ಲ ಚತುರ್ದಶಿ</item>
+        <item>ಪೌರ್ಣಿಮೆ</item>
+        <item>ಕೃಷ್ಣ ಪ್ರತಿಪತ್</item>
+        <item>ಕೃಷ್ಣ ದ್ವಿತೀಯ</item>
+        <item>ಕೃಷ್ಣ ತೃತೀಯ</item>
+        <item>ಕೃಷ್ಣ ಚತುರ್ಥಿ</item>
+        <item>ಕೃಷ್ಣ ಪಂಚಮಿ</item>
+        <item>ಕೃಷ್ಣ ಷಷ್ಠಿ</item>
+        <item>ಕೃಷ್ಣ ಸಪ್ತಮಿ</item>
+        <item>ಕೃಷ್ಣ ಅಷ್ಟಮಿ</item>
+        <item>ಕೃಷ್ಣ ನವಮಿ</item>
+        <item>ಕೃಷ್ಣ ದಶಮಿ</item>
+        <item>ಕೃಷ್ಣ ಏಕಾದಶಿ</item>
+        <item>ಕೃಷ್ಣ ದ್ವಾದಶಿ</item>
+        <item>ಕೃಷ್ಣ ತ್ರಯೋದಶಿ</item>
+        <item>ಕೃಷ್ಣ ಚತುರ್ದಶಿ</item>
+        <item>ಅಮಾವಾಸ್ಯ</item>
+    </array>
+    <array name="thithiClass">
+        <item>ನಂದ</item>
+        <item>ಭದ್ರ</item>
+        <item>ಜಯ</item>
+        <item>ರಿಕ್ತ</item>
+        <item>ಪೂರ್ಣ</item>
+    </array>
+    <array name="thithiDeity">
+        <item>ಅಗ್ನಿ</item>
+        <item>ಬ್ರಹ್ಮ</item>
+        <item>ಗೌರಿ</item>
+        <item>ಗಣೇಶ</item>
+        <item>ಸರ್ಪ</item>
+        <item>ಕಾರ್ತಿಕೇಯ</item>
+        <item>ಸೂರ್ಯ</item>
+        <item>ಶಿವ</item>
+        <item>ದುರ್ಗಾ</item>
+        <item>ಯಮ</item>
+        <item>ವಿಶ್ವೇದೇವ</item>
+        <item>ಹರಿ</item>
+        <item>ಕಾಮ</item>
+        <item>ಶಿವ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಅಗ್ನಿ</item>
+        <item>ಬ್ರಹ್ಮ</item>
+        <item>ಗೌರಿ</item>
+        <item>ಗಣೇಶ</item>
+        <item>ಸರ್ಪ</item>
+        <item>ಕಾರ್ತಿಕೇಯ</item>
+        <item>ಸೂರ್ಯ</item>
+        <item>ಶಿವ</item>
+        <item>ದುರ್ಗಾ</item>
+        <item>ಯಮ</item>
+        <item>ವಿಶ್ವೇದೇವ</item>
+        <item>ಹರಿ</item>
+        <item>ಕಾಮ</item>
+        <item>ಶಿವ</item>
+        <item>ಪಿತೃ</item>
+    </array>
+    <array name="thithiEffect">
+        <item>ಅಶುಭ</item>
+        <item>ಮಧ್ಯಮ</item>
+        <item>ಶುಭ</item>
+    </array>
+    <array name="thithiLord">
+        <item>ಶುಕ್ರ</item>
+        <item>ಬುಧ</item>
+        <item>ಕುಜ</item>
+        <item>ಶನಿ</item>
+        <item>ಗುರು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ಬುಧ</item>
+        <item>ಕುಜ</item>
+        <item>ಶನಿ</item>
+        <item>ಗುರು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ಬುಧ</item>
+        <item>ಕುಜ</item>
+        <item>ಶನಿ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ಬುಧ</item>
+        <item>ಕುಜ</item>
+        <item>ಶನಿ</item>
+        <item>ಗುರು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ಬುಧ</item>
+        <item>ಕುಜ</item>
+        <item>ಶನಿ</item>
+        <item>ಗುರು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ಬುಧ</item>
+        <item>ಕುಜ</item>
+        <item>ಶನಿ</item>
+        <item>ರವಿ</item>
+    </array>
+    <array name="thithiLordSanjayRath">
+        <item>ರವಿ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಕುಜ</item>
+        <item>ಬುಧ</item>
+        <item>ಗುರು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ಶನಿ</item>
+        <item>ರಾಹು</item>
+        <item>ರವಿ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಕುಜ</item>
+        <item>ಬುಧ</item>
+        <item>ಗುರು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ಶನಿ</item>
+        <item>ರವಿ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಕುಜ</item>
+        <item>ಬುಧ</item>
+        <item>ಗುರು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ಶನಿ</item>
+        <item>ರಾಹು</item>
+        <item>ರವಿ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಕುಜ</item>
+        <item>ಬುಧ</item>
+        <item>ಗುರು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ರಾಹು</item>
+    </array>
+    <array name="thithiTatva">
+        <item>ಜಲ</item>
+        <item>ಪ್ರಿಥ್ವಿ</item>
+        <item>ಅಗ್ನಿ</item>
+        <item>ವಾಯು</item>
+        <item>ಆಕಾಶ</item>
+        <item>ಜಲ</item>
+        <item>ಪ್ರಿಥ್ವಿ</item>
+        <item>ಅಗ್ನಿ</item>
+        <item>ವಾಯು</item>
+        <item>ಆಕಾಶ</item>
+        <item>ಜಲ</item>
+        <item>ಪ್ರಿಥ್ವಿ</item>
+        <item>ಅಗ್ನಿ</item>
+        <item>ವಾಯು</item>
+        <item>ಆಪ</item>
+        <item>ಜಲ</item>
+        <item>ಪ್ರಿಥ್ವಿ</item>
+        <item>ಅಗ್ನಿ</item>
+        <item>ವಾಯು</item>
+        <item>ಆಕಾಶ</item>
+        <item>ಜಲ</item>
+        <item>ಪ್ರಿಥ್ವಿ</item>
+        <item>ಅಗ್ನಿ</item>
+        <item>ವಾಯು</item>
+        <item>ಆಕಾಶ</item>
+        <item>ಜಲ</item>
+        <item>ಪ್ರಿಥ್ವಿ</item>
+        <item>ಅಗ್ನಿ</item>
+        <item>ವಾಯು</item>
+        <item>ತೇಜೋ</item>
+    </array>
+    <array name="thithiVaara">
+        <item>ಸಿದ್ಧ</item>
+        <item>ಮೃತ್ಯು</item>
+        <item>ಕಕ್ರಚಾ</item>
+        <item>ಸಂವರ್ತಕ</item>
+        <item>ದಗ್ಧ</item>
+        <item>ವಿಷ</item>
+        <item>ಹುತಾಸನ</item>
+    </array>
+    <array name="timeDiv">
+        <item>0–24</item>
+        <item>ಬೆಳಿಗ್ಗೆ</item>
+        <item>ರಾತ್ರಿ</item>
+    </array>
+    <array name="transitGeneralDateSpin">
+        <item>Year</item>
+        <item>Month</item>
+        <item>Day</item>
+    </array>
+    <array name="transitGeneralSpin">
+        <item>ವರ್ಷ</item>
+        <item>ತಿಂಗಳು</item>
+        <item>ದಿನ</item>
+        <item>ಗಂಟೆ</item>
+        <item>ನಿಮಿಷ</item>
+        <item>ಸೆಕೆಂಡ್</item>
+    </array>
+    <array name="transitplanetDetails">
+        <item>ಹೆಸರು</item>
+        <item>ದಿಕ್ಕು</item>
+        <item>ಅಸ್ತ?</item>
+        <item>ಸ್ಪುಟ</item>
+        <item>ರಾಶಿ</item>
+        <item>ರಾಶ್ಯಾಧಿಪತಿ</item>
+        <item>ನಕ್ಷತ್ರ</item>
+        <item>ಪಾದ</item>
+        <item>ನಕ್ಷತ್ರಾಧಿಪತಿ</item>
+        <item>Sub Lord</item>
+        <item>Sub-Sub Lord</item>
+    </array>
+    <array name="transitplanets">
+        <item>ರವಿ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಕುಜ</item>
+        <item>ಬುಧ</item>
+        <item>ಗುರು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ಶನಿ</item>
+        <item>ರಾಹು</item>
+    </array>
+    <array name="trees">
+        <item>ಕಾಸರಕ</item>
+        <item>ನೆಲ್ಲಿ</item>
+        <item>ಅತ್ತಿ</item>
+        <item>ನೇರಳೆ</item>
+        <item>ಖದಿರ</item>
+        <item>ಮತ್ತಿ</item>
+        <item>ಬಿದಿರು</item>
+        <item>ಅಶ್ವಥ</item>
+        <item>ಹೊನ್ನೆ</item>
+        <item>ಗೋಳಿ</item>
+        <item>ಪಾಲಾಶ</item>
+        <item>ಸಣ್ಣಗೋಳಿ</item>
+        <item>ಅಂಬಟೆ</item>
+        <item>ಶ್ರೀವೃಕ್ಷ</item>
+        <item>ಚಳ್ಳಂಗ್ಯಾ</item>
+        <item>ಅಂಕೋಲೆ</item>
+        <item>ರೆಂಜೆ</item>
+        <item>ಸರಲಿ</item>
+        <item>ಚಂದಳಿಕೆ</item>
+        <item>ನೀರ್ಮಾವು</item>
+        <item>ಹಲಸು</item>
+        <item>ಎಕ್ಕೆ</item>
+        <item>ಶಮಿ</item>
+        <item>ಕದಂಬ</item>
+        <item>ಮಾವು</item>
+        <item>ನಿಂಬೆ (ಬೇವು)</item>
+        <item>ನಾಣಿಲು</item>
+    </array>
+    <array name="vaisheshikamsa10">
+        <item>@null</item>
+        <item>1</item>
+        <item>2 ಪಾರಿಜಾತ</item>
+        <item>3 ಉತ್ತಮ</item>
+        <item>4 ಗೋಪುರ</item>
+        <item>5 ಸಿಂಹಾಸನ</item>
+        <item>6 ಪಾರಾವತ</item>
+        <item>7 ದೇವಲೋಕ</item>
+        <item>8 ಬ್ರಹ್ಮಲೋಕ</item>
+        <item>9 ಶಕ್ರವಾಹನ</item>
+        <item>10 ಶ್ರೀಧಾಮ</item>
+    </array>
+    <array name="vaisheshikamsa16">
+        <item>@null</item>
+        <item>1</item>
+        <item>2 ಭೇದಕ</item>
+        <item>3 ಕುಸುಮ</item>
+        <item>4 ನಾಗಪುಷ್ಪ</item>
+        <item>5 ಕಂದುಕ</item>
+        <item>6 ಕೇರಲ</item>
+        <item>7 ಕಲ್ಪವೃಕ್ಷ</item>
+        <item>8 ಚಂದನವನ</item>
+        <item>9 ಪೂರ್ಣಚಂದ್ರ</item>
+        <item>10 ಉಚ್ಚೈಶ್ರವ</item>
+        <item>11 ಧನ್ವಂತರಿ</item>
+        <item>12 ಸೂರ್ಯಕಾಂತ</item>
+        <item>13 ವಿದ್ರುಮ</item>
+        <item>14 ಶಕ್ರಾಸಿಂಹಾಸನ</item>
+        <item>15 ಗೋಲಕ</item>
+        <item>16 ಶ್ರೀವಲ್ಲಭ</item>
+    </array>
+    <array name="vaisheshikamsa6">
+        <item>@null</item>
+        <item>1</item>
+        <item>2 ಕುಂಶುಕ</item>
+        <item>3 ವ್ಯಂಜನ</item>
+        <item>4 ಚಾಮರ</item>
+        <item>5 ಛತ್ರ</item>
+        <item>6 ಕುಂಡಲ</item>
+    </array>
+    <array name="vaisheshikamsa7">
+        <item>@null</item>
+        <item>1</item>
+        <item>2 ಕುಂಶುಕ</item>
+        <item>3 ವ್ಯಂಜನ</item>
+        <item>4 ಚಾಮರ</item>
+        <item>5 ಛತ್ರ</item>
+        <item>6 ಕುಂಡಲ</item>
+        <item>7 ಮುಕುಟ</item>
+    </array>
+    <array name="veda">
+        <item>ಗ್ರಹಗಳು</item>
+        <item>ಜನ್ಮ ನಕ್ಷತ್ರದಿಂದ</item>
+        <item>ತಾರಾ</item>
+        <item>ಮೂರ್ತಿ ನಿರ್ಣಯ</item>
+        <item>ವೇಧ</item>
+        <item>ವಿಪರೀತ ವೇಧ</item>
+        <item>ಲತ್ತ ?</item>
+        <item>BAV ಬಿಂದು</item>
+        <item>SAV ಬಿಂದು</item>
+    </array>
+    <array name="vimshopaka">
+        <item>ಹೆಸರು</item>
+        <item>ಕ್ಷೇತ್ರ</item>
+        <item>ಉಚ್ಚ</item>
+        <item>ಹುಡ್ಡ</item>
+        <item>ದ್ರೇಕ್ಕಾಣ</item>
+        <item>ನವಾಂಶ</item>
+        <item>ಒಟ್ಟು</item>
+    </array>
+    <array name="western_aspect">
+        <item>Conjunction</item>
+        <item>Vigintile</item>
+        <item>Quindecile</item>
+        <item>Semi-Sextile</item>
+        <item>Decile</item>
+        <item>Semi-Square</item>
+        <item>Sextile</item>
+        <item>Quintile</item>
+        <item>Square</item>
+        <item>Tredicile</item>
+        <item>Trine</item>
+        <item>Sesqui-Quadra</item>
+        <item>Biquintile</item>
+        <item>Quincunx</item>
+        <item>Opposition</item>
+    </array>
+    <array name="yogaDeity">
+        <item>ವಿಶ್ವೇದೇವ</item>
+        <item>ಮಾರುತ್</item>
+        <item>ಹಿರಣ್ಯಗರ್ಭ</item>
+        <item>ದುರ್ಗಾ</item>
+        <item>ಪ್ರಿಥ್ವಿ</item>
+        <item>ಅಧಿತಿ</item>
+        <item>ರವಿ</item>
+        <item>ರಜನಿ</item>
+        <item>ಇಂದ್ರ</item>
+        <item>ಮಾರುತ್</item>
+        <item>ಮಾರುತ್</item>
+        <item>ಪ್ರಗ್ನಿ</item>
+        <item>ಅಗ್ನಿ</item>
+        <item>ಹರಿ</item>
+        <item>ಇಂದ್ರ</item>
+        <item>ಹಿರಣ್ಯ</item>
+        <item>ವಿಶ್ವೇದೇವ</item>
+        <item>ವಾಯು</item>
+        <item>ಪವಮಾನಸೋಮ</item>
+        <item>ಪ್ರಿಥ್ವಿ</item>
+        <item>ಇಂದ್ರ</item>
+        <item>ವಿಶ್ವೇದೇವ</item>
+        <item>ಮಾರುತ್</item>
+        <item>ಇಂದ್ರ</item>
+        <item>ಬ್ರಹ್ಮ</item>
+        <item>ಇಂದ್ರ</item>
+        <item>ಅಗ್ನಿ</item>
+    </array>
+    <array name="yogaDetails">
+        <item>ಸೌಮ್ಯ ಗ್ರಹರಿಂದ ಉಭಯಾಚರಿ ಯೋಗವಾಗಿದ್ದರೆ ರಾಜಾನೋ ರಾಜ ಸಮಾನನೋ ಆಗಿ, ಧನಿಕನೂ, ಸುಖವಂತನೂ, ಸನ್ನಡತೆಯವನೂ, ದಯಾಪರನೂ ಆಗುತ್ತಾನೆ. ಪಾಪರಿಂದ ಉಭಯಾಚರಿ ಯೋಗವಾಗಿದ್ದರೆ ಪಾಪಕೃತ್ಯವೆಸುಗುವಾತ, ರೋಗಿ, ಪರಕಾರ್ಯಾಸಕ್ತ, ದರಿದ್ರನೂ ಆಗುತ್ತಾನೆ</item>
+        <item>ರವಿಯ ೨ನೇ ಸ್ಥಾನದಲ್ಲಿ ಶುಭರಿಂದ ವೇಶಿಯೋಗವಾಗಿದ್ದರೆ ನಿಪುಣನು, ಮಹಾದಾನಿಯು, ವಿದ್ಯಾವಂತ, ವಿನೋದಿ, ಸುಖಿ, ಧನಿಕ, ಕೀರ್ತಿವಂತ, ಬಲಾಢ್ಯನೂ ಆಗುತ್ತಾನೆ. ಪಾಪರಿಂದ ವೇಶಿಯೋಗವಾಗಿದ್ದರೆ ವಿದೇಶವಾಸಿ, ಅತಿಮೂರ್ಖ, ಕಾಮಾತುರ, ಹಿಂಸಾಪ್ರಿಯ, ವಿಕಾರ ಮುಖದವನು ಆಗುತ್ತಾನೆ.</item>
+        <item>ರವಿಯ ೧೨ನೇ ಸ್ಥಾನದಲ್ಲಿ ಶುಭಗ್ರಹರಿಂದ ವಾಸಿಯೋಗವಾಗಿದ್ದರೆ, ಜಾತಕನು ಒಳ್ಳೆಯ ನಡತೆಯವನು, ವಾಕ್ಚತುರನು, ಧನಿಕ, ಭಯರಹಿತನು, ಶತ್ರುಜಿತನು ಆಗುತ್ತಾನೆ. ರವಿಯ ೧೨ನೇ ಸ್ಥಾನದಲ್ಲಿ ಪಾಪರಿಂದ ಈ ಯೋಗವಾಗಿದ್ದರೆ ದುರ್ಜನರಲ್ಲಿ ಬೆರೆಯುವಾತ, ಪಾಪಾತ್ಮನು, ಧನಸುಖಾದಿ ಹೀನನು ಆಗುತ್ತಾನೆ</item>
+        <item>ಆಯಾ ಸಮಯಕ್ಕೆ ಇಚ್ಚಿಸಿದ ಪದಾರ್ಥವು ಲಭಿಸಿ ಸುಖಭೋಗ, ಭಾಗ್ಯವನ್ನನುಭವಿಸುತ್ತಾನೆ, ಧನಿಕನು, ವಾಹನದೊಡೆಯನು, ದಾನ ಮಾಡುವಾತ, ಒಳ್ಳೆಯ ಕೆಲಸಗಾರರಿವಾತನಾಗುತ್ತಾನೆ. ಕುಜ-ಬುಧರು ಚಂದ್ರನ ದ್ವಿದ್ವಾದಶದಲ್ಲಿ ಇದ್ದರೆ ಅಸತ್ಯವಾದಿ, ಗುಣವಂತ, ನಿಪುಣ, ಮೋಸಗಾರ, ಪರಸ್ತ್ರೀರತ; ಕುಜ-ಗುರು ಇದ್ದರೆ ಸ್ವಕಾರ್ಯನಿರತ, ವೈಭವಜೀವಿ, ಯಶೋವಂತ, ಶತ್ರುಪೀಡಿತ, ಸ್ವಂತ ಮನೆಯಲ್ಲಿರುವಾತ; ಕುಜ-ಶುಕ್ರರು ಇದ್ದರೆ ದೇಹಶ್ರಮ, ಐಶ್ವರ್ಯವಂತ, ಕ್ರೂರಿ, ಸುಂದರ, ಭಯವಿಲ್ಲದವನು; ಕುಜ-ಶನಿ ಇದ್ದರೆ ಕೆಟ್ಟ ಸ್ತ್ರೀ ಸಂಸರ್ಗಿ, ಕೋಪಶೀಲ, ಧನಿಕನು, ಚಾಡಿಕೋರ, ತೃಪ್ತಿ ಇಲ್ಲದಾತ. ಬುಧ-ಗುರು ಇದ್ದರೆ ಧರ್ಮಾತೃ, ಶಾಸ್ತ್ರವೇತ್ತ, ವಾಗ್ಮಿ, ಕವಿ, ಸಜ್ಜನಪೂಜಿತ, ಕೀರ್ತಿವಂತ; ಬುಧ-ಶುಕ್ರರ ಮದ್ಯದಲ್ಲಿ ಚಂದ್ರ ಇದ್ದರೆ ದೇಶಾಂತರವಾಸಿ, ಪೂಜ್ಯ, ಅತಿವಿಧ್ಯೆ, ಧನಹೀನನು, ಬಂದೂದ್ವೇಷಿಯು; ಗುರು-ಶುಕ್ರರು ಇದ್ದರೆ ರಾಜಸಮಾನನು, ಶ್ರೀಮಂತ, ನೀತಿಶಾಸ್ತ್ರಜ್ಞ, ಪರಾಕ್ರಮಿ, ಖ್ಯಾತನೂ, ಸುಬುದ್ಧಿವಂತನು; ಗುರು-ಶನಿ ಇದ್ದರೆ ಸುಖಿ, ವಿನಯಸಂಪನ್ನ, ವಿಜ್ಞಾನಿ, ವಿದ್ಯಾವಂತ, ರೂಪವಂತ, ಗುಣೀ, ಧನಿಕ, ಶಂತಿಪ್ರಿಯನೂ; ಶುಕ್ರ-ಶನಿ ಇದ್ದರೆ ವೃದ್ಧರ ಆಚಾರವಂತ, ಕುಲೀನ, ನಿಪುಣ, ಸ್ತ್ರೀಜನ ಪ್ರಿಯ, ರಾಜಪ್ರಿಯನು, ಧನಿಕನಾಗುತ್ತಾನೆ.</item>
+        <item>ರಾಜ ಸಮಾನ ಅಥವಾ ರಾಜನಾಗುತ್ತಾನೆ, ಬುದ್ದಿವಂತನು, ಧನಿಕನು, ಖ್ಯಾತಿವಂತನು ಆಗುತ್ತಾನೆ. ಚಂದ್ರನ ೨ರಲ್ಲಿ ಕುಜನಿದ್ದರೆ ಉಗ್ರನು, ರಾಜನು, ಹಿಂಸಕ, ಧನಿಷ್ಠ, ಕೋಪಿಷ್ಠನು; ಬುಧನಿದ್ದರೆ ವೇಧಶಾಸ್ತ್ರ, ಸಂಗೀತ, ಕಲಾಭಿಜ್ಞ, ನಿಪುಣ, ಸುಂದರ, ಧರ್ಮಿಷ್ಠ, ಹಿತವಾದಿಯು; ಗುರುವಿದ್ದರೆ ಸರ್ವ ವಿದ್ಯಾಪಾರಂಗತನು, ಶ್ರೀಮಂತನು, ದೊಡ್ಡ ಕುಟುಂಬ, ರಾಜಪ್ರಿಯನೂ, ಕೀರ್ತಿವಂತನು; ಶುಕ್ರನಿದ್ದರೆ ಪರಾಕ್ರಮಿ, ಸ್ತ್ರೀಸುಖಿ, ರಾಜ್ಯಲಕ್ಷ್ಮೀಯುತನು; ಶನಿ ಇದ್ದಾರೆ ಜನಪೂಜಿತ, ಧನಿಕ, ಬುದ್ದಿವಂತ, ಸಕಲ ಕಾರ್ಯಕುಶಲನು</item>
+        <item>ಪ್ರಭುತ್ವ ಶಕ್ತಿ ಇರುವಾತನು, ರೋಗರಹಿತ, ದೃಢಶರೀರಿಯು, ಸನ್ನಡತೆಯವನು, ಖ್ಯಾತ ಕೀರ್ತಿವಂತನು, ಇಂದ್ರಿಯಾದಿ ವಿಷಯ ಸುಖವುಳ್ಳವನು, ಉತ್ತಮಾಲಂಕಾರಯುತನೂ, ಸುಖದುಃಖಾದಿಗಳಲ್ಲಿ ಮನಸಿನ ಚಂಚಲತೆ ಇಲ್ಲದಾತನು, ಸಮಾಧಾನ ಚಿತ್ತದಿಂದಿರುವಾತನು. ಚಂದ್ರನ ೧೨ರಲ್ಲಿ ಕುಜನಿದ್ದರೆ ಮಾನವಂತ, ಯುದ್ದೋತ್ಸಾಹಿ, ಕೋಪಿಷ್ಠ, ಚೊರಾಪತಿ, ಧೈರ್ಯಶಾಲಿ; ಬುಧನಿದ್ದರೆ ಸಂಗೀತಜ್ಞ, ಲೇಖಕನು, ಚತುರ, ಕವಿ, ವಾಗ್ಮಿ, ಸುಂದರ, ಯಶೋವಂತ, ರಜಪೂಜಿತನು; ಗುರುವಿದ್ದರೆ ಅತಿ ಮೇಧಾವಿ, ಗಂಭೀರಗುಣ, ರಾಜಪೂಜಿತ, ಸತ್ತ್ವಗುಣಿ, ಪವಿತ್ರನೂ, ಉತ್ತಮ ಸ್ಥಾನಮಾನಾದಿ ಧನಾದಿ ಸಂಪನ್ನನಾಗುತ್ತಾನೆ; ಶುಕ್ರನಿದ್ದರೆ ಮಹಾ ಸುಂದರನೂ, ಪಶು, ಧನ, ಬುದ್ಧಿ, ಧಾನ್ಯಾದಿ ಸರ್ವಸಂಪನ್ನನು; ಶನಿ ಇದ್ದಾರೆ ಧೀಘಭಾಹು, ಗುಣವಂತ, ನೇತಾರ, ಪಶುಸಂಪನ್ನ, ಧನಿಕ, ಆಡಿದಂತೆ ಮಾಡುವಾತ, ಕುಸ್ತ್ರೀಸಂಸರ್ಗಕರ್ತನಾಗುತ್ತಾನೆ.</item>
+        <item>ಶೌಚ, ಸ್ನಾನಾದಿ ವಿಹೀನರಾಗಿ ಮೇಲಿನ ವಸ್ತ್ರ ಧರಿಸಿ ಮೇಲಿನ ಶರೀರಿಗಳಾಗಿ, ಸದಾ ದುಃಖೀತ್ತರಾಗಿ, ನಿಚಾಚಾರಯುಕ್ತರಾಗಿ, ದರಿದ್ರರಾಗಿ, ಹಸಿವಾನ್ನಿಂಗಿಸಿಕೊಳ್ಳಲು ಅವರಿವರಲ್ಲಿ ಅಂಗಲಾಚುತ್ತಾ ದುಷ್ಟರಾಗಿ ಜೀವಿಸುತ್ತಾರೆ.</item>
+        <item>ಸದಾ ಉತ್ಸಾಹಶೀಲನು, ಶೂರನು, ಧನಿಕನು, ಸಾಹಸಿಗ, ಪ್ರಸಿದ್ಧ ಮಾನವನು, ಯುದ್ಧದಲ್ಲಿ ಜಯ ಗಳಿಸುವಾತನು, ರಾಜ ಜನ ಪ್ರಿಯನು, ಪಿತ್ತಾಧಿಕ್ಯವುಳ್ಳವನು, ಬಲಿಷ್ಠನು, ಚಂಚಲನು, ಅತಿ ಕೋಪಿಷ್ಠನು, ಬಡಕಲು ಶರೀರಿಯೂ, ಉದ್ದ ಮುಖದವನು, ಸೇನಾಪತಿ</item>
+        <item>ಉತ್ತಮ ವಾಕ್ಚಾತುರ್ಯವುಳ್ಳವನು, ಸರ್ವಸಮರ್ಥನು, ವಾತ ಪಿತ್ತ ಕಫ ಪ್ರಕೃತಿಯವನು, ಶಾಸ್ತ್ರಾರ್ಥ ಸಾರಬಲ್ಲವನು,ಧೈರ್ಯವಂತ, ದೇವಾ ಬ್ರಾಹ್ಮಣ ಭಕ್ತನು, ಶ್ಯಾಮ ವರ್ಣದವನು, ಕಲಾನಿಪುಣನು, ಧೀರ್ಘಾಯುಷಿ, ಸ್ವಕಾರ್ಯದಲ್ಲಿ ಸದಾ ಆಸಕ್ತನು, ಸಿಂಹದಂತೆ ಗಂಭೀರ ಮುಖ, ಆನೆಯ ನಡಿಗೆ, ಅಗಲ ಪುಷ್ಟ ಎದೆ, ದೀರ್ಘ ಪುಷ್ಟ ಬಹು, ಎತ್ತರದ ಶರೀರ, ಮಾನವಂತ, ಯಶೋವಂತ, ಧನಿಕ, ವಿದ್ವಾಂಸ, ಸಭಾಪೂಜಿತ, ಮಹಾ ಸಂಪನ್ನನು, ಕಾಮಾಸಕ್ತ ಪುತ್ರಕಳತ್ರಾದಿ ಸುಖಿ, ಬಂಗಾರ ತೂಗುವಾತನು.</item>
+        <item>ಅರ್ಥಲಾಭ, ಧರ್ಮಪ್ರವೃತ್ತಿ, ಸುಖಜೀವನ, ರಾಜಪೂಜ್ಯತೆ, ಕಫ ಪ್ರಕೃತಿ, ಗುರು, ದೇವಾ, ದ್ವಿಜಭಕ್ತಿ, ಉತ್ತಮ ಕಂಠಸ್ವರ, ಪ್ರಸಿದ್ದನು, ಸತ್ಕೀರ್ತಿ, ಉದಾರಿ, ಸುಂದರ, ಧೀರ್ಘಾಯುಷ್ಮಂತನಾಗುತ್ತಾನೆ, ಕೆಂಪು ಮುಖ, ಉದ್ದ ಮೂಗ, ಉತ್ತಮ ಪಾದ, ಬಿಳೇ ಶರೀರ, ಶಾಸ್ತ್ರಜ್ಞ, ಸುಂದರ ಮಡದಿ ಮಕ್ಕಳು, ಮನ್ಮಥ ಸಮಾನನು, ಅತಿ ನಿಪುಣ, ರಾಜನು, ಸಜ್ಜನಪೂಜಿತ, ಕೈಕಾಲುಗಳಲ್ಲಿ ಶಂಖ ಕಮಲಾದಿ ಚಿನ್ಹೆ, ಮೃಷ್ಟಾನ್ನ ಭೋಜನಪ್ರಿಯ, ಧಾರ್ಮಿಕನು, ಸುಂದರ ಕಣ್ಣು, ಜಲಾಶಯದಲ್ಲಿ ಪ್ರೀತಿ, ವನಿತೆಯರಿಂದ ಕಡಿಮೆ ಪ್ರೀತಿ ಪಡೆಯುವಾತನು, ಗಂಗಾ ಯಮುನಾ ತಟ ಪ್ರದೇಶದಲ್ಲೂ ಮೆರೆದಾಡುವಾತನು.</item>
+        <item>ಸಂಗೀತ ಪ್ರಿಯ, ಬೆಳ್ಳಿ, ರತ್ನ ವಿವಿಧ ವಸ್ತು ಸಮೂಹ ಸಂಪನ್ನ, ಸುಂದರಿ, ಸ್ತ್ರೀಸುಖ, ಪಟ್ಟೆಪಿತಾಂಬರಾದಿ ವಸ್ತ್ರಭೂಷಣಯುತನು, ವಿವಿಧ ಇಂದ್ರಿಯ ವಿಷಯ ಸುಖವಿರುವಾತನು, ರಮಣೀಯ ರಾಮನಿಯರು ಮೇಚುವ ಶರೀರದವನು, ಕಫ, ವಾತ ಪ್ರಕೃತಿ, ಸ್ತ್ರೀಯರ ಸ್ವಭಾವ, ಗುಣವಂತ, ತೇಜಸ್ವಿ, ಧನಿಕನು, ಮಡದಿ, ಮಕ್ಕಳು, ವಾಹನ, ಧನ ಪ್ರಭುತ್ವ, ಮಂತ್ರ, ದಾನ, ಪರಸ್ತ್ರೀ, ಶಾಸ್ತ್ರ ಇವುಗಳ ಸಂಪನ್ನನು, ಮಹಾ ಬುದ್ಧಜೀವಿ, ದಿನೇ ದಿನೇ ಅಭಿವೃದ್ಧಿ, ಭಾಗ್ಯವಂತ, ಪ್ರಸನ್ನಚಿತ್ತನು, ಸುಖಭೊಗ ಜೀವಿ, ವಿಶಾಲ ಸುಂದರ ಮುಖ, ಸರ್ವಾವಯವ ಸಂಪನ್ನ.</item>
+        <item>ರಾಜನ ಗೆಳೆಯ, ದೇಶ, ಪಟ್ಟಣಗಳ ಅಧ್ಯಕ್ಷ, ಮಾತೃವಾತ್ಸಲ್ಯದತಾ, ಕೃಷಿಕ್ಷೇತ್ರ, ಧಾನ್ಯಾದಿ ಸಂಗ್ರಹಿ, ವಾತಪ್ರಕೃತಿ, ಕಪ್ಪು ಬಣ್ಣದ ಕೃಶ ದೇಹಿ, ಕೋಲು ಮೈ, ಅನ್ಯರಿಗೆ ಮೋಸವನ್ನರಿವಾತನಾಗುತ್ತಾನೆ, ರಾಜನೋ, ಮಂತ್ರಿಯೋ, ಸೇನಾಪತಿಯೋ ಆಗಲಿರುವ, ಕಾಡುಬೆಟ್ಟಗಳ ಸಂಚಾರಿ, ವಿನೋದಿ, ವಂಚಕ, ಕ್ರೂರಿ, ಜಾರನು, ಉತ್ತಮ ದಾಸವರ್ಗ, ಶ್ಲಾಘ್ಯನೂ, ಪರಧನದಾರಾಪೇಕ್ಷಿ, ಸುಖಿ, ಚಿಕ್ಕ ಹಲ್ಲು ಆದರೆ ಎತ್ತರ, ವಿಕಾರ ಮುಖ, ಬುದ್ದಿವಂತನಾಗುತ್ತಾನೆ.</item>
+        <item>ಧನಧಾನ್ಯಾದಿ ಸಂಪತ್ಸಮೃದ್ಧಿ ಜೀವನ ಸುಖ, ಅಶನವಾಸನಾಸನಶಯನಾದ್ಯುಪಭೋಗ ಭಾಗ್ಯ ವೈಭವ, ಶತ್ರುನಾಶ, ಧೀರ್ಘಾಯುಷ್ಯ, ರೋಗ, ಭಯರಾಹಿತ್ಯವುಳ್ಳವನಾಗಿ ಬಾಳುತ್ತಾನೆ. ಚಂದ್ರಾತ್ ೭ರಲ್ಲಿ ಒಬ್ಬ ಶುಭನಿದ್ದರೆ ಸೇನಾನಾಯಕ, ಇಬ್ಬರಿದ್ದರೆ, ರಾಜಮಂತ್ರಿ, ಮೂವರಿದ್ದಾರೆ ರಾಜನು. ೬ರಲ್ಲಿ ಒಬ್ಬ ಶುಭನಿದ್ದರೆ ಧನಿಕ, ಸುಖೀ, ಇಬ್ಬರಿದ್ದರೆ ವಾಹನ ಶಯನಾದಿ ಭೋಗ, ಮೂವರಿದ್ದಾರೆ ಶತ್ರು ಪರಾಜಯ. ೮ರಲ್ಲಿ ಒಬ್ಬ ಶುಭನಿದ್ದರೆ ಧೀರ್ಘಾಯುಷ್ಯ, ಇಬ್ಬರಿದ್ದರೆ ರೋಗರಹಿತ್ಯಾದಿ ಧೀರ್ಘಾಯುಷ್ಯ, ಮೂವರಿದ್ದಾರೆ ರೋಗಭಯರಾಹಿತ್ಯದಿ ಧೀರ್ಘಾಯುಷ್ಯ.</item>
+        <item>ವಿನೀತ ಸ್ವಭಾವ, ಧನಸಂಪತ್ತು, ಜ್ಞಾನ, ಬುದ್ಧಿಶಕ್ತಿ, ನೈಪುಣ್ಯತೆ ಇವುಗಳ ಅನುಭವ ಕನಿಷ್ಠವಾಗಿರತ್ತೆ</item>
+        <item>ವಿನೀತ ಸ್ವಭಾವ, ಧನಸಂಪತ್ತು, ಜ್ಞಾನ, ಬುದ್ಧಿಶಕ್ತಿ, ನೈಪುಣ್ಯತೆ ಇವುಗಳ ಅನುಭವ ಮಾಧ್ಯಮವಾಗಿರತ್ತೆ.</item>
+        <item>ವಿನೀತ ಸ್ವಭಾವ, ಧನಸಂಪತ್ತು, ಜ್ಞಾನ, ಬುದ್ಧಿಶಕ್ತಿ, ನೈಪುಣ್ಯತೆ</item>
+        <item>ಧನಾದಿ ಸಂಪದ್ಯುತವಾದ ಮಹದೈಶ್ವರ್ಯ ಸಿದ್ಧಿಸುವುದು, ಕೇಮದ್ರುಮಾದಿ ದುರ್ಯೋಗ ತಗಳುವಿದಿಲ್ಲ. ಲಗ್ನದಿಂದಾದ ವಸುಮದ್ಯೋಗವೂ ಅತಿ ಶುಭವು, ಚಂದ್ರದಿಂದಾದ ವಸುಮದ್ಯೋಗವೂ ಅಲ್ಪವು.</item>
+        <item>ಧನಿಕನು, ಸ್ವಕುಲ ಶ್ರೇಷ್ಠನು, ಮಹಾ ಬುದ್ಧಿಶಕ್ತಿ ಪಾಂಡಿತ್ಯವುಳ್ಳವನು, ಅಧ್ಯಕ್ಷನು, ೧೦೦೦ ತಿಂಗಳ ಆಯಸ್ಸು ಉಳ್ಳವನು, ಮೇಧಾವಿಯು, ಗುಣಸಂಪನ್ನನು, ರಾಜಪ್ರಿಯನು.</item>
+        <item>ಕೀರ್ತಿಯು ನಿರ್ಮಲವಾಗಿ ಭುವಿಯೊಳಗೆ ಪಸರಿ ಆಯುಷ್ಯ ಅಂತ್ಯದವರೆಗೂ ಸಂಪತ್ತು ಅಳಿಯದೆ ಉಳಿದು ವೃದ್ಧಿ ಹೊಂದುವುದು, ರಾಜಪೂಜಿತನು, ಮಹಾ ಭೋಗ್ಯಭಾಗ್ಯವಂತ, ದಾನಿ, ಬಂಧುಜನರಿಗೆ ಪ್ರಿಯನಾಗುವನು, ಪರೋಪಕಾರಿ, ಸಾಧ್ಗುಣಿಯು ಆಗುತ್ತಾನೆ.</item>
+        <item>ಶೂರನು, ಪ್ರಭುಸಮಾನನು, ಶಸ್ತ್ರಾರ್ಥ ಬಲ್ಲವನು, ರೂಪವಂತ, ಸಂಗೀತ, ವೇದಾದಿಗಳನ್ನು ತಿಳಿದವನು, ಧನಿಕನು, ಗಣಿತಜ್ಞನು, ಧೀರನು, ಸರ್ವಸಮರ್ಥನು ಆಗುತ್ತಾನೆ.</item>
+        <item>ಖ್ಯಾತಿವಂತ, ಸನ್ನಡತೆಯ ಗುಣವಂತ, ರಾಜಾನೋ, ರಾಜಸಮಾನನೋ ಆಗಿರುವಾತ, ವಾಕ್ಚತುರ, ಧನವಂತ, ಚಿತ್ರ-ವಿಚಿತ್ರ ಭೂಷಣಾದ್ಯಲಂಕಾರ ಪ್ರಿಯನು, ಯಶೋವಂತ, ರೂಪಸಂಪನ್ನ, ಪ್ರತಾಪಶಾಲಿಯಾಗುತ್ತಾನೆ.</item>
+        <item>ಮಹಾ ವಾಗ್ಮಿಯು, ವಿಶಾಲ ಹೃದಯದವನು, ಡೊಳ್ಳುಹೊಟ್ಟೆ ಇರುವಾತ, ಶಾಸ್ತ್ರ ತಿಳಿದಾತ, ಸಂಪನ್ನನು, ಕ್ರಯವಿಕ್ರಯಗಳಲ್ಲಿ ನಿಪುಣನು, ರಾಜನೋ ತತ್ಸಮಾನನೋ ಆಗುತ್ತಾನೆ.</item>
+        <item>ರಾಜವೈಭವದ ಸಂಪತ್ತುಳ್ಳವನು, ಮಹಾ ಬಲಶಾಲಿ, ಪ್ರಸಿದ್ದನು, ಶಾಸ್ತ್ರವೇತ್ತಾ, ವ್ಯಾಪಾರ ಚತುರ, ಬುದ್ದಿವಂತನು, ಶತ್ರುರಹಿತನು ಆಗುತ್ತಾನೆ.</item>
+        <item>ಬಹುಶಾಸ್ತ್ರ ರಚನಾಕರ್ತ, ವಿದ್ಯಾವಂತ, ವಿನಯಿ, ಬಹು ಬಲಾಧಿಕಾರಿ, ಸಂಘ ಮುಖ್ಯನು, ಕಪಟರಹಿತನು, ಮಹಾತ್ಮನು, ಯಶಸ್ಸು ಧನಗುಣಾದಿ ಸರ್ವಸಮೃದ್ಧನಾಗುತ್ತಾನೆ.</item>
+        <item>ಮಿಶ್ರರಫಲವು</item>
+        <item>ತೇಜೋವಂತ, ಧನಿಕನು, ಬಲಿಷ್ಠನೂ ಆಗುತ್ತಾನೆ</item>
+        <item>ಪಾಪಿಷ್ಠನು, ಭಿಕ್ಷಾನ್ನ ಉಣ್ಣುವಾತ, ಮಲಿನನೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಮಹಾ ವಿದ್ವಾಂಸ, ವಿವಿಧ ಅರ್ಥಸಂಪತ್ತುಳ್ಳವನು, ಭೋಗಿ, ಕುಲಶ್ರೇಷ್ಠ, ಬುದ್ದಿವಂತ, ಚತುರ, ಸಂಗೀತಪ್ರಿಯ, ಮಹಾ ಉತ್ಷಾಹಶೀಲನು ಆಗುತ್ತಾನೆ.</item>
+        <item>ದಾನ ಮಾಡುವಾತ, ಪರಕಾರ್ಯದಲ್ಲಿ ಆಸಕ್ತನು, ಗೋ ಸಂರಕ್ಷಕನು ಆಗುತ್ತಾನೆ</item>
+        <item>ಸದಾ ಹಣ ಸಂಪಾದಿಸುತ್ತಾನೆ, ಸನ್ನಡತೆಯವನು, ಒಳ್ಳೆಯ ಕೆಲಸಗಾರರಿರುವಾತ, ಒಳ್ಳೆಯ ಬಂಧುವರ್ಗವಿರುವಾತನೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಒಳ್ಳೆಯ ಕೃಷಿ ಮಾಡುವಾತ, ಭೂಸಂಪತನ್ನು ಹೊಂದಿ ಅದನ್ನು ಭಾಹು ವಿಧದಲ್ಲಿ ಉಪಯೋಗಿಸುತ್ತಾನೆ</item>
+        <item>ಶೂರನು, ಗಾಯಗಳಿಂದ ಬಳಲುತ್ತಿರುವಾತ, ಹಿಂಸಾಪ್ರಿಯ, ಧನಹೀನನೂ ಆಗುತ್ತಾನೆ,</item>
+        <item>ಧನಸಂಪತ್ತಿಲ್ಲದವನು, ನಾಸ್ತಿಕನು ಆಗುತ್ತಾನೆ.</item>
+        <item>ಮಲೀನನು, ಧನರಹಿತನು, ಅಜ್ಞಾನಿ, ಕೆಟ್ಟ ಕಲಾ ನಿರ್ಮಾತೃ, ಆಲಸ್ಯವುಳ್ಳವನು, ಸಂಚಾರಿಯೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಬಾಹುವಿದ ಧನ ಸಂಪತ್ಸಮೃದ್ಧಿ ಇರುವಾತ.</item>
+        <item>ಬಾಹುವಿದ ಧನ ಸಂಪತ್ಸಮೃದ್ಧಿ ಇರುವಾತ.</item>
+        <item>ಸ್ಥಾನ, ಸುಖ, ಮಾನ, ಧನ, ಕೀರ್ತಿ ಇವುಗಳೆಲ್ಲೆಲ್ಲ ಭಾಗ್ಯ ಸಮೃದ್ಧಿಯು ಈ ಯೋಗದಿಂದುಂಟಾಗಿ ಮಹಾ ಶ್ರೇಷ್ಠ ಮಾನವನಾಗಿ ಜೀವಿಸುತ್ತಾನೆ</item>
+        <item>ಈ ಯೋಗದಲ್ಲಿ ಹುಟ್ಟಿದವನು ಗ್ರಾಮ ಪಟ್ಟಣ ನಗರಗಳ ಪ್ರಭುವು ರಾಜಾನೋ ಆಗಿ ಧರ್ಮಿಷ್ಟನೂ, ವಿನಯಶೀಲನು, ಲೋಕವಿಖ್ಯಾತನೂ, ಬಹುಕಾಲ ಕೀರ್ತಿ ಅಳಿಯದೆ ಉಳಿವಾತನೂ ಆಗಿತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗಜಾತನು ವಿದ್ಯಾವಂತನು, ವಿನಯಸಂಪನ್ನ, ಸುಂದರ, ಇಂದ್ರಿಯನಿಗ್ರಹವಿರುವಾತ , ಆಜ್ಞೆ ಕೊಡುತ್ತಿರುವಾತ, ಮಹಾ ಸಂಪತ್ತನ್ನು ಭೋಗಿಸುವಾತನೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗಜಾತನ ಹತ್ತಿರ ಲಕ್ಷ್ಮಿಯು ಸದಾ ನೆಲೆನಿಂತಿರುತ್ತಾಳೆ</item>
+        <item>ಈ ಯೋಗಜಾತನು ರಾಜ ಕುಲದಲ್ಲಿ ಜನಿಸಿದವನಾದರೂ ದರಿದ್ರನಾಗುತ್ತಾನಲ್ಲದೆ ಕಷ್ಟ ಪ್ರಯಾಸವನ್ನು ಹೊಂದಿ ನಿತ್ಯವೂ ರಾಜಕೋಪಕ್ಕೆ ಪಾತ್ರನಾಗಿ ಬಳಲಿತ್ತಿರುತ್ತಾನೆ.</item>
+        <item>ಇದರಿಂದ ಆನೆ, ಕುದುರೆ ಮುಂತಾದ ಸಕಲ ಸಂಪತ್ತಿರುವ ರಾಜನಾಗುತ್ತಾನೆ.</item>
+        <item>ಇದರಲ್ಲಿ ನಿಧಿಗಳ ಒಡೆಯನು, ಪಿತೃಭಕ್ತಿಯುತ, ಧೀರ, ಉಗ್ರ, ರೂಪವಂತ, ಗುಣೀ ಮಾನವ ಚಕ್ರವರ್ತಿಯಾಗುವನು</item>
+        <item>ಇದರಲ್ಲಿ ಅರಸನು, ಶೂರ, ಧನಿಕ ಆದರೆ ರೋಗಿಯಾಗಿರುತ್ತಾನೆ</item>
+        <item>ಇದ್ರಲ್ಲಿ ಬಹುದೇಶ ಭಾಗ್ಯ ಭೋಗಿಸುವವನು, ಮಹಾದಾನಿಯಾದ ಅರಸನಾಗುತ್ತಾನೆ</item>
+        <item>ಇದರಲ್ಲಿ ರಾಜನು, ಯಾಗಾದಿ ಕರ್ಮರತನು, ಕೀರ್ತಿವಂತನಾಗುತ್ತಾನೆ</item>
+        <item>ಇದರಲ್ಲಿ ಕೆಲವೊಮ್ಮೆ ಧನಸುಖಾದಿಗಳನ್ನು ಹೊಂದುವನು, ಕೆಲವೊಮ್ಮೆ ದರಿದ್ರನೂ ಆಗುತ್ತಾನೆ</item>
+        <item>ಇದರಲ್ಲಿ ರಾಜನು, ಬಹುಜನ ಸ್ತ್ರೀವಲ್ಲಭನಾಗುತ್ತಾನೆ</item>
+        <item>ಇದರಲ್ಲಿ ಧೀರ್ಘಾಯುಷಿ, ಧನಹೀನ, ಮಾನವ ಮುಖ್ಯನು ಸ್ತ್ರೀಜಿತನಾಗುತ್ತಾನೆ</item>
+        <item>ಇದರಲ್ಲಿ ಗುಣವಂತ, ಯಜ್ಞಮಾಡುವಾತ, ತಪಸ್ವಿಯು, ಸಮರ್ಥನೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಇದರಲ್ಲಿ ಧರ್ಮಕರ್ಮಾನುಷ್ಠಾನ ನಿರತನಾಗಿ ಸಜ್ಜನಪೂಜಿತನೂ ಆಗುತ್ತಾನೆ</item>
+        <item>ಇದರಲ್ಲಿ ರಾಜ್ಯ, ಸ್ತ್ರೀ, ರತ್ನಾದಿ ಸಂಪತ್ತುಳ್ಳವನು, ಸಕಲ ಕಾರ್ಯದಕ್ಷನಾಗುತ್ತಾನೆ.</item>
+        <item>ಇದರಲ್ಲಿ ಬಹು ವೆಚ್ಚ ಮಾಡುವಾತ, ಸರ್ವತ್ರ ಬಹುಜನ ಪೂಜ್ಯನೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗಜಾತನು ರಾಜಪೂಜಿತನು, ವಿದ್ವಾಂಸನು, ಉತ್ತಮ ವಾಕ್ಚತುರನೂ, ಸಕಲ ಶಾಸ್ತ್ರ ಪಂಡಿತನು, ಅಥವಾ ರಾಜನು, ಸರ್ವವನ್ನು ತಿಳಿದಾತನು, ವೇದ ಶಾಸ್ತ್ರಾಧಿಕಾರಿಯೂ, ೭೦ ವರ್ಷಕ್ಕೆ ಮಿಕ್ಕೆ ಆಯುಷ್ಯವುಳ್ಳವನಾಗುತ್ತಾನೆ, ಸುಖ ಜೀವನ ನಡೆಸುತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗಜಾತನು ರಾಜಪೂಜಿತನು, ವಿದ್ವಾಂಸನು, ಉತ್ತಮ ವಾಕ್ಚತುರನೂ, ಸಕಲ ಶಾಸ್ತ್ರ ಪಂಡಿತನು, ಅಥವಾ ರಾಜನು, ಸರ್ವವನ್ನು ತಿಳಿದಾತನು, ವೇದ ಶಾಸ್ತ್ರಾಧಿಕಾರಿಯೂ, ೭೦ ವರ್ಷಕ್ಕೆ ಮಿಕ್ಕೆ ಆಯುಷ್ಯವುಳ್ಳವನಾಗುತ್ತಾನೆ, ಸುಖ ಜೀವನ ನಡೆಸುತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗ ಜಾತಕನು ಭೋಗಭಾಗ್ಯವಂತನು, ದಯಾಳು, ಸ್ತ್ರೀ, ಪುತ್ರ, ಅರ್ಥ, ಭೂಮ್ಯಾದಿ ಸಂಪತ್ತಿರುವಾತನು, ಪುಣ್ಯಕರ್ಮಕರ್ತನು ಶಾಸ್ತ್ರಜ್ಞಾನವಿದ್ದು, ಆಚಾರಸಂಪನ್ನನಾಗಿ ಒಳ್ಳೆಯ ಕರ್ಮಗಳನ್ನು ಮಾಡುತ್ತಾ ೮೦ ವರ್ಷಕ್ಕೂ ಮಿಕ್ಕಿ ಈ ಲೋಕದಲ್ಲಿ ಜೀವಿಸುತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗ ಜಾತಕನು ಧೀರ್ಘಾಯುಷಿ, ರೋಗ ಭಯಾದಿ ವಿರಹಿತ, ರಾಜನು, ಬಹುಸಂಪನ್ನ, ಭೂಮಿಗೊಡೆಯ, ಮಡದಿಮಕ್ಕಳೊಡಗೂಡಿರುವಾತ, ಪ್ರಸಿದ್ದನು, ಬಹು ಆಚಾರ ಸಂಪನ್ನನು, ಸುಖಿ, ಶೂರ, ಮಹಾನುಭಾವನು, ನಿಪುಣನು, ಕುಲೀನನೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗಜಾತನು ರಾಜನಾಗಿ, ಸ್ವರ್ಲೋಕಾಧಿಪ, ಇಂದ್ರನ ಸಮಾನವಾದ ಧನ ಕನಕ, ಒಡವೆ, ವಸ್ತು, ವಾಹನ, ಗೃಹ, ಸುತ, ದಾರ, ಮಾನ, ಕೀರ್ತಿವಂತನಾಗಿ ವೈಭವಯುತ ಜೀವನ ನಡೆಸುತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗಜಾತನು ಸ್ತ್ರೀಸುಖಿ, ಪುತ್ರ, ಬಂಧುಸುಖ, ಜೀವನ ಸೌಖ್ಯ, ರೂಪವಂತ, ಗುಣವುಳ್ಳವನು, ರಾಜಪ್ರಿಯನೂ, ಗುರು ವಿಪ್ರ ದೇವತಾ ಭಕ್ತನು, ವಿದ್ಯಾವಂತ, ವಿನೋದಶೀಲ, ಸನ್ನಡತೆ, ತಪೋಶಕ್ತಿಯುತ, ಬಲಿಷ್ಠ, ಸ್ವಧರ್ಮನಿರತನೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗಜಾತನು ತ್ರಿಕಾಲಜ್ಞಾನಿ, ಕರುಣಾಮಯಿ, ಗುಣವಂತ, ಬುದ್ದಿವಂತ, ಬಲಿಷ್ಠ, ಸುಂದರ, ಯಶೋವಂತ, ವಿದ್ಯಾವಂತ, ತಪಸ್ವಿಯೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗಜಾತನು ವೇದಶಾಸ್ತ್ರ, ವಿವಿಧ ಆಗಮಶಾಸ್ತ್ರಗಳನ್ನು ಬಲ್ಲವನು, ತತ್ತ್ವ ತಿಳಿದಾತ, ಯುಕ್ತಿಯುತನೂ, ಬುದ್ದಿವಂತ, ಪ್ರತಾಪಶಾಲಿ, ಬಲಿಷ್ಠ, ಪರಾಕ್ರಮಿ, ಸುಖೀ, ನಿರ್ಮತ್ಸರಿ, ಸ್ವಭುಜಬಲದಿಂದ ಮಹಾನುಭಾವನು, ಕುಶಲನೂ, ಕೃತಜ್ಞನು ಆಗುತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗಜಾತನು ಸುಂದರ, ಗುಣವಂತ, ಬಹುದೇಶಗಳ ಒಡೆಯ, ವಿದ್ಯಾವಂತ, ಕೀರ್ತಿವಂತ, ಮನ್ಮಥನ ರೂಪದವನು, ಹತ್ತು ದಿಕ್ಕಿನಿಂದ ಬಂದ ನೃಪವಂದಿತನು, ರಾಜಸಮುಹಕ್ಕೇ ರಾಜನು, ಬಹುಭಾರ್ಯ ಪುತ್ರಯುತನಾಗುತ್ತಾನೆ</item>
+        <item>ಈ ಯೋಗಜಾತನು ದಾನಿಯು, ರಾಜವಂದ್ಯನು, ಭೋಗವಂತ, ಮಹಾವಂಶಜನು, ರಾಜಮುಖ್ಯನು, ಲೋಕದಲ್ಲಿ ಮಹಾಕೀರ್ತಿವಂತನು, ಪ್ರತಾಪಶಾಲಿ, ಸಂಘಮುಖ್ಯನು ಆಗುತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗಜಾತನು ಜೀವಿತದ ಮಧ್ಯಂತ್ಯಕಾಲದಲ್ಲಿ ಸೌಖ್ಯ ಜೀವನ ನಡೆಸುತ್ತಾನೆ, ರಾಜವಂದ್ಯನು, ಯುದ್ಧಪ್ರಿಯನೂ, ಆನೆಕುದುರೆ ಮೊದಲಾದವುಗಳಿರುವಾತ, ಸ್ವಕರ್ಮ ಧರ್ಮಾನುಷ್ಠಾನ ನಿರತನು, ದಯಾಳುವೂ ರಾಜನೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗಜಾತನು ಕಾಮಾಸಕ್ತನು, ಸುಂದರ, ಗುಣವಂತ, ರಾಜಪೂಜಿತನು, ಆನೆ ಕುದುರೆ ರಥ ಪದಾತಿಗಳ ಶಂಖಭೇರೀ ಇತ್ಯಾದಿ ದ್ವನಿ ಕೀಳುತ್ತಿರುವಾತ, ರೋಗರಿಪು ರಹಿತನು, ವೈಭವ ಜೀವನ, ನಡೆಸುವ ಮಾನವನಾಗುತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗಜಾತನು ಪುಣ್ಯಚರಿತನು, ತೀರ್ಥಕ್ಷೇತ್ರಾದಿ ಸಂಚಾರಿ, ಕಲಾನಿಪುಣ, ಕಾಮಾಸಕ್ತ, ಸಾಮಯಿಕನು, ಜಿತೇಂದ್ರಿಯನು, ವೇದವೇದಾಂತಾದಿ ಶಾಸ್ತ್ರ ತಿಳಿದಾತ, ರಾಜ್ಯಲಕ್ಷ್ಮಿಯನ್ನು ಹೊಂದಿದವನೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗಜಾತನು ಸಕಲ ಶಾಸ್ತ್ರಾರ್ಥ ವಿದ್ಯಾಪಾರಂಗತನು, ಸತ್ಯವಂತನು, ಸಕಲ ವಿಧದ ಸುಖಭೋಗವುಳ್ಳವನು, ಉತ್ತಮ ಮಾತುಗಾರ, ಕಾಮಾಸಕ್ತನು, ಶತ್ರುಸಂಘವನ್ನು ಸದೆಬಡಿವಾತನು, ಸರ್ವೋಪಕಾರಿಯೂ, ಪುಣ್ಯ ಕರ್ಮಾನುಷ್ಠಾನ ನಿರತನೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗಜಾತನು ಸಕಲ ಶಾಸ್ತ್ರಾರ್ಥ ವಿದ್ಯಾಪಾರಂಗತನು, ಸತ್ಯವಂತನು, ಸಕಲ ವಿಧದ ಸುಖಭೋಗವುಳ್ಳವನು, ಉತ್ತಮ ಮಾತುಗಾರ, ಕಾಮಾಸಕ್ತನು, ಶತ್ರುಸಂಘವನ್ನು ಸದೆಬಡಿವಾತನು, ಸರ್ವೋಪಕಾರಿಯೂ, ಪುಣ್ಯ ಕರ್ಮಾನುಷ್ಠಾನ ನಿರತನೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಈ ಯೋಗಜಾತನು ಸಕಲ ಶಾಸ್ತ್ರಾರ್ಥ ವಿದ್ಯಾಪಾರಂಗತನು, ಸತ್ಯವಂತನು, ಸಕಲ ವಿಧದ ಸುಖಭೋಗವುಳ್ಳವನು, ಉತ್ತಮ ಮಾತುಗಾರ, ಕಾಮಾಸಕ್ತನು, ಶತ್ರುಸಂಘವನ್ನು ಸದೆಬಡಿವಾತನು, ಸರ್ವೋಪಕಾರಿಯೂ, ಪುಣ್ಯ ಕರ್ಮಾನುಷ್ಠಾನ ನಿರತನೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಯಾಗಕರ್ತ, ಆತ್ಮತತ್ತ್ವಜ್ಞಾನಿ, ಸ್ತ್ರೀಸುಖಿ, ಬಲಿಷ್ಠನು, ಸಂಪನ್ನನು, ವ್ರತನಿಯಮಾದ್ಯಾಸಕ್ತ, ವಿಶಿಷ್ಟನೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಬಾಣಪ್ರಯೋಗ ಮಾಡುವಾತ, ಬಂಧನಾಗಾರದೊಡೆಯ, ಶಿಕಾರಿಯಿಂದ ಹಣಗಳಿಸುವಾತ, ಹಿಂಸಾ, ಕುಕೃತ್ಯ ಪ್ರಿಯನು.</item>
+        <item>ಧನರಹಿತನು, ವಿಫಲನು, ದುಃಖಿತನು, ನೀಚನು, ಆಲಸಿಗನು, ಧೀರ್ಘಾಯುಷಿ, ಯುದ್ಧ ಬುದ್ದಿಯವನು, ಸ್ಥಿರನು, ನಿಪುಣನು, ಸುಂದರನು ಆಗುತ್ತಾನೆ.</item>
+        <item>ಜೀವನದ ಮದ್ಯದಲ್ಲಿ ಸುಖೀ, ಅರ್ಥಪುತ್ರಾದಿ ಸಂಪನ್ನನು, ದಾನಿಯು, ಸ್ಥಿರಚಿತ್ತನಾಗುತ್ತಾನೆ.</item>
+        <item>ಮಡದಿಮಕ್ಕಳನ್ನು ಕಳಕೊಳ್ಳುವಾತ, ಧನಹೀನ, ಸ್ವಜನಹೀನ, ದಯಾಹೀನ, ದುಃಖೀ, ನೀಚ ಸೇವಕನು.</item>
+        <item>ಘನ ಉದ್ಯೋಗಿ, ಯಜ್ಞಕರ್ತ, ಶಾಸ್ತ್ರ ಸಂಗೀತ ತಜ್ಞ, ಸ್ವರ್ಣ ರತ್ನಾದಿ ಸಮೃದ್ದಿಯಾತನು</item>
+        <item>ಬಹು ರತ್ನ ಧನಾದಿ ಸಮೃದ್ಧಿಯುಳ್ಳವನು, ಜನಪ್ರಿಯನೂ, ಭೋಗ ಭಾಗ್ಯವಂತ, ಸುಸಂತಾನು, ಸ್ಥಿರಸಂಪತ್ತಿರುವಾತನಾಗುತ್ತಾನೆ.</item>
+        <item>ಸಜ್ಜನರಿಗೆ ಆಶ್ರಯದಾತನು, ದಯಾವಂತ, ರಾಜಪ್ರಿಯನು, ಉತ್ತಮ ಬುದ್ದಿವಂತ, ಬಾಲ್ಯ ವೃದ್ಧಾಪ್ಯಗಳಲ್ಲಿ ಸುಖೀ, ಧೀರ್ಘಾಯುಷಿಯು.</item>
+        <item>ಸೇನಾಪತಿ, ಸುಂದರ, ರಾಜಪ್ರಿಯ, ಬಲಿಷ್ಠ, ಮಣಿರತ್ನಾದಿ, ಭೂಷಣಪ್ರಿಯನೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ರೋಗಿಷ್ಠ, ಕೆಟ್ಟ ಉಗುರಿನವನು, ಮೂರ್ಖನು, ಗಾಡಿ ಹೊಡೆದು ಜೀವನ ನಡೆಸುವಾತನು, ಧನ ಬಂಧುಮಿತ್ರಾದಿ ಹೀನನೂ ಆಗುತ್ತಾನೆ</item>
+        <item>ಗುಣವಂತನು, ವೈಭವಜೀವಿ, ಧೀರ್ಘಾಯುಷಿ, ಕೀರ್ತಿವಂತ, ಶುದ್ಧಹೃದಯ, ಶುಭಾಶತಕದವನು, ರಾಜನು.</item>
+        <item>ಸಂಚಾರಶೀಲನೂ, ಪರತಂತ್ರಿ, ದೂತನು, ಸುರತದಿಂದ ಜೀವಿಸುವಾತನು, ಕಲಹ ಪ್ರಿಯನು.</item>
+        <item>ಜರವೃತ್ತಿ, ನೌಕಾದಿ ಉದ್ಯಮಿ, ಸಂಪನ್ನ, ಬಹುಭಕ್ಷಕ, ಖ್ಯಾತ, ಕೀರ್ತಿ, ದುಷ್ಟ, ಲೋಭಿ, ಮಲಿನನು, ದುರಭಿಲಾಷೆಯುಳ್ಳಾತನು.</item>
+        <item>ಮಿಥ್ಯಾವಾದಿ, ಗುಪ್ತಸ್ಥಾನ ಪಾಲಕನು, ಚೋರಬುದ್ದಿಯವನು, ಕಪಟಿ, ವನಸಂಚಾರಿ, ಮಧ್ಯವಯಸ್ಸಿನಲ್ಲಿ ಭಾಗ್ಯಹೀನನು.</item>
+        <item>ಬಹುಮಂದಿ ರಾಜರಿಂದ ಪೂಜಿಸಲ್ಪಡುವಾತನು, ಕಿರೀಟಧಾರಿ, ಬಹುವಚನ ವಂದ್ಯನು, ಮಹಾ ಐಶ್ವರ್ಯವಂತನಾಗುತ್ತಾನೆ.</item>
+        <item>ಜೀವನದ ಆದಿ-ಅಂತ್ಯದಲ್ಲಿ ಸುಖೀ, ಶೂರ, ಸುಂದರ, ವಿರುದ್ಧಗಾಮಿಯು, ದುಷ್ಟಸ್ವಭಾವದವನು, ಭಾಗ್ಯಹೀನನು.</item>
+        <item>ಬಹಳ ಉನ್ನುವಾತನು, ದರಿದ್ರ, ಕೃಷಿವಲ, ದುಃಖಿ, ಬಂಡುಯುತ, ಸೇವಕನು.</item>
+        <item>ಸುಳ್ಳು ವಾರ್ತೆ ಹರಡುವಾತ, ಬಂಧನಶಾಲಾ ಒಡೆಯ, ಧನಹೀನ, ಮೋಸಗಾರ, ಕ್ರೂರ, ದುರ್ಗಗಿರಿಗಳಲ್ಲಿ ವಾಸಿಸುವಾತನು</item>
+        <item>ನಿಧಿಸಂಚಯನದಲ್ಲಿ ನಿಪುಣನು, ಸ್ಥಿರಸಂಪತ್ತಿನಾತ, ಸುಖೀ, ಸುಸಂತಾನಿ, ಸದಾ ನೇತ್ರಾನಂದಪ್ರಿಯ, ಸಂತೋಷಿ, ರಾಜನು.</item>
+        <item>ಕಲಹಪ್ರಿಯನೂ, ಯೋಧನು, ಸುಖೀ, ರಾಜಪ್ರಿಯನು, ಸುಂದರಿಯಾದ ಪತ್ನಿ, ಸಂಪನ್ನ, ಪರಸ್ತ್ರೀದ್ವೇಷಿಯು.</item>
+        <item>ಈ ಯೋಗಜಾತನು ಸಂಚಾರಪ್ರಿಯನೂ, ವಿದೇಶವಾಸಿ, ಸುಂದರನೂ, ಕ್ರೂರಿ, ದುಷ್ಟ ಸ್ವಭಾವದವನಾಗುತ್ತಾನೆ.</item>
+        <item>ಶರೀರಾವಯವಗಳಲ್ಲಿ ನ್ಯೂನಾತಿರೇಕವು, ನಿಪುಣ, ಧನಿಕ, ಬಂಧುಪ್ರೀಯನು, ಸುಂದರನು</item>
+        <item>ಮಾನವಂತ, ಧನಿಕ, ರಾಜಪ್ರಿಯ, ಬಹುಸಂತಾನಿ, ಮಹಾ ಖ್ಯಾತನೂ, ಸ್ಥಿರಬುದ್ದಿಯವನು</item>
+        <item>ನಿತ್ಯಸುಖೀ, ವಾಹನ ವಸ್ತ್ರ ಅನ್ನ ಭೋಗಾದಿ ಸಂಪನ್ನ, ಸುಂದರನು, ಬಹು ಸ್ತ್ರೀಯರ ಪ್ರೀತಿಪಾತ್ರನೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಕುಟಿಲ ನೀತಿಯಾತ, ಕ್ರೂರ, ದರಿದ್ರನು, ದುಃಖಿತ, ಪರಾನ್ನ ಭೋಜಿಯೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಹಿಂಸಾ ಪ್ರವರ್ತಕ, ವಂಚಕ, ಬಂಧನದಿಂದ ಕಷ್ಟಪಡುವಾತ, ಸಂಚಾರಿಯು.</item>
+        <item>ಪರರ ಸೇವೆ ಮಾಡಿ ಆ ಕೈಂಕರ್ಯದಿಂದ ಉದ್ವಿಗ್ನನಾಗುತ್ತಾ ಕಷ್ಟದಿಂದ ಜೀವಿಸುತ್ತಾನೆ</item>
+        <item>ಸದಾ ಸಾಲಗಾರನಾಗಿ, ಪರಸೇವೆ ಮಾಡಿಕೊಂಡು, ಘಾಸಿಗೊಂಡು ಜೀವಿಸುತ್ತಾನೆ.</item>
+        <item>ಶಸ್ತ್ರಾಭ್ಯಾಸ, ದೀಕ್ಷಿತನು, ಮಿತ್ರರಿಂದೊಡಗೂಡಿರುವಾತನು.</item>
+        <item>ಜೀವನದಲ್ಲಿ ಧನದ ವೃದ್ಧಿ ಕ್ಷೀಣತೆಯುಳ್ಳವನು</item>
+        <item>ಕೀರ್ತಿವಂತ, ರಾಜ, ಬಹು ಮಡದಿ ಮಕ್ಕಳಿರುವಾತನು.</item>
+        <item>ಜೀವನದಲ್ಲಿ ಒನಕೆಪೆಟ್ಟಿನಂತಹ ಕಷ್ಟಪಟ್ಟು, ಸರ್ವವೈರಿಯಾಗಿ, ಪ್ರಾಜ್ಞರಿಗೆ ವಿರುದ್ಧ ಹೋಗುತ್ತಾನೆ.</item>
+        <item>ಸದಾ ಶೋಕಪೀಡಿತ, ಕೆಟ್ಟ ಮಾತು, ಭ್ರಮಿಷ್ಠನಾಗಿರುತ್ತಾನೆ</item>
+        <item>ಹೃದಯ ದೌರ್ಬಲ್ಯ, ಸಂತಾಪ.</item>
+        <item>ಸ್ವಾಮಿಯಾಗುತ್ತಾನೆ</item>
+        <item>ನಿತ್ಯ ಸುಖೀ, ಕೀರ್ತಿವಂತ, ಧನಿಕ, ಸ್ವಸಾಮರ್ಥ್ಯದಿಂದ ಮಾನವಂತನಾಗಿ ಜೀವಿಸುತ್ತಾನೆ</item>
+        <item>ಬಹು ಭೃತ್ಯರನ್ನು ಘೋಷಿಸಿಕೊಂಡು ಶತ್ರುಗಳಲ್ಲಿ ಹೋರಾಡುತ್ತಾನೆ.</item>
+        <item>ಮೋಸಗಾರ, ಸಂದೇಶವಾಹಕ, ಸದಾ ಸಂಚಾರಿ, ದುಃಖವುಳ್ಳವನಾಗುತ್ತಾನೆ.</item>
+        <item>ಬಲಶಾಲಿ, ಭಯಂಕರನು, ಕೋಪಶೀಲ, ಗುಣೀ, ಪ್ರತಾಪಿ, ಚಂದ್ರನಿಂದಾದರೆ ರಣೋತ್ಸಾಹಿ, ರವಿಯಿಂದಾಗಿದ್ದರೆ ತೇಜೋವಂತ ಪ್ರತಾಪಿ, ಇತರೆ ಗ್ರಹರಿಂದ ನೋಡಿದರೆ ಜ್ಞಾನವೇ ಇಲ್ಲದಾತನು.</item>
+        <item>ರಾಜನಾಗುತ್ತಾನೆ, ಮಂತ್ರಿಯಾಗುತ್ತಾನೆ, ಜನ ಪಶು ಇತ್ಯಾದಿ ಸಂಪತ್ತುಳ್ಳವನಾಗುತ್ತಾನೆ</item>
+        <item>ಮಹಾ ಲೋಕವಿಖ್ಯಾತನು</item>
+        <item>ಗಜಾರೋಹಿಯಾಗಿ ಸರ್ವಸಂಪನ್ನನಾಗಿ ಸಂಚರಿಸುತ್ತಾನೆ.</item>
+        <item>ಜನ್ಮದಾತರನ್ನಗಲಿ ಯಾರೂ ಪ್ರೀತಿಸದೆ, ಕಪಾಟಿಯಾಗಿ, ಪರರ ಕೈಂಕರ್ಯದಿಂದ ಜೀವಿಸುತ್ತಾನೆ</item>
+        <item>ಈ ಯೋಗಜಾತನು ತನ್ನ ಉತ್ತಮ ಗುಣಸ್ವಭಾವಗಳಿಂದ ತನ್ನ ಕುಲದಲ್ಲಿ ಶ್ರೇಷ್ಠನಾಗಿ ಸಂಪನ್ನನಾಗಿ ದೀಪದಂತೆ ಮೆರೆದಾಡುತ್ತಾನೆ.</item>
+        <item>ಧರಾಮಂಡಲದಲ್ಲಿ ರಾಜಾಧಿರಾಜನಾಗಿ ಗಜ ಅಶ್ವಾದಿ ಆರೋಹಣಗೈದು ಸಕಲ ವೈಭವದಿಂದ ಮೆರೆಯುತ್ತಾನೆ.</item>
+        <item>ಸಕಲ ಸುಖಭೋಗ ವೈಭವವುಳ್ಳವನಾಗಿ ರಾಜರ ಮುಕ್ಕುಟಮಣಿಗಳ ಸಾಲು ಈತನ ಪಾದತಲದಲ್ಲಿ ವಿರಾಜಿಸುತ್ತಿರುವ ಚಕ್ರವರ್ತಿಯಾಗುತ್ತಾನೆ</item>
+        <item>ಜನ್ಮಾಂತರ ಸುಕೃತದಿಂದ ಶ್ರೀಛತ್ರದಡಿಯಲ್ಲಿ ಸಂಚರಿಸುವ ಮಹಾ ಭಾಗ್ಯವಂತನು</item>
+        <item>ದರಿದ್ರನೂ, ಕಲಾವಿಹೀನನೂ, ಅಪ್ರಸಿದ್ಧನೂ ಆಗುತ್ತಾನೆ.</item>
+        <item>ಮಹಾ ದರಿದ್ರನಾಗಿ ಕಷ್ಟಪರಂಪರಾ ಜೀವನವು.</item>
+        <item>ಕೋಮಲ ಶರೀರ, ಕುಲಶ್ರೇಷ್ಠನು, ರಾಜಪ್ರಿಯನು, ಸದ್ಗುಣಿಗಳಾದ ಪುತ್ರರಿರುವಾತನು, ಕಮಲದಳದಂತೆ ಕಣ್ಣು, ಸದಾ ಜಯಶಾಲಿ, ಎಲ್ಲರಿಂದ ಹೊಗಳಿಸಿಕೊಳ್ಳುವಾತನೂ ಆಯಾಗುತ್ತಾನೆ.</item>
+        <item>ಮಂಗಲಶಿಲೆಯಾದ ಭಾರ್ಯೆ, ರೋಗರಹಿತನು, ಧನಿಕ, ತೇಜಸ್ವಿ, ಸ್ವಜನ ರಕ್ಷಕ, ಪಲ್ಲಕಿ ಮೊದಲಾದ ವಾಹನ ಸಂಚಾರಿ, ಸದಾ ಲಕ್ಷ್ಮಿಸಾನಿಧ್ಯವಿರುವಾತ, ಅಶ್ವಗಜಡಿಯುತನೂ, ಲೋಕಸಂತೋಷಕಾರಕನು, ದಾನಶೀಲನು ಆಗುತ್ತಾನೆ.</item>
+    </array>
+    <array name="yogaLord">
+        <item>ಶನಿ</item>
+        <item>ಬುಧ</item>
+        <item>ಕೇತು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ರವಿ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಕುಜ</item>
+        <item>ರಾಹು</item>
+        <item>ಗುರು</item>
+        <item>ಶನಿ</item>
+        <item>ಬುಧ</item>
+        <item>ಕೇತು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ರವಿ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಕುಜ</item>
+        <item>ರಾಹು</item>
+        <item>ಗುರು</item>
+        <item>ಶನಿ</item>
+        <item>ಬುಧ</item>
+        <item>ಕೇತು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ರವಿ</item>
+        <item>ಚಂದ್ರ</item>
+        <item>ಕುಜ</item>
+        <item>ರಾಹು</item>
+        <item>ಗುರು</item>
+    </array>
+    <array name="yogas">
+        <item>ಉಭಯಾಚರಿ ಯೋಗ</item>
+        <item>ವೇಶಿ ಯೋಗ</item>
+        <item>ವಾಸಿ ಯೋಗ</item>
+        <item>ದುರುಧುರಾ ಯೋಗ</item>
+        <item>ಸುನಫಾ ಯೋಗ</item>
+        <item>ಅನಫಾ ಯೋಗ</item>
+        <item>ಕೇಮದ್ರುಮ ಯೋಗ</item>
+        <item>ರುಚಕ ಯೋಗ</item>
+        <item>ಭದ್ರ ಯೋಗ</item>
+        <item>ಹಂಸ ಯೋಗ</item>
+        <item>ಮಾಲವೀ ಯೋಗ</item>
+        <item>ಶಶ ಯೋಗ</item>
+        <item>ಅಧಿ ಯೋಗ</item>
+        <item>ಅಧಮ ಯೋಗ</item>
+        <item>ಸಮ ಯೋಗ</item>
+        <item>ವರಿಷ್ಠ ಯೋಗ</item>
+        <item>ವಸುಮದ್ಯೋಗ</item>
+        <item>ಗಜಕೇಸರಿ ಯೋಗ</item>
+        <item>ಅಮಲಾ ಯೋಗ</item>
+        <item>ಭಾಸ್ಕರ ಯೋಗ</item>
+        <item>ಇಂದ್ರ ಯೋಗ</item>
+        <item>ಮರುದ್ಯೋಗ</item>
+        <item>ಬುಧ ಯೋಗ</item>
+        <item>ಪ್ರಸಿದ್ಧ ಲಗ್ನಾಧಿಯೋಗ</item>
+        <item>ಮಿಶ್ರಕರ್ತರಿ ಯೋಗ</item>
+        <item>ಶುಭಕರ್ತರಿ ಯೋಗ</item>
+        <item>ಪಾಪಕರ್ತರಿ ಯೋಗ</item>
+        <item>ವೀಣಾ (ವಲ್ಲಕೀ) ಯೋಗ</item>
+        <item>ದಾಮಿನಿ ಯೋಗ</item>
+        <item>ಪಾಶ ಯೋಗ</item>
+        <item>ಕೇದಾರ ಯೋಗ</item>
+        <item>ಶೂಲ ಯೋಗ</item>
+        <item>ಯುಗ ಯೋಗ</item>
+        <item>ಗೋಲ ಯೋಗ</item>
+        <item>ಧನಲಾಭ ಯೋಗ</item>
+        <item>ಧನಲಾಭ ಯೋಗ</item>
+        <item>ಶ್ರೈಷ್ಠ್ಯ ಯೋಗ</item>
+        <item>ಪರ್ವತ ಯೋಗ</item>
+        <item>ಕಾಹಲ ಯೋಗ</item>
+        <item>ಶಶಿಮಂಗಳ ಯೋಗ</item>
+        <item>ಶಕಟ ಯೋಗ</item>
+        <item>ಲಗ್ನಮಾಲಿಕಾ ಯೋಗ</item>
+        <item>ವಿತ್ತಮಾಲಿಕಾ ಯೋಗ</item>
+        <item>ವಿಕ್ರಮಮಾಲಿಕಾ ಯೋಗ</item>
+        <item>ಸುಖಮಾಲಿಕಾ ಯೋಗ</item>
+        <item>ಸುತಮಾಲಿಕಾ ಯೋಗ</item>
+        <item>ರಿಪುಮಾಲಿಕಾ ಯೋಗ</item>
+        <item>ಕಾಮಮಾಲಿಕಾ ಯೋಗ</item>
+        <item>ರಂಧ್ರಮಾಲಿಕಾ ಯೋಗ</item>
+        <item>ಧರ್ಮಮಾಲಿಕಾ ಯೋಗ</item>
+        <item>ಕರ್ಮಮಾಲಿಕಾ ಯೋಗ</item>
+        <item>ಲಾಭಮಾಲಿಕಾ ಯೋಗ</item>
+        <item>ರಿ:ಫಮಾಲಿಕಾ ಯೋಗ</item>
+        <item>ಚಾಮರ ಯೋಗ</item>
+        <item>ಚಾಮರ ಯೋಗ</item>
+        <item>ಶಂಖ ಯೋಗ</item>
+        <item>ಭೇರೀ ಯೋಗ</item>
+        <item>ಶ್ರೀನಾಥ ಯೋಗ</item>
+        <item>ಶಾರದಾ ಯೋಗ</item>
+        <item>ಮತ್ಸ್ಯ ಯೋಗ</item>
+        <item>ಖಡ್ಗ ಯೋಗ</item>
+        <item>ಲಕ್ಷ್ಮೀ ಯೋಗ</item>
+        <item>ಕುಸುಮ ಯೋಗ</item>
+        <item>ಪಾರಿಜಾತ ಯೋಗ</item>
+        <item>ಕಲಾನಿಧಿ ಯೋಗ</item>
+        <item>ಅಂಶಾವತಾರ ಯೋಗ</item>
+        <item>ಹರಿ ಯೋಗ</item>
+        <item>ಹರ ಯೋಗ</item>
+        <item>ಭ್ರಹ್ಮ ಯೋಗ</item>
+        <item>ಯೂಪ ಯೋಗ</item>
+        <item>ಶರ ಯೋಗ</item>
+        <item>ಶಕ್ತಿ ಯೋಗ</item>
+        <item>ಯವ ಯೋಗ</item>
+        <item>ದಂಡ ಯೋಗ</item>
+        <item>ಗದಾ ಯೋಗ</item>
+        <item>ಸಮುದ್ರ ಯೋಗ</item>
+        <item>ಛತ್ರ ಯೋಗ</item>
+        <item>ಅರ್ಧಚಂದ್ರ ಯೋಗ</item>
+        <item>ಶಕಟ ಯೋಗ</item>
+        <item>ಕಮಲ ಯೋಗ</item>
+        <item>ಪಕ್ಷಿ ಯೋಗ</item>
+        <item>ನೌಕಾ ಯೋಗ</item>
+        <item>ಚಾಪ ಯೋಗ</item>
+        <item>ಚಕ್ರ ಯೋಗ</item>
+        <item>ವಜ್ರ ಯೋಗ</item>
+        <item>ಹಲ ಯೋಗ</item>
+        <item>ಕೂಟ ಯೋಗ</item>
+        <item>ವಾಪೀ ಯೋಗ</item>
+        <item>ಶೃಂಗಾಟಕ ಯೋಗ</item>
+        <item>ರಜ್ಜು ಯೋಗ</item>
+        <item>ನಲ ಯೋಗ</item>
+        <item>ಮುಸಲ ಯೋಗ</item>
+        <item>ಮಾಲಾ ಯೋಗ</item>
+        <item>ಸರ್ಪ ಯೋಗ</item>
+        <item>ಸರ್ಪ-2 ಯೋಗ</item>
+        <item>ಕಿಂಕರ ಯೋಗ</item>
+        <item>ಋಣ ಯೋಗ</item>
+        <item>ಶ್ರುತ ಯೋಗ</item>
+        <item>ವಿವೃದ್ದಿ ಯೋಗ</item>
+        <item>ಕರ್ಣ ಯೋಗ</item>
+        <item>ಮುಸಲ - 2 ಯೋಗ</item>
+        <item>ಮುದ್ಗರ ಯೋಗ</item>
+        <item>ಪಾಶ ಯೋಗ</item>
+        <item>ಅಂಕುಶ ಯೋಗ</item>
+        <item>ಶಯನೀ ಯೋಗ</item>
+        <item>ಲಾಂಗಲಾ ಯೋಗ</item>
+        <item>ನಿಶ್ರಯಣೀ ಯೋಗ</item>
+        <item>ಕುಂತ ಯೋಗ</item>
+        <item>ಪಂಕ್ತಿ ಯೋಗ</item>
+        <item>ಅಮೃತಾಶ್ರಯ ಯೋಗ</item>
+        <item>ದೋಲಾ ಯೋಗ</item>
+        <item>ವೇದಿ ಯೋಗ</item>
+        <item>ಕುಲದೀಪಕ ಯೋಗ</item>
+        <item>ಸಿಂಹಾಸನ ಯೋಗ</item>
+        <item>ಚತುಶ್ಚಕ್ರ ಯೋಗ</item>
+        <item>ಶ್ರೀಛತ್ರ ಯೋಗ</item>
+        <item>ಫಣಿ ಯೋಗ</item>
+        <item>ಕಾಕ ಯೋಗ</item>
+        <item>ಗೌರೀ ಯೋಗ</item>
+        <item>ಲಕ್ಷ್ಮೀ -2 ಯೋಗ</item>
+    </array>
+    <array name="yogi_avayogi_symbol">
+        <item>+</item>
+        <item>#</item>
+        <item>=</item>
+        <item />
+    </array>
+    <array name="yogini">
+        <item>ಮಂಗಳ-[ಚಂ]</item>
+        <item>ಪಿಂಗಳ-[ರ]</item>
+        <item>ಧನ್ಯ-[ಗು]</item>
+        <item>ಭ್ರಮರಿ-[ಕು]</item>
+        <item>ಭದ್ರಿಕ-[ಬು]</item>
+        <item>ಉಲ್ಕಾ-[ಶ]</item>
+        <item>ಸಿದ್ಧ-[ಶು]</item>
+        <item>ಸಂಕಟ-[ರಾ]</item>
+    </array>
+    <array name="yoni">
+        <item>ಕುದುರೆ</item>
+        <item>ಆನೆ</item>
+        <item>ಮೇಕೆ</item>
+        <item>ಹಾವು</item>
+        <item>ನಾಯಿ</item>
+        <item>ಇಲಿ</item>
+        <item>ಬೆಕ್ಕು</item>
+        <item>ಹುಲಿ</item>
+        <item>ಎಮ್ಮೆ</item>
+        <item>ಜಿಂಕೆ</item>
+        <item>ದನ</item>
+        <item>ಮುಂಗುಸಿ</item>
+        <item>ಮಂಗ</item>
+        <item>ಸಿಂಹ</item>
+    </array>
+</resources>

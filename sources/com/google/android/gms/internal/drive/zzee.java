@@ -1,0 +1,41 @@
+package com.google.android.gms.internal.drive;
+
+import android.content.Context;
+import android.os.Looper;
+import android.util.Pair;
+import com.google.android.gms.common.internal.GmsLogger;
+import com.google.android.gms.common.internal.Preconditions;
+import com.google.android.gms.drive.events.DriveEvent;
+import com.google.android.gms.drive.events.zzi;
+import java.util.ArrayList;
+import java.util.List;
+
+public final class zzee extends zzet {
+    /* access modifiers changed from: private */
+    public static final GmsLogger zzbz = new GmsLogger("EventCallback", "");
+    private final int zzda = 1;
+    private final zzi zzgt;
+    private final zzeg zzgu;
+    private final List<Integer> zzgv = new ArrayList();
+
+    public zzee(Looper looper, Context context, int i2, zzi zzi) {
+        this.zzgt = zzi;
+        this.zzgu = new zzeg(looper, context);
+    }
+
+    public final void zzc(zzfp zzfp) {
+        DriveEvent zzat = zzfp.zzat();
+        Preconditions.checkState(this.zzda == zzat.getType());
+        Preconditions.checkState(this.zzgv.contains(Integer.valueOf(zzat.getType())));
+        zzeg zzeg = this.zzgu;
+        zzeg.sendMessage(zzeg.obtainMessage(1, new Pair(this.zzgt, zzat)));
+    }
+
+    public final void zzf(int i2) {
+        this.zzgv.add(1);
+    }
+
+    public final boolean zzg(int i2) {
+        return this.zzgv.contains(1);
+    }
+}

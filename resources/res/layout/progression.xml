@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:id="@+id/parent" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp10" android:layout_marginBottom="@dimen/dp20">
+        <TextView android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:text="Select the progression year : " android:layout_marginStart="@dimen/dp10"/>
+        <Spinner android:id="@+id/yearspin" android:layout_width="@dimen/dp90" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginStart="@dimen/dp10"/>
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:gravity="center_horizontal" android:id="@+id/tvnatal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginTop="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/natal" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/natal2" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/natal3" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:textStyle="bold" android:gravity="center_horizontal" android:id="@+id/tvprogresss" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginTop="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/progress2" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/progress3" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:textStyle="bold" android:gravity="center_horizontal" android:id="@+id/tvtransit" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginTop="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/transit" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/transit2" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/transit3" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

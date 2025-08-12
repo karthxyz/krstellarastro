@@ -1,0 +1,31 @@
+package com.google.android.gms.location;
+
+import com.google.android.gms.common.api.internal.ListenerHolder;
+import com.google.android.gms.internal.location.zzaz;
+import com.google.android.gms.tasks.TaskCompletionSource;
+
+final class zzak extends zzap {
+    final /* synthetic */ ListenerHolder zza;
+    final /* synthetic */ FusedLocationProviderClient zzb;
+
+    public zzak(FusedLocationProviderClient fusedLocationProviderClient, ListenerHolder listenerHolder) {
+        this.zzb = fusedLocationProviderClient;
+        this.zza = listenerHolder;
+    }
+
+    public final /* bridge */ /* synthetic */ void accept(Object obj, Object obj2) {
+        zzaz zzaz = (zzaz) obj;
+        TaskCompletionSource taskCompletionSource = (TaskCompletionSource) obj2;
+        if (zza()) {
+            zzal zzal = new zzal(this.zzb, taskCompletionSource);
+            try {
+                ListenerHolder.ListenerKey listenerKey = this.zza.getListenerKey();
+                if (listenerKey != null) {
+                    zzaz.zzH(listenerKey, zzal);
+                }
+            } catch (RuntimeException e2) {
+                taskCompletionSource.trySetException(e2);
+            }
+        }
+    }
+}

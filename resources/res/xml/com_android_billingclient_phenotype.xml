@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<phenotype-registrations xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <phenotype-registration>
+        <configuration-package>com.android.billingclient
+        </configuration-package>
+        <log-sources>
+            <log-source>PLAY_BILLING_LIBRARY
+            </log-source>
+        </log-sources>
+        <auto-subpackage>true
+        </auto-subpackage>
+    </phenotype-registration>
+</phenotype-registrations>

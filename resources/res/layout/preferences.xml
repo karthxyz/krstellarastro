@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:id="@+id/parent" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:paddingLeft="@dimen/sp10" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sp10">
+            <TextView android:textStyle="bold" android:gravity="center_vertical" android:id="@+id/adname" android:visibility="gone" android:layout_width="@dimen/dp110" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="@string/astroname" android:layout_alignTop="@+id/astroname" android:layout_alignBottom="@+id/astroname" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:layout_alignParentStart="true"/>
+            <EditText android:id="@+id/astroname" android:visibility="gone" android:layout_width="@dimen/dp200" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_toRightOf="@+id/adname" android:layout_toEndOf="@+id/adname"/>
+            <TextView android:textStyle="bold" android:gravity="center_vertical" android:id="@+id/ad1" android:layout_width="@dimen/dp110" android:layout_height="wrap_content" android:text="@string/astrodetails" android:layout_below="@+id/astroname" android:layout_alignTop="@+id/astrologer1" android:layout_alignBottom="@+id/astrologer1" android:layout_alignParentLeft="true" android:layout_alignParentStart="true"/>
+            <EditText android:id="@+id/astrologer1" android:layout_width="@dimen/dp200" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_toRightOf="@+id/ad1" android:layout_below="@+id/astroname" android:layout_toEndOf="@+id/ad1"/>
+            <TextView android:textStyle="bold" android:gravity="center_vertical" android:id="@+id/ad2" android:visibility="gone" android:layout_width="@dimen/dp110" android:layout_height="wrap_content" android:text="@string/astrodetails2" android:layout_below="@+id/astrologer1" android:layout_alignTop="@+id/astrologer2" android:layout_alignBottom="@+id/astrologer2" android:layout_alignParentLeft="true" android:layout_alignParentStart="true"/>
+            <EditText android:id="@+id/astrologer2" android:visibility="gone" android:layout_width="@dimen/dp200" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_toRightOf="@+id/ad2" android:layout_below="@+id/astrologer1" android:layout_toEndOf="@+id/ad2"/>
+            <TextView android:textSize="@dimen/sp16" android:textStyle="bold" android:id="@+id/chartStyle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pref_cs" android:layout_below="@+id/astrologer2"/>
+            <TextView android:id="@+id/chartNote" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/prefchartNote" android:layout_below="@+id/chartStyle"/>
+            <RadioGroup android:id="@+id/radioGroup1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/chartNote">
+                <RadioButton android:id="@+id/rSI" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/pref_si"/>
+                <RadioButton android:id="@+id/rNI" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pref_ni"/>
+                <RadioButton android:id="@+id/rW" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pref_w"/>
+            </RadioGroup>
+            <TextView android:textSize="@dimen/sp16" android:textStyle="bold" android:id="@+id/defaultPlace" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sp14" android:text="@string/pref_dp" android:layout_below="@+id/radioGroup1"/>
+            <TextView android:id="@+id/placeNote" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/placeNote" android:layout_below="@+id/defaultPlace"/>
+            <Button android:gravity="start" android:id="@+id/DefaultPOB" android:background="@drawable/spinnerborder" android:padding="@dimen/padding" android:layout_width="@dimen/getDetails_tv_name" android:layout_height="wrap_content" android:hint="@string/place" android:layout_below="@+id/placeNote" android:textAllCaps="false"/>
+            <TextView android:textSize="@dimen/sp16" android:textStyle="bold" android:id="@+id/bhavaStyle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sp14" android:text="@string/pref_bs" android:layout_below="@+id/DefaultPOB"/>
+            <TextView android:id="@+id/bhavaNote" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bhavaNote" android:layout_below="@+id/bhavaStyle"/>
+            <RadioGroup android:id="@+id/radioGroup2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/bhavaNote">
+                <RadioButton android:id="@+id/sripathi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pref_sp"/>
+                <RadioButton android:id="@+id/placidus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="Placidus"/>
+                <RadioButton android:id="@+id/deg30" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pref_e"/>
+            </RadioGroup>
+            <TextView android:textSize="@dimen/sp16" android:textStyle="bold" android:id="@+id/ayanamsa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sp14" android:text="@string/pref_a" android:layout_below="@+id/radioGroup2"/>
+            <TextView android:id="@+id/ayanamsaNote" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ayanamsaNote" android:layout_below="@+id/ayanamsa"/>
+            <RadioGroup android:id="@+id/radioGroup4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/ayanamsaNote">
+                <RadioButton android:id="@+id/rLahiri" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pref_l"/>
+                <RadioButton android:id="@+id/rChitra" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/chitra"/>
+                <RadioButton android:enabled="false" android:id="@+id/rPushya" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pushya"/>
+                <RadioButton android:id="@+id/rRevathi" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/revathi"/>
+                <RadioButton android:id="@+id/rFagan" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fagan"/>
+                <RadioButton android:id="@+id/rDeluce" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/deluce"/>
+                <RadioButton android:id="@+id/rRaman" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/raman"/>
+                <RadioButton android:id="@+id/rUsha" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/usha"/>
+                <RadioButton android:id="@+id/rKPOld" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Krishnamurthy (Original)"/>
+                <RadioButton android:id="@+id/rKPNew" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Krishnamurthy (New)"/>
+                <RadioButton android:id="@+id/rKPst" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Krishnamurthy (Straight line)"/>
+                <RadioButton android:id="@+id/rKP" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Krishnamurthy (Swiss ephemeris)"/>
+                <RadioButton android:id="@+id/rKhul" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/khul"/>
+                <RadioButton android:id="@+id/rYukteshwar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/yukteshwar"/>
+                <RadioButton android:id="@+id/rBhasin" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bhasin"/>
+                <RadioButton android:id="@+id/rHipparchos" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hipparchos"/>
+                <RadioButton android:id="@+id/rSassanian" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sassanian"/>
+                <RadioButton android:enabled="false" android:id="@+id/rKhullar2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="Khullar"/>
+                <RadioButton android:id="@+id/rKhullar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="New Comb&apos;s (Original)"/>
+                <RadioButton android:id="@+id/rSayana" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pref_s"/>
+                <RadioButton android:id="@+id/rCustom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pref_c"/>
+            </RadioGroup>
+            <Spinner android:entries="@array/addSub" android:id="@+id/addSub" android:layout_width="wrap_content" android:layout_height="@dimen/dp40" android:layout_marginLeft="@dimen/dp30" android:layout_below="@+id/radioGroup4" android:spinnerMode="dropdown" android:layout_marginStart="@dimen/dp30"/>
+            <EditText android:enabled="false" android:id="@+id/customValue" android:layout_width="@dimen/dp80" android:layout_height="@dimen/dp40" android:layout_toRightOf="@+id/addSub" android:layout_alignBottom="@+id/addSub" android:inputType="numberDecimal" android:layout_toEndOf="@+id/addSub"/>
+            <TextView android:paddingBottom="@dimen/dp10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/deg" android:layout_toRightOf="@+id/customValue" android:layout_alignBottom="@+id/addSub" android:layout_toEndOf="@+id/customValue"/>
+            <TextView android:id="@+id/noteCustom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/noteCustom" android:layout_below="@+id/customValue" android:layout_alignLeft="@+id/addSub" android:layout_alignStart="@+id/addSub"/>
+            <TextView android:textSize="@dimen/sp16" android:textStyle="bold" android:id="@+id/language" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sp14" android:text="@string/pref_lang" android:layout_below="@+id/noteCustom"/>
+            <TextView android:id="@+id/lngNote" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/languageNote" android:layout_below="@+id/language"/>
+            <RadioGroup android:id="@+id/radioGroup5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/lngNote">
+                <RadioButton android:id="@+id/rEng" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/pref_eng"/>
+                <RadioButton android:id="@+id/rKan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pref_kan"/>
+                <RadioButton android:id="@+id/rTam" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pref_Tamil"/>
+            </RadioGroup>
+            <TextView android:id="@+id/note2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pref_n2" android:layout_below="@+id/radioGroup5"/>
+            <TextView android:textSize="@dimen/sp16" android:textStyle="bold" android:id="@+id/screen" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sp14" android:text="@string/pref_screen" android:layout_below="@+id/note2"/>
+            <TextView android:id="@+id/screenNote" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/screenNote" android:layout_below="@+id/screen"/>
+            <RadioGroup android:id="@+id/radioGroup6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/screenNote">
+                <RadioButton android:id="@+id/rON" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/yes"/>
+                <RadioButton android:id="@+id/rOFF" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/no"/>
+            </RadioGroup>
+            <TextView android:textSize="@dimen/sp16" android:textStyle="bold" android:id="@+id/hora" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sp14" android:text="@string/horaCal" android:layout_below="@+id/radioGroup6"/>
+            <TextView android:id="@+id/horaNote" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/horaNote" android:layout_below="@+id/hora"/>
+            <RadioGroup android:id="@+id/radioGroup8" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/horaNote">
+                <RadioButton android:id="@+id/hr2r" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/rise2rise"/>
+                <RadioButton android:enabled="false" android:id="@+id/hr2s" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dinamana"/>
+            </RadioGroup>
+            <TextView android:textSize="@dimen/sp16" android:textStyle="bold" android:id="@+id/dashinyears" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sp14" android:text="@string/pref_dasha_daysinyear" android:layout_below="@+id/radioGroup8"/>
+            <TextView android:id="@+id/dashaNote" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dashaNote" android:layout_below="@+id/dashinyears"/>
+            <RadioGroup android:id="@+id/radioGroup9" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/dashaNote">
+                <RadioButton android:id="@+id/solaryear" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/solaryear"/>
+                <RadioButton android:id="@+id/savanayear" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/savanayear"/>
+                <RadioButton android:id="@+id/nadiyear" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/nadiyeartext"/>
+            </RadioGroup>
+            <TextView android:textSize="@dimen/sp16" android:textStyle="bold" android:id="@+id/trueNode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sp14" android:text="@string/prefs_trueNode" android:layout_below="@+id/radioGroup9"/>
+            <TextView android:id="@+id/lunarNote" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lunarNote" android:layout_below="@+id/trueNode"/>
+            <RadioGroup android:id="@+id/radioGroup11" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/lunarNote">
+                <RadioButton android:id="@+id/trueON" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/prefs_trueNodeTrue"/>
+                <RadioButton android:id="@+id/trueOFF" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/prefs_trueNodeMean"/>
+            </RadioGroup>
+            <TextView android:textSize="@dimen/sp16" android:textStyle="bold" android:id="@+id/ashtakavarga" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sp14" android:text="@string/ashtakavargacal" android:layout_below="@+id/radioGroup11"/>
+            <TextView android:id="@+id/ashtakavargaNote" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ashtakavargaNote" android:layout_below="@+id/ashtakavarga"/>
+            <RadioGroup android:id="@+id/radioGroup12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/ashtakavargaNote">
+                <RadioButton android:id="@+id/pashtaka" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/parashara"/>
+                <RadioButton android:id="@+id/vashtaka" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/varahamihira"/>
+            </RadioGroup>
+            <TextView android:textSize="@dimen/sp16" android:textStyle="bold" android:id="@+id/shadbala" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sp14" android:text="@string/shadbalaCalc" android:layout_below="@+id/radioGroup12"/>
+            <TextView android:id="@+id/shadbalaNote" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/shadbalaNote" android:layout_below="@+id/shadbala"/>
+            <RadioGroup android:id="@+id/radioGroup14" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/shadbalaNote">
+                <RadioButton android:id="@+id/shadbalaParashara" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/parashara"/>
+                <RadioButton android:id="@+id/shadbalaPhaladeepika" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/phaladeepika"/>
+            </RadioGroup>
+            <TextView android:textSize="@dimen/sp16" android:textStyle="bold" android:id="@+id/showyogiavayogi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sp14" android:text="Show Yogi-Avayogi in Chart?" android:layout_below="@+id/radioGroup14"/>
+            <RadioGroup android:id="@+id/radioGroup26" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/showyogiavayogi">
+                <RadioButton android:id="@+id/yogiyes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/yes"/>
+                <RadioButton android:id="@+id/yogino" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no"/>
+            </RadioGroup>
+            <TextView android:textSize="@dimen/sp16" android:textStyle="bold" android:id="@+id/yogiavayogi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sp14" android:text="@string/YACalc" android:layout_below="@+id/radioGroup26"/>
+            <RadioGroup android:id="@+id/radioGroup16" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/yogiavayogi">
+                <RadioButton android:id="@+id/YAAsRashi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/sameYA"/>
+                <RadioButton android:id="@+id/YAdifferent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/diffYA"/>
+            </RadioGroup>
+            <TextView android:textSize="@dimen/sp16" android:textStyle="bold" android:id="@+id/sunrise" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sp14" android:text="@string/sunriseCalc" android:layout_below="@+id/radioGroup16"/>
+            <TextView android:id="@+id/sunriseNote" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sunriseNote" android:layout_below="@+id/sunrise"/>
+            <RadioGroup android:id="@+id/radioGroup20" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/sunriseNote">
+                <RadioButton android:id="@+id/sunrise_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sunriseTip"/>
+                <RadioButton android:id="@+id/sunrise_center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/sunriseCenter"/>
+                <RadioButton android:id="@+id/sunrise_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sunriseBottom"/>
+            </RadioGroup>
+            <TextView android:textSize="@dimen/sp16" android:textStyle="bold" android:id="@+id/progression" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sp14" android:text="@string/prg" android:layout_below="@+id/radioGroup16"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/othermore" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/progression">
+                <CheckBox android:id="@+id/lagnaprg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:text="@string/lagnaprg"/>
+                <CheckBox android:id="@+id/moonprg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:text="@string/moonprg"/>
+                <CheckBox android:id="@+id/moonprgcus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:text="@string/moonprgcus"/>
+                <CheckBox android:id="@+id/css" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:text="@string/css"/>
+                <CheckBox android:id="@+id/cs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:text="@string/cs"/>
+                <CheckBox android:id="@+id/src" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:text="@string/src"/>
+                <CheckBox android:id="@+id/planetpos" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:text="@string/plpos"/>
+            </LinearLayout>
+            <Space android:layout_width="match_parent" android:layout_height="@dimen/dp50" android:layout_below="@+id/radioGroup16"/>
+        </RelativeLayout>
+    </ScrollView>
+    <com.google.android.material.floatingactionbutton.FloatingActionButton android:layout_gravity="bottom|right|center_vertical|center_horizontal|center|end" android:id="@+id/save" android:layout_width="@dimen/dp40" android:layout_height="@dimen/dp40" android:layout_margin="@dimen/dp10" android:src="0x7f080111"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

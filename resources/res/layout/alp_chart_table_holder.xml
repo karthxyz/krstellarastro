@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:id="@+id/parent" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TableLayout android:id="@+id/divs" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginTop="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5">
+        <TableRow>
+            <CheckBox android:textSize="@dimen/cbText" android:gravity="center_vertical" android:id="@+id/cb_d2" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d2" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d3" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d3" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d4" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d4" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d5" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d5" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d6" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d6" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d7" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d7" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d8" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d8" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d9" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="true" android:button="@drawable/checkbox" android:text="@string/d9" android:layout_weight="1"/>
+        </TableRow>
+        <TableRow>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d10" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d10" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d11" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d11" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d12" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d12" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d16" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d16" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d20" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d20" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d24" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d24" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d27" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d27" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d30" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d30" android:layout_weight="1"/>
+        </TableRow>
+        <TableRow>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d40" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d40" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d45" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d45" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d60" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d60" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d81" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d81" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d108" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d108" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_d144" android:padding="@dimen/dp2" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="@string/d144" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_dummy1" android:padding="@dimen/dp2" android:visibility="invisible" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="" android:layout_weight="1"/>
+            <CheckBox android:textSize="@dimen/cbText" android:id="@+id/cb_dummy2" android:padding="@dimen/dp2" android:visibility="invisible" android:layout_height="@dimen/dp16" android:checked="false" android:button="@drawable/checkbox" android:text="" android:layout_weight="1"/>
+        </TableRow>
+    </TableLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:id="@+id/firstTV" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginTop="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_marginBottom="@dimen/dp5" android:text="@string/chartNote" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/chart" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/firstTV"/>
+            <LinearLayout android:orientation="horizontal" android:id="@+id/holder" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/chart">
+                <LinearLayout android:orientation="vertical" android:id="@+id/freeze" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:id="@+id/table" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </HorizontalScrollView>
+            </LinearLayout>
+            <TextView android:id="@+id/note" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:layout_below="@+id/holder" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/chartAfterTable" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/note"/>
+            <LinearLayout android:orientation="horizontal" android:id="@+id/holder2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/chartAfterTable">
+                <LinearLayout android:orientation="vertical" android:id="@+id/freeze2" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:id="@+id/table2" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </HorizontalScrollView>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@+id/more" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/holder2"/>
+        </RelativeLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:id="@+id/expTV1" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="TextView" android:layout_weight="0.3"/>
+    <TextView android:gravity="end" android:id="@+id/expTV2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="TextView" android:layout_weight="1.22" android:textAlignment="textEnd"/>
+</LinearLayout>

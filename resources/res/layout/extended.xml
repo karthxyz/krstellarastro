@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@+id/btrsection" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp10">
+                <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@+id/btr" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp3" android:weightSum="100">
+                    <TextView android:gravity="center_vertical" android:padding="@dimen/padding" android:layout_width="@dimen/dp90" android:layout_height="wrap_content" android:text="Birth Time:"/>
+                    <Button android:textStyle="bold" android:id="@+id/btrdate" android:layout_width="wrap_content" android:layout_height="@dimen/dp40" android:layout_marginLeft="@dimen/dp3" android:layout_weight="60" android:fontFamily="sans-serif-medium" android:layout_marginStart="@dimen/dp3"/>
+                    <Button android:textStyle="bold" android:id="@+id/btrtime" android:layout_width="wrap_content" android:layout_height="@dimen/dp40" android:layout_marginLeft="@dimen/dp3" android:layout_weight="15" android:layout_marginStart="@dimen/dp3"/>
+                    <Button android:id="@+id/save" android:background="@color/highlight" android:layout_width="@dimen/dp30" android:layout_height="@dimen/dp30" android:layout_marginLeft="@dimen/dp3" android:text="Save" android:textAllCaps="false" android:layout_marginStart="@dimen/dp3"/>
+                </LinearLayout>
+                <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@+id/btrtable" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginTop="@dimen/dp3" android:layout_marginRight="@dimen/dp5" android:weightSum="100" android:layout_below="@+id/btr" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5">
+                    <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TableRow android:background="@color/header">
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:background="@drawable/topbottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/planets" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:background="@drawable/topbottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Rashi L" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:background="@drawable/topbottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:text="StL" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:background="@drawable/topbottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:text="SbL" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:background="@drawable/topbottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:text="SSL" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:background="@drawable/topbottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:text="SSSL" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                        </TableRow>
+                        <TableRow>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/lagna" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:id="@+id/btrlrl" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:id="@+id/btrlstl" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:id="@+id/btrlsbl" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:textStyle="bold" android:textColor="@color/BLUE" android:id="@+id/btrlssl" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:id="@+id/btrlsssl" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                        </TableRow>
+                        <TableRow>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/moon" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:id="@+id/btrmrl" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:id="@+id/btrmstl" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:id="@+id/btrmsbl" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:id="@+id/btrmssl" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                            <TextView android:id="@+id/btrmsssl" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                            <View android:background="@color/BLACK" android:layout_width="2dp" android:layout_height="match_parent"/>
+                        </TableRow>
+                    </TableLayout>
+                </LinearLayout>
+                <Space android:layout_width="match_parent" android:layout_height="@dimen/dp10"/>
+            </LinearLayout>
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TableLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sp0" android:layout_marginTop="@dimen/dp10" android:layout_marginRight="@dimen/sp0" android:layout_marginBottom="@dimen/dp5" android:layout_marginStart="@dimen/sp0" android:layout_marginEnd="@dimen/sp0">
+                    <TableRow>
+                        <TextView android:textSize="@dimen/sp16" android:textStyle="bold" android:gravity="center_vertical" android:paddingLeft="@dimen/dp20" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp10" android:layout_span="6" android:text="Planet Links"/>
+                    </TableRow>
+                    <TableRow android:gravity="center_vertical" android:background="@color/header">
+                        <View android:background="@color/BLACK" android:visibility="gone" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center" android:background="@drawable/topbottomline" android:visibility="gone" android:layout_width="@dimen/dp30" android:layout_height="@dimen/dp50" android:text="SN."/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:background="@drawable/topbottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp80" android:layout_height="@dimen/dp50" android:text="Planets"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:background="@drawable/topbottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp80" android:layout_height="@dimen/dp50" android:text="Star Lord"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:background="@drawable/topbottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp80" android:layout_height="@dimen/dp50" android:text="Sub Lord"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:background="@drawable/topbottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp80" android:layout_height="@dimen/dp50" android:text="Sub Sub Lord"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                    </TableRow>
+                    <TableRow android:gravity="center_vertical">
+                        <View android:background="@color/BLACK" android:visibility="gone" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center" android:background="@drawable/bottomline" android:visibility="gone" android:layout_width="@dimen/dp20" android:layout_height="@dimen/dp50" android:text="1"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p11" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p12" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p13" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p14" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                    </TableRow>
+                    <TableRow android:gravity="center_vertical">
+                        <View android:background="@color/BLACK" android:visibility="gone" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:textColor="@color/WHITE" android:gravity="center" android:id="@+id/moonsl" android:background="@drawable/pinkbottomline" android:visibility="gone" android:layout_width="@dimen/dp20" android:layout_height="@dimen/dp80" android:text="2"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:textColor="@color/WHITE" android:gravity="center_vertical" android:id="@+id/p21" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:textColor="@color/WHITE" android:gravity="center_vertical" android:id="@+id/p22" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:textColor="@color/WHITE" android:gravity="center_vertical" android:id="@+id/p23" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:textColor="@color/WHITE" android:gravity="center_vertical" android:id="@+id/p24" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                    </TableRow>
+                    <TableRow android:gravity="center_vertical">
+                        <View android:background="@color/BLACK" android:visibility="gone" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center" android:background="@drawable/bottomline" android:visibility="gone" android:layout_width="@dimen/dp20" android:layout_height="@dimen/dp80" android:text="3"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p31" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p32" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p33" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p34" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                    </TableRow>
+                    <TableRow android:gravity="center_vertical">
+                        <View android:background="@color/BLACK" android:visibility="gone" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center" android:background="@drawable/bottomline" android:visibility="gone" android:layout_width="@dimen/dp20" android:layout_height="@dimen/dp80" android:text="4"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p41" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p42" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p43" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p44" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                    </TableRow>
+                    <TableRow android:gravity="center_vertical">
+                        <View android:background="@color/BLACK" android:visibility="gone" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center" android:background="@drawable/bottomline" android:visibility="gone" android:layout_width="@dimen/dp20" android:layout_height="@dimen/dp80" android:text="5"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p51" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p52" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p53" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p54" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                    </TableRow>
+                    <TableRow android:gravity="center_vertical">
+                        <View android:background="@color/BLACK" android:visibility="gone" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center" android:background="@drawable/bottomline" android:visibility="gone" android:layout_width="@dimen/dp20" android:layout_height="@dimen/dp80" android:text="6"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p61" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p62" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p63" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p64" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                    </TableRow>
+                    <TableRow android:gravity="center_vertical">
+                        <View android:background="@color/BLACK" android:visibility="gone" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center" android:background="@drawable/bottomline" android:visibility="gone" android:layout_width="@dimen/dp20" android:layout_height="@dimen/dp80" android:text="7"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p71" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p72" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p73" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p74" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                    </TableRow>
+                    <TableRow android:gravity="center_vertical">
+                        <View android:background="@color/BLACK" android:visibility="gone" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center" android:background="@drawable/bottomline" android:visibility="gone" android:layout_width="@dimen/dp20" android:layout_height="@dimen/dp80" android:text="8"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p81" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p82" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p83" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p84" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                    </TableRow>
+                    <TableRow android:gravity="center_vertical">
+                        <View android:background="@color/BLACK" android:visibility="gone" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center" android:background="@drawable/bottomline" android:visibility="gone" android:layout_width="@dimen/dp20" android:layout_height="@dimen/dp80" android:text="9"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p91" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p92" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p93" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                        <TextView android:gravity="center_vertical" android:id="@+id/p94" android:background="@drawable/bottomline" android:paddingLeft="@dimen/dp5" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp80"/>
+                        <View android:background="@color/BLACK" android:layout_width="@dimen/dp2" android:layout_height="match_parent"/>
+                    </TableRow>
+                </TableLayout>
+            </HorizontalScrollView>
+            <Space android:layout_width="match_parent" android:layout_height="@dimen/dp20"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

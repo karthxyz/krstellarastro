@@ -1,0 +1,7 @@
+package com.fasterxml.jackson.core.async;
+
+import java.nio.ByteBuffer;
+
+public interface ByteBufferFeeder extends NonBlockingInputFeeder {
+    void feedInput(ByteBuffer byteBuffer);
+}

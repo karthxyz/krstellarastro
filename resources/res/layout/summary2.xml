@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+    <ImageView android:id="@+id/top" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_marginTop="@dimen/dp2" android:layout_marginBottom="@dimen/dp2" android:foregroundGravity="center_horizontal" app:srcCompat="0x7f08010c"/>
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@+id/details" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <LinearLayout android:orientation="horizontal" android:id="@+id/complete" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:layout_gravity="end" android:orientation="vertical" android:id="@+id/chart" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@+id/rp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp3" android:weightSum="100">
+                <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="@dimen/dp20" android:text="Ruling Planets"/>
+                <Button android:textStyle="bold" android:id="@+id/rpdate" android:padding="0dp" android:layout_width="@dimen/dp80" android:layout_height="@dimen/dp30" android:fontFamily="sans-serif-medium"/>
+                <Button android:textStyle="bold" android:id="@+id/rptime" android:padding="0dp" android:layout_width="@dimen/dp60" android:layout_height="@dimen/dp30"/>
+                <TextView android:textSize="@dimen/sp10" android:textStyle="bold" android:textColor="@color/BLUE" android:id="@+id/rpday" android:layout_width="@dimen/dp60" android:layout_height="@dimen/dp20" android:text="Wednesday"/>
+                <TextView android:textSize="@dimen/sp10" android:textStyle="bold" android:textColor="@color/DarkGreen" android:gravity="center_vertical" android:id="@+id/rpplace" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp20" android:text="Bangalore"/>
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="end" android:orientation="horizontal" android:id="@+id/rptable" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <LinearLayout android:layout_gravity="end" android:orientation="horizontal" android:id="@+id/positions" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textStyle="bold" android:gravity="center" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:text="12 Cusp Positions"/>
+                    <LinearLayout android:orientation="vertical" android:id="@+id/cuspos" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <LinearLayout android:gravity="right" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:id="@+id/currentdasha" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:textStyle="bold" android:gravity="center" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:text="9 Planet Positions"/>
+                    <LinearLayout android:gravity="right" android:orientation="vertical" android:id="@+id/planetpos" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="end" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:id="@+id/cdashatable" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <LinearLayout android:orientation="vertical" android:id="@+id/cbhuktitable" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <LinearLayout android:orientation="vertical" android:id="@+id/cantaratable" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@+id/col2" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textStyle="bold" android:padding="0dp" android:layout_width="match_parent" android:layout_height="@dimen/sp14" android:text="9 Planet Cuspal Significators" android:textAlignment="center"/>
+                <LinearLayout android:orientation="vertical" android:id="@+id/planetlinks" android:padding="0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <TextView android:textStyle="bold" android:padding="0dp" android:layout_width="match_parent" android:layout_height="@dimen/sp14" android:text="12 Bhava Cuspal Significators" android:textAlignment="center"/>
+                <LinearLayout android:orientation="vertical" android:id="@+id/bhavalinks" android:padding="0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:gravity="center_horizontal" android:id="@+id/astrologer1" android:padding="0dp" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_marginLeft="@dimen/dp3" android:layout_marginRight="@dimen/dp3" android:layout_marginStart="@dimen/dp3" android:layout_marginEnd="@dimen/dp3"/>
+    <Space android:layout_width="match_parent" android:layout_height="@dimen/dp2"/>
+</LinearLayout>

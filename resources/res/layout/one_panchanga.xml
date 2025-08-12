@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:id="@+id/parent" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10">
+    <ImageView android:id="@+id/top" android:layout_width="match_parent" android:layout_height="@dimen/dp30" android:layout_marginTop="@dimen/dp10" android:layout_marginBottom="@dimen/dp5" android:foregroundGravity="center_horizontal" app:srcCompat="0x7f08010c"/>
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20dp" android:layout_marginRight="20dp" android:layout_marginStart="20dp" android:layout_marginEnd="20dp">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp3">
+            <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20dp" android:layout_marginStart="20dp">
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:textColor="@color/colorPrimaryDark" android:layout_width="@dimen/dp70" android:layout_height="wrap_content" android:text="@string/date"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/date" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/sp18" android:textColor="@color/colorPrimaryDark" android:layout_width="@dimen/dp70" android:layout_height="wrap_content" android:text="@string/place"/>
+                    <TextView android:textSize="@dimen/sp18" android:id="@+id/place" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+            </TableLayout>
+            <Button android:textSize="@dimen/sp18" android:textStyle="bold" android:layout_gravity="center" android:background="@drawable/lightorangebox" android:layout_width="match_parent" android:layout_height="@dimen/dp30" android:text="@string/panchanga" android:textAllCaps="false"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/panchanga" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp10"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:id="@+id/rashi" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <LinearLayout android:orientation="vertical" android:id="@+id/navamsha" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:layout_marginStart="10dp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@+id/table" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <Button android:textSize="@dimen/sp18" android:textStyle="bold" android:layout_gravity="center" android:background="@drawable/lightorangebox" android:layout_width="match_parent" android:layout_height="@dimen/dp30" android:layout_marginTop="@dimen/dp10" android:text="@string/hora" android:textAllCaps="false"/>
+                <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@+id/hora1" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@+id/hora2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:layout_marginStart="10dp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:src="@drawable/doubleline"/>
+    <TextView android:textSize="@dimen/sp14" android:textStyle="bold" android:textColor="@color/PURPULE" android:gravity="center_horizontal" android:layout_gravity="center" android:id="@+id/astrologer" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <Space android:layout_width="wrap_content" android:layout_height="@dimen/dp30"/>
+</LinearLayout>

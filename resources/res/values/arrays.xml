@@ -1,0 +1,3620 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="NADIProgress">
+        <item>Nadi Progression</item>
+        <item>Progression Table</item>
+    </array>
+    <array name="NakshatraNADI">
+        <item>Nakshatra NADI</item>
+        <item>Graph</item>
+    </array>
+    <array name="Rank">
+        <item>I</item>
+        <item>II</item>
+        <item>III</item>
+        <item>IV</item>
+        <item>V</item>
+        <item>VI</item>
+        <item>VII</item>
+        <item>VIII</item>
+        <item>IX</item>
+        <item>X</item>
+        <item>XI</item>
+        <item>XII</item>
+    </array>
+    <array name="TALI">
+        <item>TALI</item>
+        <item>TALI Dasha</item>
+    </array>
+    <array name="activity">
+        <item>Rule</item>
+        <item>Eat</item>
+        <item>Move</item>
+        <item>Sleep</item>
+        <item>Death</item>
+    </array>
+    <array name="addSub">
+        <item>Add</item>
+        <item>Subtract</item>
+    </array>
+    <array name="amsaheading">
+        <item>Planet ayus</item>
+        <item>Bharana</item>
+        <item>Chakrapatha harana</item>
+        <item>Shatru Kshetra harana</item>
+        <item>Astangata harana</item>
+        <item>Spastayu</item>
+    </array>
+    <array name="anandadi">
+        <item>[B] Anandan</item>
+        <item>[M] Kaaldanda</item>
+        <item>[M] Dhumra</item>
+        <item>[B] Dhata</item>
+        <item>[M] Saumya</item>
+        <item>[M] Dhwansha</item>
+        <item>[B] Ketu</item>
+        <item>[B] Srivatsa</item>
+        <item>[M] Vajra</item>
+        <item>[M] Mudgara</item>
+        <item>[B] Chhatra</item>
+        <item>[B] Mitra</item>
+        <item>[B] Manas</item>
+        <item>[M] Padma</item>
+        <item>[M] Lumba</item>
+        <item>[M] Utpaata</item>
+        <item>[M] Mrityu</item>
+        <item>[M] Kaana</item>
+        <item>[B] Siddhi</item>
+        <item>[B] Subha</item>
+        <item>[B] Amrita</item>
+        <item>[M] Mushala</item>
+        <item>[M] Gada</item>
+        <item>[M] Matanga</item>
+        <item>[M] Raksha</item>
+        <item>[B] Chara</item>
+        <item>[B] Susthira</item>
+        <item>[B] Pravardhamana</item>
+    </array>
+    <array name="aruda">
+        <item>AL</item>
+        <item>A2</item>
+        <item>A3</item>
+        <item>A4</item>
+        <item>A5</item>
+        <item>A6</item>
+        <item>A7</item>
+        <item>A8</item>
+        <item>A9</item>
+        <item>A10</item>
+        <item>A11</item>
+        <item>UL</item>
+    </array>
+    <array name="ayurdaya">
+        <item>Planets</item>
+        <item>Rashi</item>
+        <item>Graha</item>
+        <item>Shodya</item>
+        <item>Ayur</item>
+    </array>
+    <array name="ayushya">
+        <item>Poornayu</item>
+        <item>Madhyayu</item>
+        <item>Alpayu</item>
+    </array>
+    <array name="baana">
+        <item>Mrityu</item>
+        <item>Agni</item>
+        <item>Nripa</item>
+        <item>Chora</item>
+        <item>Roga</item>
+        <item>-</item>
+    </array>
+    <array name="baladhiAvasthe">
+        <item>Balya</item>
+        <item>Kumara</item>
+        <item>Yuva</item>
+        <item>Vruddha</item>
+        <item>Mrutha</item>
+    </array>
+    <array name="bhavaCusp">
+        <item>I</item>
+        <item>II</item>
+        <item>III</item>
+        <item>IV</item>
+        <item>V</item>
+        <item>VI</item>
+        <item>VII</item>
+        <item>VIII</item>
+        <item>IX</item>
+        <item>X</item>
+        <item>XI</item>
+        <item>XII</item>
+    </array>
+    <array name="bhavaDetails">
+        <item>Bhava 1</item>
+        <item>Bhava 2</item>
+        <item>Bhava 3</item>
+        <item>Bhava 4</item>
+        <item>Bhava 5</item>
+        <item>Bhava 6</item>
+        <item>Bhava 7</item>
+        <item>Bhava 8</item>
+        <item>Bhava 9</item>
+        <item>Bhava 10</item>
+        <item>Bhava 11</item>
+        <item>Bhava 12</item>
+    </array>
+    <array name="bhavaShadbala">
+        <item>Bhava Lord Strength</item>
+        <item>Directional Strength</item>
+        <item>Aspectual Strength</item>
+        <item>Sun aspect</item>
+        <item>Moon aspect</item>
+        <item>Mars aspect</item>
+        <item>Mercury aspect</item>
+        <item>Jupiter aspect</item>
+        <item>Venus aspect</item>
+        <item>Saturn aspect</item>
+        <item>Planet Occupency</item>
+        <item>Shirshodaya/Prustodaya</item>
+        <item>Total</item>
+        <item>Total in Rupas</item>
+    </array>
+    <array name="chandraavastha">
+        <item>1:Foreign Travel</item>
+        <item>2:Kings Friend</item>
+        <item>3:Fear of Life</item>
+        <item>4:Kingly Status</item>
+        <item>5:Raising Family Status</item>
+        <item>6:Diseases</item>
+        <item>7:Scared</item>
+        <item>8:Hungry and sad</item>
+        <item>9:Getting Married</item>
+        <item>10:Like beautiful bed</item>
+        <item>11:Sumptuous food</item>
+        <item>12:Loves songs and music</item>
+    </array>
+    <array name="chandrakala">
+        <item>1:Loss of position</item>
+        <item>2:Meditating</item>
+        <item>3:Interested in others women</item>
+        <item>4:Gambling</item>
+        <item>5:+:Riding on elephant</item>
+        <item>6:+:Seated on throne</item>
+        <item>7:+:Kingly respect</item>
+        <item>8:+:Win over enemy</item>
+        <item>9:+:Punishable power</item>
+        <item>10:+:Good character</item>
+        <item>11:-:Dead</item>
+        <item>12:Beheaded</item>
+        <item>13:-:Fractured hand or leg</item>
+        <item>14:-:Bondage</item>
+        <item>15:-:Destruction</item>
+        <item>16:+:King</item>
+        <item>17:Studies vedas</item>
+        <item>18:Sleeping</item>
+        <item>19:+:Good character</item>
+        <item>20:+:Good memory</item>
+        <item>21:+:Religious inclination</item>
+        <item>22:+:Beloging to noble family</item>
+        <item>23:+:Found treasures</item>
+        <item>24:+:From a honorable family</item>
+        <item>25:Writer</item>
+        <item>26:Defeating enemies</item>
+        <item>27:-:Diseases</item>
+        <item>28:Defeated by enemy</item>
+        <item>29:Left birth place</item>
+        <item>30:Servitude</item>
+        <item>31:-:Financial loss</item>
+        <item>32:+:Position well</item>
+        <item>33:Chanting hymns</item>
+        <item>34:+:Ruling others kingdom</item>
+        <item>35:Company of ones wife</item>
+        <item>36:Scared from elephant</item>
+        <item>37:Fear of war/battle</item>
+        <item>38:have many wife</item>
+        <item>39:Being engrossed</item>
+        <item>40:Inclination to feed others</item>
+        <item>41:Contact with fire</item>
+        <item>42:Very hungry</item>
+        <item>43:Wanderings</item>
+        <item>44:Eating meat</item>
+        <item>45:-:Wounded by weapon</item>
+        <item>46:Married</item>
+        <item>47:Wearing armour</item>
+        <item>48:Gambler</item>
+        <item>49:+:King</item>
+        <item>50:-:Sorrow</item>
+        <item>51:Lying on bed</item>
+        <item>52:Served by enemies</item>
+        <item>53:Company of Friends</item>
+        <item>54:Meditating</item>
+        <item>55:Company of Wife</item>
+        <item>56:+:Sumptuous food</item>
+        <item>57:+:Driking milk</item>
+        <item>58:Doing good deeds</item>
+        <item>59:+:Healthy</item>
+        <item>60:+:Being happy</item>
+    </array>
+    <array name="chandravela">
+        <item>1:Head disease</item>
+        <item>2:Joy</item>
+        <item>3:Sacrifice</item>
+        <item>4:Happiness</item>
+        <item>5:Eye disease</item>
+        <item>6:Happy state</item>
+        <item>7:Sexual pleasure</item>
+        <item>8:Severe Fever</item>
+        <item>9:Gold Jewelleries</item>
+        <item>10:Tears</item>
+        <item>11:Poison</item>
+        <item>12:Female connection</item>
+        <item>13:Stomach pain</item>
+        <item>14:Loves water sports</item>
+        <item>15:Anger</item>
+        <item>16:Dance</item>
+        <item>17:Food with Ghee</item>
+        <item>18:Sleep</item>
+        <item>19:Charity</item>
+        <item>20:Tooth pain</item>
+        <item>21:Quarrel</item>
+        <item>22:Journey</item>
+        <item>23:Mental agony</item>
+        <item>24:Cold water bath</item>
+        <item>25:Opposition</item>
+        <item>26:Self centered</item>
+        <item>27:Bath</item>
+        <item>28:Hunger</item>
+        <item>29:Knowledge gain</item>
+        <item>30:Adultery</item>
+        <item>31:Assembled</item>
+        <item>32:War</item>
+        <item>33:Good deeds</item>
+        <item>34:Bad deeds</item>
+        <item>35:Cruel nature</item>
+        <item>36:Very happy</item>
+    </array>
+    <array name="charaKaraka">
+        <item>Atma-ᵅᵏ</item>
+        <item>Amatya-ᵅᵐᵏ</item>
+        <item>Bratru-ᵇᵏ</item>
+        <item>Matru-ᵐᵏ</item>
+        <item>Putra-ᵖᵏ</item>
+        <item>Gnati-ᵍᵏ</item>
+        <item>Dara-ᵈᵏ</item>
+    </array>
+    <array name="dagdha">
+        <item>Tula and Makara</item>
+        <item>Dhanus and Meena</item>
+        <item>Simha and Makara</item>
+        <item>Vrushaba and Kumbha</item>
+        <item>Mithuna and Kanya</item>
+        <item>Mesha and Simha</item>
+        <item>Karkataka and Dhanus</item>
+        <item>Mithuna and Kanya</item>
+        <item>Simha and Vrischika</item>
+        <item>Simha and Vrischika</item>
+        <item>Dhanus and Meena</item>
+        <item>Tula and Makara</item>
+        <item>Vrushaba and Simha</item>
+        <item>Mithuna, Kanya, Dhanus and Meena</item>
+        <item> </item>
+        <item>Tula and Makara</item>
+        <item>Dhanus and Meena</item>
+        <item>Simha and Makara</item>
+        <item>Vrushaba and Kumbha</item>
+        <item>Mithuna and Kanya</item>
+        <item>Mesha and Simha</item>
+        <item>Karkataka and Dhanus</item>
+        <item>Mithuna and Kanya</item>
+        <item>Simha and Vrischika</item>
+        <item>Simha and Vrischika</item>
+        <item>Dhanus and Meena</item>
+        <item>Tula and Makara</item>
+        <item>Vrushaba and Simha</item>
+        <item>Mithuna, Kanya, Dhanus and Meena</item>
+        <item> </item>
+    </array>
+    <array name="dailyyoga">
+        <item>Vishkumbha</item>
+        <item>Preeti</item>
+        <item>Ayushman</item>
+        <item>Saubhagya</item>
+        <item>Shobhana</item>
+        <item>Atiganda</item>
+        <item>Sukarma</item>
+        <item>Dhriti</item>
+        <item>Shoola</item>
+        <item>Ganda</item>
+        <item>Vriddhi</item>
+        <item>Dhruva</item>
+        <item>Vyaghata</item>
+        <item>Harshana</item>
+        <item>Vajra</item>
+        <item>Siddhi</item>
+        <item>Vyatipata</item>
+        <item>Variyan</item>
+        <item>Parigha</item>
+        <item>Shiva</item>
+        <item>Siddha</item>
+        <item>Sadhya</item>
+        <item>Shubha</item>
+        <item>Shukla</item>
+        <item>Brahma</item>
+        <item>Indra</item>
+        <item>Vaidhriti</item>
+    </array>
+    <array name="dashaSpan">
+        <item>7</item>
+        <item>20</item>
+        <item>6</item>
+        <item>10</item>
+        <item>7</item>
+        <item>18</item>
+        <item>16</item>
+        <item>19</item>
+        <item>17</item>
+    </array>
+    <array name="dashaplanets">
+        <item>Moon</item>
+        <item>Asc</item>
+    </array>
+    <array name="day">
+        <item>Sunday</item>
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+    </array>
+    <array name="deepthadiavasthe">
+        <item>Deeptha</item>
+        <item>Swastha</item>
+        <item>Pramudita</item>
+        <item>Shanta</item>
+        <item>Deena</item>
+        <item>Vikala</item>
+        <item>Khala</item>
+        <item>Kopa</item>
+    </array>
+    <array name="deities_v10">
+        <item>Indra</item>
+        <item>Agni</item>
+        <item>Yama</item>
+        <item>Rakshasha</item>
+        <item>Varuna</item>
+        <item>Vayu</item>
+        <item>Kubera</item>
+        <item>Isana</item>
+        <item>Brahma</item>
+        <item>Anantha</item>
+    </array>
+    <array name="deities_v12">
+        <item>Ganesha</item>
+        <item>Ashwini Kumara</item>
+        <item>Yama</item>
+        <item>Sarpa</item>
+    </array>
+    <array name="deities_v16">
+        <item>Brahma</item>
+        <item>Vishnu</item>
+        <item>Shiva</item>
+        <item>Sun</item>
+    </array>
+    <array name="deities_v2">
+        <item>Deva</item>
+        <item>Pitru</item>
+    </array>
+    <array name="deities_v20">
+        <item>Kali</item>
+        <item>Gauri</item>
+        <item>Jaya</item>
+        <item>Lakshmi</item>
+        <item>Vijaya</item>
+        <item>Vimala</item>
+        <item>Sati</item>
+        <item>Tara</item>
+        <item>Jwalamukhi</item>
+        <item>Shweta</item>
+        <item>Lalita</item>
+        <item>Bagalamukhi</item>
+        <item>Pratyangira</item>
+        <item>Sachi</item>
+        <item>Raudri</item>
+        <item>Bhavani</item>
+        <item>Varada</item>
+        <item>Jaya</item>
+        <item>Tripura</item>
+        <item>Sumukhi</item>
+        <item>Daya</item>
+        <item>Megha</item>
+        <item>Chinnasi</item>
+        <item>Pisachini</item>
+        <item>Dhoomavathi</item>
+        <item>Matangi</item>
+        <item>Bala</item>
+        <item>Bhadra</item>
+        <item>Aruna</item>
+        <item>Anala</item>
+        <item>Pingala</item>
+        <item>Chuchchuka</item>
+        <item>Ghora</item>
+        <item>Vaarahi</item>
+        <item>Vaishnavi</item>
+        <item>Sita</item>
+        <item>Bhuvaneshwari</item>
+        <item>Bhairavi</item>
+        <item>Mangala</item>
+        <item>Aparajita</item>
+    </array>
+    <array name="deities_v24">
+        <item>Skanda</item>
+        <item>Paraushudhara</item>
+        <item>Anala</item>
+        <item>Viswakarma</item>
+        <item>Bhaga</item>
+        <item>Mitra</item>
+        <item>Maya</item>
+        <item>Antaka</item>
+        <item>Vrisha-dhwaja</item>
+        <item>Govinda</item>
+        <item>Mandana</item>
+        <item>Bhima</item>
+    </array>
+    <array name="deities_v27">
+        <item>Dastra</item>
+        <item>Yama</item>
+        <item>Agni</item>
+        <item>Brahma</item>
+        <item>Chandra</item>
+        <item>Isa</item>
+        <item>Aditi</item>
+        <item>Jiva</item>
+        <item>Ahi</item>
+        <item>Pitara</item>
+        <item>Bhaga</item>
+        <item>Aryama</item>
+        <item>Surya</item>
+        <item>Tvashta</item>
+        <item>Marut</item>
+        <item>Sakragni</item>
+        <item>Mitra</item>
+        <item>Vasava</item>
+        <item>Rakshasha</item>
+        <item>Varuna</item>
+        <item>Visvadeva</item>
+        <item>Govinda</item>
+        <item>Vasu</item>
+        <item>Varuna</item>
+        <item>Ajapa</item>
+        <item>Ahirbudhanya</item>
+        <item>Pusha</item>
+    </array>
+    <array name="deities_v3">
+        <item>Narada</item>
+        <item>Agasthya</item>
+        <item>Durvasa</item>
+    </array>
+    <array name="deities_v30">
+        <item>Agni</item>
+        <item>Vayu</item>
+        <item>Indra</item>
+        <item>Kubera</item>
+        <item>Varuna</item>
+    </array>
+    <array name="deities_v4">
+        <item>Sanaka</item>
+        <item>Sananda</item>
+        <item>Sanathkumara</item>
+        <item>Sanathana</item>
+    </array>
+    <array name="deities_v40">
+        <item>Vishnu</item>
+        <item>Chandra</item>
+        <item>Marichi</item>
+        <item>Tvashta</item>
+        <item>Dhata</item>
+        <item>Shiva</item>
+        <item>Ravi</item>
+        <item>Yama</item>
+        <item>Yaksha</item>
+        <item>Gandharva</item>
+        <item>Kala</item>
+        <item>Varuna</item>
+    </array>
+    <array name="deities_v45">
+        <item>Brahma</item>
+        <item>Shiva</item>
+        <item>Vishnu</item>
+    </array>
+    <array name="deities_v7">
+        <item>Kshaara</item>
+        <item>Ksheera</item>
+        <item>Dashi</item>
+        <item>Gritha</item>
+        <item>Ikshu Rasa</item>
+        <item>Madya</item>
+        <item>Shuddha Jala</item>
+    </array>
+    <array name="deities_v9">
+        <item>Deva</item>
+        <item>Nara</item>
+        <item>Rakshasha</item>
+    </array>
+    <array name="divPurpose">
+        <item>General</item>
+        <item>Wealth</item>
+        <item>Co-Born</item>
+        <item>Fortune</item>
+        <item>Progeny</item>
+        <item>Spouse, general strength</item>
+        <item>Profession</item>
+        <item>Parents</item>
+        <item>Happiness</item>
+        <item>Spiritualism</item>
+        <item>Education</item>
+        <item>Strengths &amp; Weakness</item>
+        <item>Evils</item>
+        <item>Matrilineal Legacy</item>
+        <item>Patrilineal Legacy</item>
+        <item>Past Karma</item>
+        <item>Authority &amp; Power</item>
+        <item>Health</item>
+        <item>Longevity</item>
+        <item>Gains &amp; destruction</item>
+        <item>Hidden Fortunes</item>
+        <item>Next Birth</item>
+        <item>Hidden Losses</item>
+    </array>
+    <array name="divisions">
+        <item>V1 Rashi Chart</item>
+        <item>V2 Hora Chart</item>
+        <item>V3 Drekkana</item>
+        <item>V4 Chaturthamsa</item>
+        <item>V7 Saptamsa</item>
+        <item>V9 Navamsa</item>
+        <item>V10 Dashamsa</item>
+        <item>V12 Dwadashamsa</item>
+        <item>V16 Shodasamsa</item>
+        <item>V20 Vimshamsha</item>
+        <item>V24 Siddamsa</item>
+        <item>V27 Nakshatramsa</item>
+        <item>V30 Trimshamsa</item>
+        <item>V40 Khavedamsa</item>
+        <item>V45 Akshavedamsa</item>
+        <item>V60 Shastyamsa</item>
+        <item>V5 Panchamamsha</item>
+        <item>V6 Shastamsha</item>
+        <item>V8 Ashtamamsha</item>
+        <item>V11 Rudramsha</item>
+        <item>V81 Navanavamsha</item>
+        <item>V108 Nava-Dwadashamsa</item>
+        <item>V144 Dwadasha Dwadashamsa</item>
+    </array>
+    <array name="extendedplanets">
+        <item>Mandi</item>
+    </array>
+    <array name="gana">
+        <item>Deva</item>
+        <item>Manushya</item>
+        <item>Rakshasha</item>
+    </array>
+    <array name="gothra">
+        <item>Kashyapa</item>
+        <item>Vashishta</item>
+        <item>Bharadwaja</item>
+        <item>Atri</item>
+        <item>Kaushika</item>
+        <item>Shankapingalakaamsha</item>
+        <item>Vathsa</item>
+    </array>
+    <array name="grahaSamaya">
+        <item>Snana [B]</item>
+        <item>Vastradharana [B]</item>
+        <item>Tilaka [B]</item>
+        <item>Japa [B]</item>
+        <item>Shiva Pooja [B]</item>
+        <item>Homa [B]</item>
+        <item>Jaya [B]</item>
+        <item>Vipraradhane [B]</item>
+        <item>Namaskara [B]</item>
+        <item>Giri Pradhakshina</item>
+        <item>Vaishvadeva [B]</item>
+        <item>Athithi Pooja [B]</item>
+        <item>Bhojana</item>
+        <item>Vidya Prasanga</item>
+        <item>Ahankara</item>
+        <item>Tamboola [B]</item>
+        <item>Rajavilasa [B]</item>
+        <item>Kireeta dharana [B]</item>
+        <item>Jalapana [B]</item>
+        <item>Alasya</item>
+        <item>Nidra</item>
+        <item>Madyapana</item>
+        <item>Gandhalepana [B]</item>
+        <item>Dhanarjane [B]</item>
+        <item>Keerti</item>
+        <item>Deep Sleep</item>
+        <item>Ratna Parikshe</item>
+    </array>
+    <array name="grahaShadbala">
+        <item>Positional Strength</item>
+        <item>Exalted</item>
+        <item>7-Divisional</item>
+        <item>Odd-Even</item>
+        <item>Kendra</item>
+        <item>Drekkana</item>
+        <item>Temporal Strength</item>
+        <item>Nathonnatha</item>
+        <item>Paksha</item>
+        <item>Tribhaga</item>
+        <item>Abda/Yearly</item>
+        <item>Monthly</item>
+        <item>Weekly</item>
+        <item>Hora</item>
+        <item>Ayana</item>
+        <item>War</item>
+        <item>Directional Strength</item>
+        <item>Motional Strength</item>
+        <item>Aspectual Strength</item>
+        <item>Sun aspect</item>
+        <item>Moon aspect</item>
+        <item>Mars aspect</item>
+        <item>Mercury aspect</item>
+        <item>Jupiter aspect</item>
+        <item>Venus aspect</item>
+        <item>Saturn aspect</item>
+        <item>Natural Strength</item>
+        <item>Total Stength</item>
+        <item>Minimum Strength</item>
+        <item>Strength Percentage</item>
+    </array>
+    <array name="gunatatva">
+        <item>Sathvika</item>
+        <item>Rajasika</item>
+        <item>Tamasika</item>
+    </array>
+    <array name="house1">
+        <item>For good Health</item>
+        <item>1 5,11</item>
+        <item>Life with diseases</item>
+        <item>1 6,8,12</item>
+        <item>Life with affection and affinity</item>
+        <item>1 3,5,7,9,11</item>
+        <item>Life without any affection and affinity</item>
+        <item>1 2,4,6,8,10,12</item>
+        <item>To live with faith &amp; Confidence</item>
+        <item>1 5,9</item>
+        <item>To live without faith &amp; confidence</item>
+        <item>1 8,12</item>
+        <item>To live with status as a famous person</item>
+        <item>1 3,6,10</item>
+        <item>Lost the status of famous person</item>
+        <item>1 5,8,10</item>
+        <item>To be brave &amp; courageous person</item>
+        <item>1 3,6</item>
+        <item>To live as a coward person</item>
+        <item>1 3,8</item>
+        <item>Tendency to fight always</item>
+        <item>1 2,8</item>
+        <item>Tendency to create peace always</item>
+        <item>1 3,7</item>
+        <item>Addicted to Drugs, liquor, women</item>
+        <item>1 5,7 Venus, Mars</item>
+        <item>Not addicted to anything</item>
+        <item>1 4,6 Saturn, Kethu</item>
+        <item>Womanizer</item>
+        <item>1 5,7,9,11 Venus, Mars</item>
+        <item>No interest towards sexual affairs</item>
+        <item>1 4,6,8,10 Saturn, Kethu</item>
+        <item>Adjustable with others (accord, unity)</item>
+        <item>1 7,11 1</item>
+        <item>Dislike harmony, unity, with others</item>
+        <item>1 6,10</item>
+        <item>Longevity - Short period</item>
+        <item>1 3,8</item>
+        <item>Longevity - Medium period</item>
+        <item>1 2,7</item>
+        <item>Longevity - Long life</item>
+        <item>1 5,9</item>
+        <item>Run away from living place</item>
+        <item>1 8,12</item>
+        <item>Living outside of one&apos;s own residence</item>
+        <item>1 3,9</item>
+        <item>Highly Educated person</item>
+        <item>1 4,9,11</item>
+        <item>Aversion to education (illiterate person)</item>
+        <item>1 3,8</item>
+        <item>Scholar and authority in research field</item>
+        <item>1 9,12</item>
+        <item>Does not possess any capacity for doing research</item>
+        <item>1 8,11</item>
+        <item>Person living in joint family</item>
+        <item>1 4,10</item>
+        <item>Person living alone</item>
+        <item>1 3,9</item>
+        <item>Person living as dependent with others</item>
+        <item>1 7</item>
+        <item>Person leading independent</item>
+        <item>1 6</item>
+        <item>Body accustomed /adapted to anything</item>
+        <item>1 2,11</item>
+        <item>Body averting to anything</item>
+        <item>1 2,8,12</item>
+        <item>For smooth functioning of Parts of body referring to</item>
+        <item>1 5,11</item>
+    </array>
+    <array name="house10">
+        <item>Job/service with rank and position</item>
+        <item>10 1,6</item>
+        <item>Job /service without any rank and position</item>
+        <item>10 5</item>
+        <item>Permanent job / service</item>
+        <item>10 2,6</item>
+        <item>Temporary job / service</item>
+        <item>10 5,8</item>
+        <item>Job / service based on daily wages</item>
+        <item>10 4,6</item>
+        <item>Profession/service with huge enormous income</item>
+        <item>10 2, 11</item>
+        <item>Job /service inclines to accept bribery/corruption</item>
+        <item>10 2,8</item>
+        <item>Production oriented business profession/service</item>
+        <item>10 4, 10</item>
+        <item>Joint business venture with others</item>
+        <item>10 7,4</item>
+        <item>Unemployed / unable to get any service</item>
+        <item>10 5,9</item>
+        <item>Multiple service / job activities</item>
+        <item>10 12, 2</item>
+        <item>Job with frequent displacements / transfers</item>
+        <item>10 3, 12</item>
+        <item>Trouble through profession / service</item>
+        <item>10 5</item>
+        <item>Frequent shutdown of business units</item>
+        <item>10 9</item>
+        <item>Sustained growth for ever in business / service</item>
+        <item>10 2,6</item>
+        <item>No growth in business / profession (stagnation)</item>
+        <item>10 8</item>
+        <item>Trouble through large business units/ industries</item>
+        <item>10 8, 12</item>
+        <item>Business competitions</item>
+        <item>10 4,7</item>
+        <item>Business deadlock (standstill)</item>
+        <item>10 1,7</item>
+        <item>Distraint/Seizure of business unit / industry</item>
+        <item>10 3,5,8,12</item>
+        <item>Illegal business activity</item>
+        <item>10 8,12</item>
+        <item>Fraudulent business (intended to deceive the clients)</item>
+        <item>10 8</item>
+        <item>Doing Business as hoarder (A person who accumulates things and hides them away illegally)</item>
+        <item>10 4, 12</item>
+        <item>Doing business on one&apos;s name for the sake of one&apos;s close aide</item>
+        <item>10 7, 12</item>
+        <item>To run brothel house (prostitution)</item>
+        <item>10 2,5,9</item>
+        <item>Coordinator / mason&apos;s supervisor</item>
+        <item>10 3,7</item>
+        <item>Business Investors / Capitalists</item>
+        <item>10 2, 12</item>
+        <item>Accountants &amp; Auditors</item>
+        <item>10 6, 12</item>
+        <item>Cashier</item>
+        <item>10 2,8</item>
+        <item>Doctors</item>
+        <item>10 1,6</item>
+        <item>Surgeons</item>
+        <item>10 6,8</item>
+        <item>Lady broker</item>
+        <item>10 3,5,7,9,11</item>
+    </array>
+    <array name="house11">
+        <item>Happy/blissful man</item>
+        <item>11 1,11</item>
+        <item>Sprightly man (jolly, highly spirited)</item>
+        <item>11 5,11</item>
+        <item>Successful man in all aspects of one&apos;s life</item>
+        <item>11 1,6</item>
+        <item>Very good contender in all divisions of life</item>
+        <item>11 8,12</item>
+        <item>Unhappy man</item>
+        <item>11 4,10</item>
+        <item>Sufferings through friends</item>
+        <item>11 3,8</item>
+        <item>Happy moments through friends</item>
+        <item>11 3,5</item>
+        <item>Troubles through Daughter-in-law, Son-in-law</item>
+        <item>11 4, 10</item>
+        <item>Feeling happy through Son-in-law/daughter-in-law</item>
+        <item>11 3,9</item>
+        <item>Accord / Integration among unions</item>
+        <item>11 3,5,9</item>
+        <item>Dissolutions / Disintegration among Unions</item>
+        <item>11 4,8,10</item>
+        <item>Successful in self desires / one&apos;s expectation</item>
+        <item>11 3,6</item>
+        <item>Failure in self desires /one&apos;s expectation</item>
+        <item>11 5,8</item>
+        <item>Suffering from vitamin deficiency (a kind of disease)</item>
+        <item>11 6</item>
+        <item>Recovery from vitamin deficiency (a kind of disease)</item>
+        <item>11, 5, 10</item>
+        <item>Love with someone to whom one has shown her love</item>
+        <item>11 3,5</item>
+        <item>Rejection in love with someone to whom one has shown her love earlier</item>
+        <item>11 4, 10</item>
+        <item>Satisfactory Child birth as per one&apos;s wish</item>
+        <item>11 1,5</item>
+        <item>Dissatisfactory child birth against one&apos;s wish</item>
+        <item>11 4,10</item>
+        <item>To obtain wisdom on interested / favourite art(s)</item>
+        <item>11 5,9</item>
+        <item>No knowledge in learning art of any kind / branch</item>
+        <item>11 4,8</item>
+        <item>Fructification of job / service as per own wish</item>
+        <item>11 2,6</item>
+        <item>Unable to get the chance for a desired job</item>
+        <item>11 5,9</item>
+        <item>Marriage with someone as per own wish /liking</item>
+        <item>11 5,7</item>
+        <item>Unable to fix marriage with someone as per own wish</item>
+        <item>11 4, 6,10</item>
+        <item>Getting business partner as per own wish / liking</item>
+        <item>11 4,7,10</item>
+        <item>Dissatisfactory business partner</item>
+        <item>11 5,8,12</item>
+        <item>Attachment with a person as per one&apos;s own wish /liking</item>
+        <item>11 3,7</item>
+        <item>Attachment with a person one who dislikes</item>
+        <item>11 6, 10</item>
+        <item>Favourable situation to one on satisfactory events</item>
+        <item>11 5</item>
+        <item>Unfavourable situation to one on satisfactory events</item>
+        <item>11 6,8</item>
+        <item>Unable to fructify one&apos;s own wishes</item>
+        <item>11 8, 12</item>
+        <item>Illegal affairs with a person of one&apos;s own liking</item>
+        <item>11 5,9</item>
+        <item>Troubles through illegal affairs</item>
+        <item>11 4,8</item>
+        <item>To get prestigious post as per one&apos;s wish</item>
+        <item>11 1,9</item>
+        <item>Forfeit /to lose from one&apos;s prestigious post</item>
+        <item>11 4,8</item>
+        <item>To reach status rank, and cadre as per one&apos;s wish</item>
+        <item>11 1, 10</item>
+        <item>Forfeit / to lose from one&apos;s status, rank &amp; cadre</item>
+        <item>11 5,9</item>
+        <item>Forfeit/to lose from one&apos;s status, rank &amp; cadre besides self respect</item>
+        <item>11 5,8</item>
+        <item>To fulfill one&apos;s self desire</item>
+        <item>11, 1, 11</item>
+        <item>Frustration due to one&apos;s self desire</item>
+        <item>11 1,8</item>
+        <item>Develop one&apos;s wish to end with greedy action</item>
+        <item>11 2, 12</item>
+        <item>Troubles / lose arise due to greedy action</item>
+        <item>11 8, 12</item>
+    </array>
+    <array name="house12">
+        <item>Man of hidden attitude</item>
+        <item>12 1, 11</item>
+        <item>Troubles through hidden attitude</item>
+        <item>12 1,8</item>
+        <item>Profit through investments</item>
+        <item>12, 2</item>
+        <item>Troubles through investments</item>
+        <item>12, 7</item>
+        <item>Secret communications / contacts</item>
+        <item>12, 3,9</item>
+        <item>Troubles through secret communications, contacts</item>
+        <item>12, 3,8</item>
+        <item>Success in secret planning</item>
+        <item>12, 4, 10</item>
+        <item>Trouble in secret planning</item>
+        <item>12,4,7</item>
+        <item>Binami properties</item>
+        <item>12, 4,6</item>
+        <item>Trouble in binami properties</item>
+        <item>12, 4, 7</item>
+        <item>Secret love affairs</item>
+        <item>12, 5, 11</item>
+        <item>Trouble through secret love affairs</item>
+        <item>12,4,7</item>
+        <item>Secret delivery (child birth)</item>
+        <item>12, 3, 5</item>
+        <item>To undergo secret abortion</item>
+        <item>12, 3, 10</item>
+        <item>Secret diseases</item>
+        <item>12, 1, 6</item>
+        <item>To recover from secret diseases</item>
+        <item>12, 5, 11</item>
+        <item>To obtain secret loan</item>
+        <item>12, 6, 2</item>
+        <item>Impediments in secret loan</item>
+        <item>12,7,8</item>
+        <item>To make settlement /repayment of secret loan</item>
+        <item>12, 5, 11</item>
+        <item>To establish secret works / tasks</item>
+        <item>12,6, 10</item>
+        <item>Unavailability of secret works</item>
+        <item>12, 5,9</item>
+        <item>For secret marriage</item>
+        <item>12, 5, 7</item>
+        <item>Problems in secret marriage</item>
+        <item>12, 4, 6</item>
+        <item>Secret agents / Spy</item>
+        <item>12, 1, 7</item>
+        <item>Separation of secret agent from oneself</item>
+        <item>12,1,6</item>
+        <item>Secret threatening by someone</item>
+        <item>12,7</item>
+        <item>To expose outward one&apos;s secret act</item>
+        <item>12, 7, 8</item>
+        <item>To capture / steal one&apos;s secret</item>
+        <item>12, 3, 8</item>
+        <item>Danger due to secrets</item>
+        <item>12, 1,8</item>
+        <item>Secret looting</item>
+        <item>12, 2, 8</item>
+        <item>Secret illegal relationships</item>
+        <item>12,5,9</item>
+        <item>Troubles through secret illegal relationships</item>
+        <item>12,4,7</item>
+        <item>To reside in foreign country / abroad</item>
+        <item>12,3,9</item>
+        <item>Return to motherland / from abroad</item>
+        <item>12,2, 8</item>
+        <item>To accomplish research study</item>
+        <item>12,9</item>
+        <item>Impediments in research study</item>
+        <item>12 8</item>
+        <item>Adulterating in business</item>
+        <item>12,8, 10</item>
+        <item>Being caught during adulterating</item>
+        <item>12,7,9</item>
+        <item>To perform secret business</item>
+        <item>12,10</item>
+        <item>Unauthorized holding of stocks illegally</item>
+        <item>12,4,6</item>
+        <item>Trouble in holding unauthorized illegal stock items</item>
+        <item>12 3,7</item>
+        <item>To bring out the secret into limelight / spotlight</item>
+        <item>12, 9, 11</item>
+        <item>To retain the secrets secretly</item>
+        <item>12, 3, 10</item>
+        <item>To come out of secret acts</item>
+        <item>12, 5, 11</item>
+        <item>To forgo the hidden article from one&apos;s hand</item>
+        <item>12 3, 12</item>
+        <item>To incur loss from investments</item>
+        <item>12,8, 12</item>
+    </array>
+    <array name="house2">
+        <item>Steady fund flow</item>
+        <item>2 6,10</item>
+        <item>Fluctuating fund flow (unsteady)</item>
+        <item>2 5,9</item>
+        <item>Augmenting Gold ornaments</item>
+        <item>2 4,12</item>
+        <item>For selling Gold and other ornaments</item>
+        <item>2 3,12</item>
+        <item>Loss of Jewelry items due to robbery</item>
+        <item>2 7,12</item>
+        <item>Swindling of others Jewelries by bad means</item>
+        <item>2 8,12</item>
+        <item>Cash held up / stalled outside</item>
+        <item>2 8</item>
+        <item>Cash deposits with someone else for safety</item>
+        <item>2 7</item>
+        <item>Exchange of transaction, Cash into Cheque</item>
+        <item>2 3,6</item>
+        <item>Money pledged for Gambling purposes</item>
+        <item>2 5,12</item>
+        <item>Money banking transactions</item>
+        <item>2 6,12</item>
+        <item>Money issued as donations /gifts</item>
+        <item>2 5,9</item>
+        <item>Eye, tooth, throat troubles/sufferings</item>
+        <item>2 6,8,12</item>
+        <item>For healthy Eye, tooth, throat</item>
+        <item>2 5,7,11</item>
+        <item>Fund &amp; cash flow - blockage (liability</item>
+        <item>2 9</item>
+        <item>For free flow of fund &amp; Cash flow from blockage</item>
+        <item>2 4</item>
+        <item>Business started with Cash as investment</item>
+        <item>2 10</item>
+        <item>Loss in Business, started with Cash as investment</item>
+        <item>2 5,9</item>
+        <item>For running Gold &amp; Jewelry business</item>
+        <item>2 4,10</item>
+        <item>Loss in Gold &amp; Jewelry business</item>
+        <item>2 3,5,9</item>
+        <item>Receiving donations/gifts/compliments</item>
+        <item>2 8,11</item>
+        <item>To receive help / assistance from others</item>
+        <item>2 7,11</item>
+        <item>Money not returned back to lender</item>
+        <item>2 5,11</item>
+        <item>Excess / abnormal monetary receipts</item>
+        <item>2 11</item>
+        <item>Unnecessary expenses / Expenditure</item>
+        <item>2 8,12</item>
+        <item>Cash/fund savings as Investments</item>
+        <item>2 12</item>
+        <item>To achieve for Scholarship</item>
+        <item>2 4,9</item>
+        <item>To be land up in trouble with Income Tax dept</item>
+        <item>2 12,7</item>
+        <item>Evade / elude from Income Tax dept</item>
+        <item>2 11,6</item>
+        <item>Parts of body pertaining to 2nd Bhava to be in healthier condition</item>
+        <item>2 5,11</item>
+        <item>Small debts</item>
+        <item>2 3,11</item>
+        <item>Borrowings</item>
+        <item>2 6,11</item>
+        <item>Loans</item>
+        <item>2 6,8,11</item>
+        <item>Insurance Claims</item>
+        <item>2 8,11 Saturn</item>
+        <item>Purchase of households</item>
+        <item>2 4,6,11</item>
+        <item>Separation of someone from family</item>
+        <item>2 3,12</item>
+        <item>Visit of relatives</item>
+        <item>2 4,11</item>
+        <item>Expenditure for goods</item>
+        <item>2 5,11,12</item>
+        <item>Investments</item>
+        <item>2 10,12</item>
+    </array>
+    <array name="house3">
+        <item>To go out by walk</item>
+        <item>3</item>
+        <item>To remain / stay in the same place/ location</item>
+        <item>3 2,4</item>
+        <item>For journey / travelling</item>
+        <item>3 9</item>
+        <item>Obstruction in journey</item>
+        <item>3 2,8</item>
+        <item>Letter correspondence</item>
+        <item>3 9</item>
+        <item>Unable to correspond through letters</item>
+        <item>3 8,12</item>
+        <item>Telephone Communications lore Astrology, Part-2</item>
+        <item>3 7,9</item>
+        <item>Unable to communicate through Telephone</item>
+        <item>3 6,8</item>
+        <item>To sign Contracts / Agreements</item>
+        <item>3 9,11</item>
+        <item>For cancelation of contracts / Agreements</item>
+        <item>3 8,10</item>
+        <item>Receipt / Collection of Cheques</item>
+        <item>3 2,6</item>
+        <item>Cheque payments</item>
+        <item>3 2,8,12</item>
+        <item>Filing a suit</item>
+        <item>3 6,11</item>
+        <item>Unable to file / register a suit</item>
+        <item>3 5,10</item>
+        <item>To receive Money Order</item>
+        <item>3 9,2</item>
+        <item>Deception through Money Order</item>
+        <item>3 8</item>
+        <item>To shift from one location to another (Dislocation)</item>
+        <item>3 9</item>
+        <item>Obstruction in Dislocation</item>
+        <item>3 2,8</item>
+        <item>Mental disorder / or depressed condition</item>
+        <item>3 6,8</item>
+        <item>To have strong will power</item>
+        <item>3 6</item>
+        <item>Diseases in Ear (s) / Nose</item>
+        <item>3 6,8,10</item>
+        <item>Loss of Sensation (Numbness) / Nervous debility</item>
+        <item>3 6,8,12</item>
+        <item>Heart attack</item>
+        <item>3 6,8</item>
+        <item>For smooth functioning of Part of Body covering under 3rd Bhava</item>
+        <item>3 5,9,11</item>
+        <item>To become a Document writer</item>
+        <item>3 6,10</item>
+        <item>To install Telephone booths / center</item>
+        <item>3 9,10</item>
+        <item>To involve in the profession of broker</item>
+        <item>3 10</item>
+        <item>To perform as a secret Agent /or act as Spy</item>
+        <item>3 9,12</item>
+        <item>To succeed in obtaining Tenders</item>
+        <item>3 6,9,11</item>
+        <item>To act as a commission broker</item>
+        <item>3 5,10</item>
+        <item>Pilgrimage by foot</item>
+        <item>3 5,9</item>
+        <item>To sign surety documents</item>
+        <item>3 7,11</item>
+        <item>Trouble due to Standby as surety</item>
+        <item>3 8,12</item>
+        <item>To ascertain for original documents</item>
+        <item>3 9,11</item>
+        <item>Fake / Forgery Documents</item>
+        <item>3 8,10</item>
+        <item>News - True, Real and factual in nature</item>
+        <item>3 7,11</item>
+        <item>False News / Communications</item>
+        <item>3 8,12</item>
+        <item>To lose energy from one&apos;s body</item>
+        <item>3 8,12</item>
+        <item>For foreign travel</item>
+        <item>3 9,12</item>
+    </array>
+    <array name="house4">
+        <item>To purchase landed properties</item>
+        <item>4 12</item>
+        <item>Sale of Landed properties</item>
+        <item>4 3,12</item>
+        <item>To purchase vehicles</item>
+        <item>4 6</item>
+        <item>Sale of vehicles</item>
+        <item>4 3,12</item>
+        <item>To purchase heavy vehicles</item>
+        <item>4 6,10</item>
+        <item>Sale of heavy vehicles</item>
+        <item>4 3,9,12</item>
+        <item>To purchase household articles</item>
+        <item>4 5,11</item>
+        <item>Sale of household articles</item>
+        <item>4 3,12</item>
+        <item>To purchase a constructed house</item>
+        <item>4 10,12</item>
+        <item>To purchase a leased house</item>
+        <item>4 3,9</item>
+        <item>To rent a house</item>
+        <item>4 6,12</item>
+        <item>Moderate level education</item>
+        <item>4 11</item>
+        <item>Obstacles in moderate level education</item>
+        <item>4 3,10</item>
+        <item>Higher level education</item>
+        <item>4 9,11</item>
+        <item>Ph.d/ research scholar</item>
+        <item>4 9,12,11</item>
+        <item>Employed in factories/ Industries</item>
+        <item>4 6,10</item>
+        <item>Factory strike</item>
+        <item>4 5,10</item>
+        <item>Factory lock out</item>
+        <item>4 3,9</item>
+        <item>Daily paid worker in Factories</item>
+        <item>4 6,8</item>
+        <item>Engineer</item>
+        <item>4 6,10</item>
+        <item>Architect</item>
+        <item>4 6,10</item>
+        <item>Production oriented profession</item>
+        <item>4 10</item>
+        <item>Production oriented profession -lock out</item>
+        <item>4 3,9</item>
+        <item>Agriculture</item>
+        <item>4 2,6,10</item>
+        <item>Hired articles</item>
+        <item>4 2,6</item>
+        <item>To purchase leased land</item>
+        <item>4 3,9</item>
+        <item>Lower grade school teacher</item>
+        <item>4 6,10</item>
+        <item>Stable properties</item>
+        <item>4 2,6,12</item>
+        <item>Unstable properties</item>
+        <item>4 3,6,12</item>
+        <item>Encumbrance in properties</item>
+        <item>4 3,11</item>
+        <item>Vehicle damaged</item>
+        <item>4 8,11</item>
+        <item>Vehicle accident</item>
+        <item>4 8</item>
+        <item>Missing of Vehicles</item>
+        <item>4 3,8,12</item>
+        <item>Interchanging of Vehicles</item>
+        <item>4 3,9,12</item>
+        <item>Productive part damaged</item>
+        <item>4 8</item>
+        <item>Productive part removal</item>
+        <item>4 3,12</item>
+        <item>Productive part replacement</item>
+        <item>4 3,9,12</item>
+    </array>
+    <array name="house5">
+        <item>Delivery of healthy Child</item>
+        <item>5 11</item>
+        <item>Delivery of unhealthy Child</item>
+        <item>5 4,10</item>
+        <item>Child short-lived</item>
+        <item>5 12</item>
+        <item>Delivery of Twins</item>
+        <item>5 7,11</item>
+        <item>To get trained in Arts</item>
+        <item>5 1,11</item>
+        <item>To teach Arts</item>
+        <item>5 4,10</item>
+        <item>To be a winner in Sports</item>
+        <item>5 6,11</item>
+        <item>To feel humiliation</item>
+        <item>5 8</item>
+        <item>To gain in Gambling</item>
+        <item>5 2,11</item>
+        <item>To lose in Gambling</item>
+        <item>5 8,12</item>
+        <item>To fall in love</item>
+        <item>5 11</item>
+        <item>Failure in love</item>
+        <item>5 4,10</item>
+        <item>Love marriage</item>
+        <item>5 7,11</item>
+        <item>Divorce in Love marriage</item>
+        <item>5 4,10</item>
+        <item>Illicit Love affairs</item>
+        <item>5 7,11</item>
+        <item>Indirect love affairs</item>
+        <item>5 9,12</item>
+        <item>Disease due to Blood cells</item>
+        <item>5 1,6</item>
+        <item>To have healthy Blood cells</item>
+        <item>5 9,11</item>
+        <item>Blood donation</item>
+        <item>5 3,12</item>
+        <item>Blood cells in spoiling condition</item>
+        <item>5 12</item>
+        <item>One&apos;s successful life in Cine field</item>
+        <item>5 6,10</item>
+        <item>One&apos;s failure life in Cine field</item>
+        <item>5 4,10,12</item>
+        <item>To attain popularity in Politics</item>
+        <item>5 10</item>
+        <item>To quit Politics</item>
+        <item>5 4,9</item>
+        <item>Obscene /indecent Actor</item>
+        <item>5 8,10</item>
+        <item>Humiliated due to obscene/indecent action</item>
+        <item>5 8,12</item>
+        <item>To do commission business</item>
+        <item>5 2,6</item>
+        <item>Professional astrologer</item>
+        <item>5 2,10</item>
+        <item>Teacher in astrology</item>
+        <item>5 4,10</item>
+        <item>Researcher in astrology</item>
+        <item>5 9,11</item>
+        <item>Popular/famous astrologer</item>
+        <item>5 1,10</item>
+        <item>To work as Assistant under astrologer</item>
+        <item>5 2,6</item>
+        <item>Priest of a temple</item>
+        <item>5 9,2</item>
+        <item>Temple trustee</item>
+        <item>5 9,11</item>
+        <item>To attain spiritualism</item>
+        <item>5 9</item>
+        <item>Sculptor</item>
+        <item>5 4,10</item>
+        <item>Artist</item>
+        <item>5 3,10</item>
+        <item>Sports man - - (player)</item>
+        <item>5 3,6,11</item>
+        <item>Gambling House</item>
+        <item>5 2,10</item>
+        <item>Lottery business</item>
+        <item>5 3,10</item>
+        <item>For irregular menstrual cycle</item>
+        <item>5 4,10</item>
+        <item>For regular menstrual cycle</item>
+        <item>5 3,9</item>
+        <item>Abnormal menstrual bleeding</item>
+        <item>5 8,12</item>
+        <item>Menopause (An end to menses cycle)</item>
+        <item>5 2,4,6</item>
+        <item>To lose one&apos;s consciousness; to affect one&apos;s deep Knowledge</item>
+        <item>5 3,8,12</item>
+        <item>To become an ascetic; Saint; (Reclusive life)</item>
+        <item>5 4,10 Saturn</item>
+    </array>
+    <array name="house6">
+        <item>Disease</item>
+        <item>6 1</item>
+        <item>To recover from disease</item>
+        <item>6 5,11</item>
+        <item>Troublesome disease</item>
+        <item>6 1,8</item>
+        <item>To relieve from troublesome disease</item>
+        <item>6 7,11</item>
+        <item>Self unconsciousness</item>
+        <item>6 1,8,12</item>
+        <item>To recover from coma stage</item>
+        <item>6 5,7,11</item>
+        <item>Borrowing (to get loan)</item>
+        <item>6 2,10</item>
+        <item>Unsuccessful in Borrowing (failure)</item>
+        <item>6 5,9</item>
+        <item>Return of borrowings (loan pay back)</item>
+        <item>6 5,8,12</item>
+        <item>Borrow money to re-pay previous loan</item>
+        <item>6 12</item>
+        <item>Money borrowed for other transaction(s)</item>
+        <item>6 2,12</item>
+        <item>Problem in loan transactions</item>
+        <item>6 2,9</item>
+        <item>To get hand loan (money without interest)</item>
+        <item>6 3,11</item>
+        <item>Problem due to hand loan</item>
+        <item>6 3,8</item>
+        <item>Purchase of new dress materials</item>
+        <item>6 4,11</item>
+        <item>Purchase of food items &amp; related materials</item>
+        <item>6 4,2</item>
+        <item>Purchase of medicines &amp; related items</item>
+        <item>6 5,11</item>
+        <item>To win in law suits (litigations)</item>
+        <item>6 11</item>
+        <item>Service - as an employee</item>
+        <item>6 2,10</item>
+        <item>Worker(s) on daily wages</item>
+        <item>6 8,10</item>
+        <item>To do catering business (cooking work)</item>
+        <item>6 4,10</item>
+        <item>Purchase second hand (used) articles/items</item>
+        <item>6 4,8</item>
+        <item>To get huge loan</item>
+        <item>6 8,10</item>
+        <item>To get very huge loan - (Rupees in Crores)</item>
+        <item>6 8,10,12</item>
+        <item>To remain sick permanently apprentice (learner)</item>
+        <item>6 4,8</item>
+        <item>To work as apprentice (learner)</item>
+        <item>6 8,10</item>
+        <item>To attend a feast (food for special occasion)</item>
+        <item>6 5,11</item>
+        <item>Airborne disease (Vada)</item>
+        <item>6 3,8</item>
+        <item>Disease which is incurable</item>
+        <item>6 4,10</item>
+        <item>Hereditary disease</item>
+        <item>6 4,9</item>
+        <item>Body affects mentally/physically due to evil occult process (a wicked action due to bad influence, by someone else)</item>
+        <item>6 5,8,12</item>
+    </array>
+    <array name="house7">
+        <item>For marriage</item>
+        <item>7 5,11</item>
+        <item>For divorce</item>
+        <item>7 6,12</item>
+        <item>Troubles from enemies</item>
+        <item>7 8,12</item>
+        <item>To win /success over enemies</item>
+        <item>7 6,11</item>
+        <item>Guest arrival</item>
+        <item>7 4</item>
+        <item>Troubles from guest</item>
+        <item>7 4,12</item>
+        <item>Partnership in business</item>
+        <item>7 4,10</item>
+        <item>Separation from partnership Business</item>
+        <item>7 3,6,9</item>
+        <item>Contagious diseases</item>
+        <item>7 6,12</item>
+        <item>To recover from contagious disease</item>
+        <item>7 5,11</item>
+        <item>To enter / get into a contract</item>
+        <item>7 3,9</item>
+        <item>To exit / abandon from a contract</item>
+        <item>7 2,8</item>
+        <item>To act as Mediator / Negotiator</item>
+        <item>7 5,11</item>
+        <item>Separation / Failure in negotiation</item>
+        <item>7 4,10</item>
+        <item>One who maintains public relation</item>
+        <item>7 3,9</item>
+        <item>One who does not maintain public relation</item>
+        <item>7 4,10</item>
+        <item>Thief</item>
+        <item>7 2,12</item>
+        <item>Catch hold of thief</item>
+        <item>7 2,11</item>
+        <item>To elect/select confidant(s)</item>
+        <item>7 9,11</item>
+        <item>To elect / select non-confidant(s)</item>
+        <item>7 8,12</item>
+        <item>To bring others into our self control</item>
+        <item>7 2,11</item>
+        <item>Failure to bring others into our self control</item>
+        <item>7 5,8</item>
+        <item>Temporary separation</item>
+        <item>7 3,9</item>
+        <item>Ever unsatisfied person</item>
+        <item>7 4,10</item>
+        <item>One who indulges in multiple affairs</item>
+        <item>7 9,11</item>
+        <item>Hidden / indirect enemies</item>
+        <item>7 12</item>
+        <item>Union agreement</item>
+        <item>7 5,11</item>
+        <item>Co-operative union agreement</item>
+        <item>7 3,5,9,11</item>
+        <item>Religious related union agreement</item>
+        <item>7 1,5,9</item>
+        <item>Commercial unions</item>
+        <item>7 3,9</item>
+        <item>Arguments/Debates</item>
+        <item>7 2,8</item>
+        <item>Accord with others</item>
+        <item>7 5,11</item>
+    </array>
+    <array name="house8">
+        <item>Unexpected happiness</item>
+        <item>8 1,11</item>
+        <item>Unexpected sorrow / grief</item>
+        <item>8 1,12</item>
+        <item>Unexpected escape from death</item>
+        <item>8 1,2</item>
+        <item>Unexpected sudden death</item>
+        <item>8 3,10</item>
+        <item>Unexpected profits of money</item>
+        <item>8 2,11</item>
+        <item>Unexpected restraints in cash flow</item>
+        <item>8 2,9</item>
+        <item>Unexpected contract agreement</item>
+        <item>8 3,7,9</item>
+        <item>Unexpected break in contract</item>
+        <item>8 3,9</item>
+        <item>Unexpected purchase of properties</item>
+        <item>8 4,12</item>
+        <item>Unexpected dispute/encumbrance from properties</item>
+        <item>8 3,11</item>
+        <item>Unexpected accident</item>
+        <item>8 4,8</item>
+        <item>Unexpected escape from accident</item>
+        <item>8 4,7</item>
+        <item>Unexpected humiliation</item>
+        <item>8 5,8</item>
+        <item>Escape from unexpected humiliation</item>
+        <item>8 5,11</item>
+        <item>Unexpected love affairs</item>
+        <item>8 5,11</item>
+        <item>Unexpected separation from love affairs</item>
+        <item>8 4,10</item>
+        <item>Loss due to unexpected love affairs</item>
+        <item>8 5,12</item>
+        <item>Gain due to unexpected love affairs</item>
+        <item>8 2,5,1</item>
+        <item>Unexpected sudden disease</item>
+        <item>8 1,6</item>
+        <item>Recovery from unexpected sudden disease</item>
+        <item>8 1,5,11</item>
+        <item>Unexpected eye affect (affliction)</item>
+        <item>8 2,4,8</item>
+        <item>Unexpected mental illness (disease)</item>
+        <item>8 3,6</item>
+        <item>Unexpected mental disorder / suffering</item>
+        <item>8 3,8</item>
+        <item>Unexpected sudden marriage</item>
+        <item>8 7,11</item>
+        <item>Unexpected sudden separation (divorce)</item>
+        <item>8 6,12</item>
+        <item>Unexpected trouble / incommode from partner</item>
+        <item>8 7,8</item>
+        <item>Unexpected sufferings due to pains /agony</item>
+        <item>8 1,8</item>
+        <item>Unexpected sudden suicide</item>
+        <item>8 1,8</item>
+        <item>Unexpected fruition of hereditary properties</item>
+        <item>8 4,9</item>
+        <item>Unexpected encumbrance in hereditary properties</item>
+        <item>8 4,11</item>
+        <item>Unexpected fruition of insurance amount</item>
+        <item>8 2,6</item>
+        <item>Unexpected loss from insurance amount</item>
+        <item>8 2, 12</item>
+        <item>Unexpected immoral affairs</item>
+        <item>8 5,9</item>
+        <item>Trouble from unexpected immoral affairs</item>
+        <item>8 4,9</item>
+        <item>Unexpected sudden research activity</item>
+        <item>8 9,12</item>
+        <item>Unexpected higher education</item>
+        <item>8 9,11</item>
+        <item>Unexpected worship (effigy of idol)</item>
+        <item>8 5,11</item>
+        <item>Unexpected sudden fruition of employment</item>
+        <item>8 6, 10</item>
+        <item>Unexpected sudden labour strike</item>
+        <item>8 5,9</item>
+        <item>Unexpected fruition of bribe/corrupt money</item>
+        <item>8 2, 10</item>
+        <item>Unexpected mental satisfaction</item>
+        <item>8 3, 11</item>
+        <item>Unexpected loss of (self holdings/ possession)</item>
+        <item>8 3, 12</item>
+        <item>Unexpected run away (escape) from living place</item>
+        <item>8 3, 12</item>
+        <item>Unexpected hidden life</item>
+        <item>8 1, 12</item>
+        <item>Unexpected self (hardships / rigour / suffering)</item>
+        <item>8 1, 8, 12</item>
+    </array>
+    <array name="house9">
+        <item>Higher education</item>
+        <item>9 11</item>
+        <item>Obstruction in higher education</item>
+        <item>9 8, 12</item>
+        <item>Fruition/possession of hereditary treasure / wealth</item>
+        <item>9 2,11</item>
+        <item>Loss of hereditary treasure /wealth</item>
+        <item>9 8, 11</item>
+        <item>Fruition/possession of hereditary succession rights</item>
+        <item>9 3, 11</item>
+        <item>Loss of hereditary succession rights</item>
+        <item>9 3,8,12</item>
+        <item>To obtain lease /.contract agreement</item>
+        <item>9 3,11</item>
+        <item>Trouble in obtaining lease/contract agreement</item>
+        <item>9 3,8</item>
+        <item>Fruition of hereditary properties</item>
+        <item>9 4,12</item>
+        <item>Impediment in hereditary properties</item>
+        <item>9 3, 11</item>
+        <item>To obtain hereditary vehicles &amp; business assets</item>
+        <item>9 4, 10</item>
+        <item>Trouble in obtaining hereditary vehicles &amp; business assets</item>
+        <item>9 3, 10</item>
+        <item>To receive first respect (hereditary)</item>
+        <item>9 5, 11</item>
+        <item>To lose first respect (hereditary)</item>
+        <item>9 4,10</item>
+        <item>To maintain immoral / illegal affairs with lover</item>
+        <item>9 5, 7, 11</item>
+        <item>Trouble due to immoral / illegal affairs with lover</item>
+        <item>9 4, 12</item>
+        <item>Relief from disease due to divine grace / influence</item>
+        <item>9 5, 11</item>
+        <item>Getting Punished due to divine judgment / action</item>
+        <item>9 5, 8, 12</item>
+        <item>To perform divine service</item>
+        <item>9 5, 11</item>
+        <item>For pilgrimage</item>
+        <item>9 3, 5,11</item>
+        <item>To become a trusted political leader</item>
+        <item>9 5, 11</item>
+        <item>Hereditary loan burden</item>
+        <item>9 6,12</item>
+        <item>To repay/ settle hereditary loans</item>
+        <item>9 5,12</item>
+        <item>Employment/service opportunity in abroad</item>
+        <item>9 6, 10</item>
+        <item>Termination of foreign service/job at abroad</item>
+        <item>9 5,8</item>
+        <item>Hereditary disease</item>
+        <item>9 6</item>
+        <item>To recover from hereditary disease</item>
+        <item>9 5,8</item>
+        <item>For second marriage</item>
+        <item>9 7</item>
+        <item>Obstruction in second marriage</item>
+        <item>9 6,8</item>
+        <item>Immoral / Illegal affairs</item>
+        <item>9 12</item>
+        <item>Trouble from immoral /illegal affairs</item>
+        <item>9 12,7</item>
+        <item>One who indulges in multiple affairs</item>
+        <item>9 7,11</item>
+        <item>To perform export business</item>
+        <item>9 10,12</item>
+        <item>To do one&apos;s service as a professor</item>
+        <item>9 4, 10</item>
+        <item>Job / service related to one&apos;s education</item>
+        <item>9 4, 10</item>
+        <item>To be holding a job in parents place / post</item>
+        <item>9 6, 10</item>
+        <item>To be employed in Financial institutions</item>
+        <item>9 2,6,10</item>
+        <item>To live happily among friends</item>
+        <item>9 3,11</item>
+        <item>Secret links / relationships</item>
+        <item>9 12</item>
+        <item>Involvement in secret research</item>
+        <item>9 12, 6</item>
+        <item>To perform as secret agent / CID</item>
+        <item>9 3, 12</item>
+    </array>
+    <array name="jaathi">
+        <item>Sudra</item>
+        <item>Vaishya</item>
+        <item>Kshetriya</item>
+        <item>Brahmin</item>
+        <item>Anulomaja</item>
+        <item>Pratilomaja</item>
+    </array>
+    <array name="jagruthaavasthe">
+        <item>Jagrutha</item>
+        <item>Swapna</item>
+        <item>Nidra</item>
+    </array>
+    <array name="jaiminiMisc">
+        <item>Hora Lagna</item>
+        <item>Bhava Lagna</item>
+        <item>Ghatika Lagna</item>
+        <item>Pranapada Lagna</item>
+        <item>Varnada Lagna</item>
+    </array>
+    <array name="kaksha">
+        <item>3</item>
+        <item>6</item>
+        <item>2</item>
+        <item>5</item>
+        <item>1</item>
+        <item>4</item>
+        <item>@null</item>
+        <item>@null</item>
+        <item>@null</item>
+        <item>7</item>
+    </array>
+    <array name="karna">
+        <item>Bava</item>
+        <item>Bālava</item>
+        <item>Kaulava</item>
+        <item>Taitula</item>
+        <item>Garaja</item>
+        <item>Vanija</item>
+        <item>Vishti</item>
+        <item>Śakuni</item>
+        <item>Chatushpāda</item>
+        <item>Nāga</item>
+        <item>Kimstughna</item>
+    </array>
+    <array name="karnaDeity">
+        <item>Vishnu</item>
+        <item>Brahma</item>
+        <item>Indra</item>
+        <item>Chandra</item>
+        <item>Vasudeva</item>
+        <item>Manibhadra</item>
+        <item>Mrityu</item>
+        <item>Garuda</item>
+        <item>Vrishabha</item>
+        <item>Naga</item>
+        <item>Kubera</item>
+    </array>
+    <array name="karnaLord">
+        <item>Mars</item>
+        <item>Rahu</item>
+        <item>Saturn</item>
+        <item>Venus</item>
+        <item>Moon</item>
+        <item>Sun</item>
+        <item>Ketu</item>
+        <item>Saturn</item>
+        <item>Jupiter</item>
+        <item>Rahu</item>
+        <item>Mercury</item>
+    </array>
+    <array name="ketuparihara">
+        <item>Swayambhu Vinayak/Chinna Vinayak - Pray at 5 AM</item>
+        <item>Selva Vinayak/kubera Vinayak - Pray at 5 AM</item>
+        <item>Muchandi Vinayak/Mukkuruni Vinayak- Pray by 12 noon</item>
+        <item>Marathadi Vinayak/Karpaga Vinayak - Pray by 12 noon</item>
+        <item>Panchamuga Vinayak - Pray at 6 PM</item>
+        <item>Runa Vimochana Ganapathy - Pray at 6 PM</item>
+        <item>Kalyana Vinayak - Pray at 6 PM</item>
+        <item>Pathala Vinayak/Kannimuga Ganapathy - Pray at 8 PM</item>
+        <item>Nava Vinayak/Shidhi Vinayak - Pray at 8 PM</item>
+        <item>Karma Vinayak/Chinna Vinayak - Pray at 8 PM</item>
+        <item>Mutha Ganapathy/Maha Ganapathy - Pray at 8 PM</item>
+        <item>Uchchi Pillaiyar/Uchishta Ganapathy - Pray at 8 PM</item>
+    </array>
+    <array name="lat_direction">
+        <item>N</item>
+        <item>S</item>
+    </array>
+    <array name="linga">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Eunuch</item>
+    </array>
+    <array name="lingakoota">
+        <item>Bad</item>
+        <item>Very Good</item>
+        <item>Good</item>
+        <item>Very Difficult</item>
+        <item>Abused</item>
+        <item>Difficult</item>
+        <item>Medium</item>
+    </array>
+    <array name="ln_direction">
+        <item>E</item>
+        <item>W</item>
+    </array>
+    <array name="lunarmonth">
+        <item>Chaitra</item>
+        <item>Vaishaka</item>
+        <item>Jyeshta</item>
+        <item>Ashada</item>
+        <item>Shravana</item>
+        <item>Bhadrupada</item>
+        <item>Ashwayuja</item>
+        <item>Karthika</item>
+        <item>Margashira</item>
+        <item>Pushya</item>
+        <item>Magha</item>
+        <item>Phalguna</item>
+    </array>
+    <array name="menu_ashtakavarga">
+        <item>Ashtakavarga</item>
+        <item>Binnastakavarga</item>
+        <item>Prastharashtakavarga</item>
+        <item>Kaksha Chart</item>
+        <item>Application</item>
+        <item>Ayurdaya</item>
+    </array>
+    <array name="menu_chakra">
+        <item>Sudharshana</item>
+        <item>Sudharshana Details</item>
+        <item>Charts of Sudharshana</item>
+        <item>Sarvathobhadra</item>
+    </array>
+    <array name="menu_dasha">
+        <item>Vimshottari Dasha</item>
+        <item>Yogini</item>
+        <item>Chara Dasha</item>
+        <item>Kaala Chakra Dasha</item>
+    </array>
+    <array name="menu_events">
+        <item>Events Records</item>
+    </array>
+    <array name="menu_jaimini">
+        <item>Jaimini Chart</item>
+        <item>Jaimini Calculations</item>
+        <item>Chara Dasha</item>
+    </array>
+    <array name="menu_mainchart">
+        <item>Kundali</item>
+        <item>Birth/Prashna Details</item>
+        <item>Planets Details</item>
+        <item>Panchanga</item>
+        <item>Muhurtha Details</item>
+        <item>Bhava Details and Chart</item>
+        <item>Bhava Divisional Chart</item>
+        <item>Vimshottari Dasha</item>
+        <item>Shadbala Summary</item>
+        <item>Ashtakavarga Summary</item>
+        <item>Planet Relation</item>
+        <item>Navatara Chakra</item>
+    </array>
+    <array name="menu_muhurtha">
+        <item>Set Muhurtha for Native</item>
+    </array>
+    <array name="menu_others">
+        <item>Miscellaneous Sputa</item>
+        <item>Natal Sahams</item>
+        <item>Pindayu-Amshayu</item>
+        <item>Navamsha Distance</item>
+    </array>
+    <array name="menu_shadbala">
+        <item>Shadbala Summary</item>
+        <item>Shadbala Adv Summary</item>
+        <item>Planet Strength Details</item>
+        <item>Bhava Strength Details</item>
+        <item>Vimshopakabala</item>
+        <item>Vaisheshikamsa</item>
+        <item>Avasthe</item>
+    </array>
+    <array name="menu_tajaka">
+        <item>Tajaka Chart</item>
+        <item>Tajaka Details</item>
+        <item>Tajaka Planet Details</item>
+        <item>Tajaka Vimshopaka Bala</item>
+        <item>Patyayini Dasha</item>
+        <item>Mudda Vimshottari Dasha</item>
+        <item>Mudda Yogini Dasha</item>
+        <item>Tajaka Sahams</item>
+    </array>
+    <array name="menu_transit">
+        <item>Transit Chart</item>
+        <item>Transit Bhava Chart</item>
+        <item>Transit Planets Details</item>
+        <item>Vedha Details</item>
+        <item>Transit Planet Distance</item>
+        <item>Transit Kaksha Position</item>
+        <item>Daily Dasha</item>
+    </array>
+    <array name="menu_yoga">
+        <item>Yogas Present</item>
+    </array>
+    <array name="miscellaneous">
+        <item>Yogi</item>
+        <item>Avayogi</item>
+        <item>Saha Yogi</item>
+        <item>Gulika</item>
+        <item>Kaala</item>
+        <item>Paridhi</item>
+        <item>Mrityu</item>
+        <item>Ardha Prahara</item>
+        <item>Yamaghantaka</item>
+        <item>Kodanda</item>
+        <item>Dhooma</item>
+        <item>Vyatipata</item>
+        <item>Parivesha</item>
+        <item>Indra Chapa</item>
+        <item>Upaketu</item>
+        <item>Kshetra</item>
+        <item>Bheeja</item>
+        <item>Santhana Thithi</item>
+        <item>Brigu Bindu</item>
+        <item>Parashara\10Indu Lagna</item>
+    </array>
+    <array name="month">
+        <item>Jan</item>
+        <item>Feb</item>
+        <item>Mar</item>
+        <item>Apr</item>
+        <item>May</item>
+        <item>Jun</item>
+        <item>Jul</item>
+        <item>Aug</item>
+        <item>Sep</item>
+        <item>Oct</item>
+        <item>Nov</item>
+        <item>Dec</item>
+    </array>
+    <array name="muhurthaName">
+        <item>Rudra</item>
+        <item>Uraga Sarpa</item>
+        <item>Mitra</item>
+        <item>Pitru</item>
+        <item>Vasu</item>
+        <item>Jala (Varam)</item>
+        <item>Viswadeva</item>
+        <item>Brahma-Vidhi</item>
+        <item>Surya-Brahma</item>
+        <item>Indra</item>
+        <item>Pur-Agni (Hutashana)</item>
+        <item>Rakshasa</item>
+        <item>Varuna</item>
+        <item>Aryaman</item>
+        <item>Bhaga Eshwara</item>
+        <item>Rudra-Eshwara</item>
+        <item>Ajapati Bhadra/Charana</item>
+        <item>Ahirbud Badni</item>
+        <item>Pusha</item>
+        <item>Aswa-asatya</item>
+        <item>Yama-Antaka</item>
+        <item>Agni-Vahni</item>
+        <item>Brahma-Dhata</item>
+        <item>Chandra Soumya</item>
+        <item>Aditi-Aditya</item>
+        <item>Guru-Jeeva</item>
+        <item>Vishnu-Achyutha</item>
+        <item>Surya Hastha-Arka</item>
+        <item>Twasta</item>
+        <item>Vayu Sameera (Samikarana)</item>
+    </array>
+    <array name="muhurthaPrakriti">
+        <item>Pitta</item>
+        <item>Kapha</item>
+        <item>Kapha</item>
+        <item>Kapha</item>
+        <item>Pitta</item>
+        <item>Vaata</item>
+        <item>Vaata</item>
+        <item>Pitta</item>
+        <item>Kapha</item>
+        <item>Kapha</item>
+        <item>Kapha</item>
+        <item>Pitta</item>
+        <item>Vaata</item>
+        <item>Vaata</item>
+        <item>Pitta</item>
+        <item>Vaata</item>
+        <item>Pitta</item>
+        <item>Kapha</item>
+        <item>Kapha</item>
+        <item>Kapha</item>
+        <item>Pitta</item>
+        <item>Vaata</item>
+        <item>Vaata</item>
+        <item>Pitta</item>
+        <item>Kapha</item>
+        <item>Kapha</item>
+        <item>Kapha</item>
+        <item>Pitta</item>
+        <item>Vaata</item>
+        <item>Vaata</item>
+    </array>
+    <array name="muhurthaQuality">
+        <item>Daruna Krura</item>
+        <item>Daruna Krura</item>
+        <item>Mridu</item>
+        <item>Ugrha</item>
+        <item>Kshipra, Chara Karya</item>
+        <item>Ugra</item>
+        <item>Sthira Karya</item>
+        <item>Sthira Karya</item>
+        <item>All good</item>
+        <item>Daruna Krura</item>
+        <item>Sadarana Ugra</item>
+        <item>Daranua Krura</item>
+        <item>Chara Karya</item>
+        <item>Sthira Karya</item>
+        <item>Ugra Karya</item>
+        <item>Daruna</item>
+        <item>Ugra karya</item>
+        <item>Sthira Karya</item>
+        <item>Mridu Shubha</item>
+        <item>Kshipra karya</item>
+        <item>Ugra Karya</item>
+        <item>Sadarana Ugra</item>
+        <item>Sthira Karya</item>
+        <item>Mridu Shubha</item>
+        <item>Chara Karya</item>
+        <item>Kshipra</item>
+        <item>Chara Karya</item>
+        <item>Kshipra</item>
+        <item>Mridu</item>
+        <item>Chara Karya</item>
+    </array>
+    <array name="muhurthaSpin">
+        <item>Year</item>
+        <item>Month</item>
+        <item>Day</item>
+        <item>Hour</item>
+        <item>Minute</item>
+    </array>
+    <array name="muhurthaStar">
+        <item>Aridra</item>
+        <item>Aslesha</item>
+        <item>Anuradha</item>
+        <item>Makha</item>
+        <item>Dhanista</item>
+        <item>Poorvashada</item>
+        <item>Uttarashada</item>
+        <item>Rohini</item>
+        <item>Abhijith</item>
+        <item>Jyesta</item>
+        <item>Vishakha</item>
+        <item>Moola</item>
+        <item>Satabisha</item>
+        <item>Uttara</item>
+        <item>Pubba</item>
+        <item>Aridra</item>
+        <item>Poorvabhadra</item>
+        <item>Uttarabhadra</item>
+        <item>Revathi</item>
+        <item>Ashwini</item>
+        <item>Bharani</item>
+        <item>Kritika</item>
+        <item>Rohini</item>
+        <item>Mrigashira</item>
+        <item>Punarvasu</item>
+        <item>Pushya</item>
+        <item>Sravana</item>
+        <item>Hasta</item>
+        <item>Chitra</item>
+        <item>Swathi</item>
+    </array>
+    <array name="murthy">
+        <item>Swarna - Gold</item>
+        <item>Rajatha - Silver</item>
+        <item>Tamra - Copper</item>
+        <item>Loha - Iron</item>
+    </array>
+    <array name="nadi">
+        <item>Adi</item>
+        <item>Madhya</item>
+        <item>Antya</item>
+    </array>
+    <array name="nadiSutras">
+        <item>5L from Moon + 5L from Jupiter</item>
+        <item>LL + 4L + 11L</item>
+        <item>LL + 2L + 11L</item>
+        <item>MARS + 2L + 5L</item>
+        <item>LL + 5L + 7L</item>
+        <item>2L + 10L + 11L</item>
+        <item>2L + 10L + 11L</item>
+        <item>LL + 2L + 4L + 11L</item>
+        <item>2L + 9L + 12L</item>
+        <item>LL + 5L + 12L</item>
+    </array>
+    <array name="nadiSutrasResults">
+        <item>Transit Saturn connection gives Child Birth</item>
+        <item>Transit Saturn connection gives happiness, properties and other related to 4th house</item>
+        <item>Transit Jupiter connection gives good health, good gains and grains</item>
+        <item>Transit Saturn connection gives loss of property, loss of gains/grains and other losses related to 4th house</item>
+        <item>Transit Saturn connection gives job, authority, promotion</item>
+        <item>Transit Saturn connection gives marriage</item>
+        <item>Transit Jupiter connection gives good fortune and profits</item>
+        <item>Transit Saturn connection gives marriage, property, vehicle and profits</item>
+        <item>Transit Saturn connection gives loss of property, grief, difficulties</item>
+        <item>Transit Saturn connection gives child birth, loss</item>
+    </array>
+    <array name="nadiamsha">
+        <item>Vasudha</item>
+        <item>Vaishnavi</item>
+        <item>Brahmi</item>
+        <item>Koakuta</item>
+        <item>Shankari</item>
+        <item>Sudhakari</item>
+        <item>Sama</item>
+        <item>Somya</item>
+        <item>Sura</item>
+        <item>Maya</item>
+        <item>Manohara</item>
+        <item>Madhvi</item>
+        <item>Manjuswana</item>
+        <item>Ghora</item>
+        <item>Kumbhini</item>
+        <item>Kutila</item>
+        <item>Prabha</item>
+        <item>Para</item>
+        <item>Payaswani</item>
+        <item>Mala</item>
+        <item>Jagti</item>
+        <item>Jhajhara</item>
+        <item>Dhruva</item>
+        <item>Musala</item>
+        <item>Mudgara</item>
+        <item>Pasha</item>
+        <item>Champaka</item>
+        <item>Damaka</item>
+        <item>Mahi</item>
+        <item>Kalusha</item>
+        <item>Kamla</item>
+        <item>Kanta</item>
+        <item>Kala</item>
+        <item>Karikara</item>
+        <item>Kshama</item>
+        <item>Durdhara</item>
+        <item>Durbhaga</item>
+        <item>Vishya</item>
+        <item>Vishirna</item>
+        <item>Vikata</item>
+        <item>Avila</item>
+        <item>Vibhrama</item>
+        <item>Sukhda</item>
+        <item>Snigdha</item>
+        <item>Sodara</item>
+        <item>Sursundri</item>
+        <item>Amritplavini</item>
+        <item>Khala</item>
+        <item>Kamdhruk</item>
+        <item>Karaqvirni</item>
+        <item>Gahvara</item>
+        <item>Kundini</item>
+        <item>Rudra</item>
+        <item>Vishakhya</item>
+        <item>Vishnashini</item>
+        <item>Nirmada</item>
+        <item>Shitla</item>
+        <item>Nimna</item>
+        <item>Perita</item>
+        <item>Priyavardhini</item>
+        <item>Managhna</item>
+        <item>Durvaga</item>
+        <item>Chitra</item>
+        <item>Chitrini</item>
+        <item>Chiranjeevni</item>
+        <item>Bhupa</item>
+        <item>Gadhara</item>
+        <item>Nala</item>
+        <item>Nalini</item>
+        <item>Nirmala</item>
+        <item>Nadee</item>
+        <item>Sudhaamritanshu</item>
+        <item>Kalushankura</item>
+        <item>Trarlokyamohankari</item>
+        <item>Mahamari</item>
+        <item>Sushitla</item>
+        <item>Sukhda</item>
+        <item>Suprabha</item>
+        <item>Shobha</item>
+        <item>Shobhna</item>
+        <item>Shivada</item>
+        <item>Shiva</item>
+        <item>Bala</item>
+        <item>Jwala</item>
+        <item>Gada</item>
+        <item>Gadla</item>
+        <item>Nutana</item>
+        <item>Sumonohara</item>
+        <item>Somvali</item>
+        <item>Somlata</item>
+        <item>Mangala</item>
+        <item>Mudrika</item>
+        <item>Shudha</item>
+        <item>Mokkhshpavarga</item>
+        <item>Valaya</item>
+        <item>Navnita</item>
+        <item>Nishachari</item>
+        <item>Nivrutti</item>
+        <item>Nigda</item>
+        <item>Sara</item>
+        <item>Sangita</item>
+        <item>Samda</item>
+        <item>Sama</item>
+        <item>Vishambhra</item>
+        <item>Kumari</item>
+        <item>Kokila</item>
+        <item>Kunjakruti</item>
+        <item>Aindra</item>
+        <item>Swaha</item>
+        <item>Swara</item>
+        <item>Brahmi</item>
+        <item>Prita</item>
+        <item>Rakshajalplabha</item>
+        <item>Varuni</item>
+        <item>Madira</item>
+        <item>Maitri</item>
+        <item>Haarini</item>
+        <item>Hrini</item>
+        <item>Marut</item>
+        <item>Dananjya</item>
+        <item>Dhankari</item>
+        <item>Dhanada</item>
+        <item>Kachchpa</item>
+        <item>Ambiya</item>
+        <item>Manshani</item>
+        <item>Shulini</item>
+        <item>Raudri</item>
+        <item>Shiva</item>
+        <item>Shivakari</item>
+        <item>Kala</item>
+        <item>Kumda</item>
+        <item>Mukunda</item>
+        <item>Varata</item>
+        <item>Hasita</item>
+        <item>Kadli</item>
+        <item>Smra</item>
+        <item>Kndla</item>
+        <item>Kokila</item>
+        <item>Papa</item>
+        <item>Kamini</item>
+        <item>Kalshodbhava</item>
+        <item>Vriprasu</item>
+        <item>Sangada</item>
+        <item>Shatyagna</item>
+        <item>Shatavari</item>
+        <item>Prahavi</item>
+        <item>Patlini</item>
+        <item>Naga</item>
+        <item>Pankaja</item>
+        <item>Parameswari</item>
+    </array>
+    <array name="nadikaStarSpecial">
+        <item>Jyotsna</item>
+        <item>Sandhya</item>
+        <item>Maitri</item>
+    </array>
+    <array name="nakshatraDeity">
+        <item>Ashvins</item>
+        <item>Yama</item>
+        <item>Agni</item>
+        <item>Brahma</item>
+        <item>Chandra</item>
+        <item>Rudra</item>
+        <item>Aditi</item>
+        <item>Brihaspati</item>
+        <item>Sarpa</item>
+        <item>Pitru</item>
+        <item>Bhaga</item>
+        <item>Aryama</item>
+        <item>Surya</item>
+        <item>Vishvakarma</item>
+        <item>Marut</item>
+        <item>Indragni</item>
+        <item>Mitra</item>
+        <item>Indra</item>
+        <item>Nirrti</item>
+        <item>Apa</item>
+        <item>Viswedeva</item>
+        <item>Vishnu</item>
+        <item>Vasu</item>
+        <item>Varuna</item>
+        <item>Ajikapada</item>
+        <item>Ahirbudhnya</item>
+        <item>Pusa</item>
+    </array>
+    <array name="nakshatraGuna">
+        <item>Chara</item>
+        <item>Sthira</item>
+        <item>Kshipra</item>
+        <item>Ugra</item>
+        <item>Mridu</item>
+        <item>Krura</item>
+        <item>Mishra</item>
+    </array>
+    <array name="nakshatraImpacts">
+        <item>No Dosha</item>
+        <item>Self</item>
+        <item>Parents</item>
+        <item>Father</item>
+        <item>Mother</item>
+        <item>Wealth</item>
+        <item>Uncle</item>
+        <item>Self Father Mother Wealth Uncle</item>
+    </array>
+    <array name="nakshatraLord">
+        <item>Ketu</item>
+        <item>Venus</item>
+        <item>Sun</item>
+        <item>Moon</item>
+        <item>Mars</item>
+        <item>Rahu</item>
+        <item>Jupiter</item>
+        <item>Saturn</item>
+        <item>Mercury</item>
+        <item>Ketu</item>
+        <item>Venus</item>
+        <item>Sun</item>
+        <item>Moon</item>
+        <item>Mars</item>
+        <item>Rahu</item>
+        <item>Jupiter</item>
+        <item>Saturn</item>
+        <item>Mercury</item>
+        <item>Ketu</item>
+        <item>Venus</item>
+        <item>Sun</item>
+        <item>Moon</item>
+        <item>Mars</item>
+        <item>Rahu</item>
+        <item>Jupiter</item>
+        <item>Saturn</item>
+        <item>Mercury</item>
+    </array>
+    <array name="nakshatraMukha">
+        <item>Urdhva</item>
+        <item>Adho</item>
+        <item>Triyang</item>
+    </array>
+    <array name="nakshatraVaara">
+        <item>Amrita-Siddhi</item>
+        <item>Sarvartha-Siddi</item>
+        <item>Dagdha</item>
+        <item>Yamaganta</item>
+    </array>
+    <array name="padas">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </array>
+    <array name="pakshi">
+        <item>Vulture</item>
+        <item>Owl</item>
+        <item>Crow</item>
+        <item>Cock</item>
+        <item>Peacock</item>
+    </array>
+    <array name="panchaka">
+        <item>-</item>
+        <item>Mrithyu</item>
+        <item>Agni</item>
+        <item>-</item>
+        <item>Raja</item>
+        <item>-</item>
+        <item>Chora</item>
+        <item>-</item>
+        <item>Roga</item>
+    </array>
+    <array name="pindaheading">
+        <item>Planet ayus</item>
+        <item>Chakrapatha harana</item>
+        <item>Shatru Kshetra harana</item>
+        <item>Astangata harana</item>
+        <item>Krurodaya harana</item>
+        <item>Spastayu</item>
+    </array>
+    <array name="planetDetails">
+        <item>Name</item>
+        <item>Direction</item>
+        <item>Combust?</item>
+        <item>Longitude</item>
+        <item>Latitude</item>
+        <item>Speed</item>
+        <item>Sign</item>
+        <item>Sign Lord</item>
+        <item>Natal Bhava</item>
+        <item>Nakshatra</item>
+        <item>Pada</item>
+        <item>22nd Drekkana</item>
+        <item>64th Navamsha</item>
+        <item>Shashtiamsa Deity</item>
+        <item>Benefic Shadvarga</item>
+        <item>Malefic Shadvarga</item>
+        <item>Vaisheshikamsa [10]</item>
+        <item>Ishta Phala</item>
+        <item>Kashta Phala</item>
+        <item>Star Lord</item>
+        <item>Sub Lord</item>
+        <item>Sub-Sub Lord</item>
+        <item>Graha Samaya</item>
+    </array>
+    <array name="planetTable">
+        <item>Planets</item>
+        <item>Lagna</item>
+        <item>Sun</item>
+        <item>Moon</item>
+        <item>Mars</item>
+        <item>Mercury</item>
+        <item>Jupiter</item>
+        <item>Venus</item>
+        <item>Saturn</item>
+        <item>Rahu</item>
+        <item>Ketu</item>
+        <item>Mandi</item>
+    </array>
+    <array name="planetTable2">
+        <item>Planets</item>
+        <item>Sun</item>
+        <item>Moon</item>
+        <item>Mars</item>
+        <item>Mercury</item>
+        <item>Jupiter</item>
+        <item>Venus</item>
+        <item>Saturn</item>
+        <item>Rahu</item>
+        <item>Ketu</item>
+    </array>
+    <array name="planets">
+        <item>Sun</item>
+        <item>Moon</item>
+        <item>Mars</item>
+        <item>Mercury</item>
+        <item>Jupiter</item>
+        <item>Venus</item>
+        <item>Saturn</item>
+        <item>Rahu</item>
+        <item>Ketu</item>
+        <item>Asc</item>
+    </array>
+    <array name="planetsSymbol">
+        <item>A</item>
+        <item>B</item>
+        <item>E</item>
+        <item>C</item>
+        <item>F</item>
+        <item>D</item>
+        <item>G</item>
+        <item>L</item>
+        <item>M</item>
+    </array>
+    <array name="planets_shortform">
+        <item>Su</item>
+        <item>Mo</item>
+        <item>Ma</item>
+        <item>Me</item>
+        <item>Ju</item>
+        <item>Ve</item>
+        <item>Sa</item>
+        <item>Ra</item>
+        <item>Ke</item>
+        <item>Asc</item>
+    </array>
+    <array name="rajju">
+        <item>Paadarajju</item>
+        <item>Katirajju</item>
+        <item>Udararajju</item>
+        <item>Kantarajju</item>
+        <item>Shiroorajju</item>
+    </array>
+    <array name="relation">
+        <item>Worst Enemy</item>
+        <item>Enemy</item>
+        <item>Normal</item>
+        <item>Friend</item>
+        <item>Best Friend</item>
+    </array>
+    <array name="ruthu">
+        <item>Vasantha</item>
+        <item>Grishma</item>
+        <item>Varsha</item>
+        <item>Sharad</item>
+        <item>Hemantha</item>
+        <item>Shishira</item>
+    </array>
+    <array name="sahams">
+        <item>Punya</item>
+        <item>Vidya</item>
+        <item>Yasas</item>
+        <item>Mitra</item>
+        <item>Mahatmya</item>
+        <item>Asha</item>
+        <item>Samartha</item>
+        <item>Bhratru</item>
+        <item>Gaurava</item>
+        <item>Pitru</item>
+        <item>Rajya</item>
+        <item>Matru</item>
+        <item>Putra</item>
+        <item>Jeeva</item>
+        <item>Karma</item>
+        <item>Roga</item>
+        <item>Kali</item>
+        <item>Shastra</item>
+        <item>Bandhu</item>
+        <item>Mrityu</item>
+        <item>Paradesa</item>
+        <item>Artha</item>
+        <item>Paradara</item>
+        <item>Vanik</item>
+        <item>Karyasiddhi</item>
+        <item>Vivaha</item>
+        <item>Santapa</item>
+        <item>Sraddha</item>
+        <item>Preeti</item>
+        <item>Jadya</item>
+        <item>Vyapara</item>
+        <item>Shatru</item>
+        <item>Jalapatana</item>
+        <item>Bandhana</item>
+        <item>Apamrityu</item>
+        <item>Labha</item>
+    </array>
+    <array name="samvathsara">
+        <item>Prabhava</item>
+        <item>Vibhava</item>
+        <item>Sukla</item>
+        <item>Pramodadūta</item>
+        <item>Prajāpati</item>
+        <item>Āngīrasa</item>
+        <item>Śrīmukha</item>
+        <item>Bhāva</item>
+        <item>Yuva</item>
+        <item>Dhātru</item>
+        <item>Īsvara</item>
+        <item>Bahudhānya</item>
+        <item>Pramāthi</item>
+        <item>Vikrama</item>
+        <item>Vṛushaprajā</item>
+        <item>Chitrabhānu</item>
+        <item>Subhānu</item>
+        <item>Tāraṇa</item>
+        <item>Pārthiva</item>
+        <item>Vyaya</item>
+        <item>Sarvajit</item>
+        <item>Sarvadhārin</item>
+        <item>Virodhin</item>
+        <item>Vikruti</item>
+        <item>Khara</item>
+        <item>Nandana</item>
+        <item>Vijaya</item>
+        <item>Jaya</item>
+        <item>Manmatha</item>
+        <item>Durmukha</item>
+        <item>Hemalambin</item>
+        <item>Vilambin</item>
+        <item>Vikāri</item>
+        <item>Sārvarin</item>
+        <item>Plava</item>
+        <item>Subhakruta</item>
+        <item>Sobhana</item>
+        <item>Krodhin</item>
+        <item>Visvāvasu</item>
+        <item>Parābhava</item>
+        <item>Plavaṅga</item>
+        <item>Kīlaka</item>
+        <item>Saumya</item>
+        <item>Sādhārana</item>
+        <item>Virodhakruta</item>
+        <item>Paridhāvin</item>
+        <item>Pramādin</item>
+        <item>Ānanda</item>
+        <item>Rāksasa</item>
+        <item>Nala/Anala</item>
+        <item>Pingala</item>
+        <item>Kālayukta</item>
+        <item>Siddhārthin</item>
+        <item>Raudra</item>
+        <item>Durmati</item>
+        <item>Dundubhi</item>
+        <item>Rudhirodgārin</item>
+        <item>Raktāksin</item>
+        <item>Krodhana/Manyu</item>
+        <item>Ksaya</item>
+    </array>
+    <array name="sarvatobhadra">
+        <item>EE</item>
+        <item>Dhanishta</item>
+        <item>Shatabisha</item>
+        <item>Poorvabhadra</item>
+        <item>Uttarabhadra</item>
+        <item>Revati</item>
+        <item>Ashwini</item>
+        <item>Bharani</item>
+        <item>A</item>
+        <item>Shravana</item>
+        <item>REE</item>
+        <item>Ga</item>
+        <item>Sa</item>
+        <item>Da</item>
+        <item>Cha</item>
+        <item>La</item>
+        <item>oo</item>
+        <item>Krithika</item>
+        <item>Abhijith</item>
+        <item>Kha</item>
+        <item>AEI</item>
+        <item>Aquarius</item>
+        <item>Pisces</item>
+        <item>Aries</item>
+        <item>LRI</item>
+        <item>A</item>
+        <item>Rohini</item>
+        <item>Uttarashada</item>
+        <item>Ja</item>
+        <item>Capricorn</item>
+        <item>AHA</item>
+        <item>Rikta\10Friday</item>
+        <item>o</item>
+        <item>Taurus</item>
+        <item>Va</item>
+        <item>Mrigashira</item>
+        <item>Poorvashada</item>
+        <item>Bha</item>
+        <item>Sagittarius</item>
+        <item>Jaya\10Thursday</item>
+        <item>Poorna\10Saturday</item>
+        <item>Nanda\10Sunday\10Tuesday</item>
+        <item>Gemini</item>
+        <item>Ka</item>
+        <item>Aridra</item>
+        <item>Moola</item>
+        <item>Ya</item>
+        <item>Scorpio</item>
+        <item>AM</item>
+        <item>Bhadra\10Monday\10Wednesday</item>
+        <item>OU</item>
+        <item>Cancer</item>
+        <item>Ha</item>
+        <item>Punarvasu</item>
+        <item>Jyeshta</item>
+        <item>Na</item>
+        <item>ae</item>
+        <item>Libra</item>
+        <item>Virgo</item>
+        <item>Leo</item>
+        <item>LREE</item>
+        <item>Da</item>
+        <item>Pushya</item>
+        <item>Anuradha</item>
+        <item>RE</item>
+        <item>Ta</item>
+        <item>Ra</item>
+        <item>Pa</item>
+        <item>Ta</item>
+        <item>Ma</item>
+        <item>OO</item>
+        <item>Ashlesha</item>
+        <item>e</item>
+        <item>Vishaka</item>
+        <item>Swathi</item>
+        <item>Chitra</item>
+        <item>Hastha</item>
+        <item>Uttara</item>
+        <item>Pubba</item>
+        <item>Magha</item>
+        <item>AA</item>
+    </array>
+    <array name="satellites">
+        <item>Md</item>
+        <item>Yg</item>
+        <item>Ap</item>
+        <item>Mṛ</item>
+        <item>Ka</item>
+        <item>Dh</item>
+        <item>Vy</item>
+        <item>Pa</item>
+        <item>Id</item>
+        <item>Uk</item>
+    </array>
+    <array name="satellitesfull">
+        <item>Mandhi</item>
+        <item>Yamaghantaka</item>
+        <item>Ardhaprahara</item>
+        <item>Mṛityu</item>
+        <item>Kaala</item>
+        <item>Dhooma</item>
+        <item>Vyathipata</item>
+        <item>Parivesha</item>
+        <item>Indradhanusu</item>
+        <item>Upaketu</item>
+    </array>
+    <array name="sayanadhiAvasthe">
+        <item>Sayana</item>
+        <item>Upavesana</item>
+        <item>Netrapani</item>
+        <item>Prakasana</item>
+        <item>Gamana</item>
+        <item>Aagamana</item>
+        <item>Sabha</item>
+        <item>Agama</item>
+        <item>Bhojana</item>
+        <item>Nrityalipsa</item>
+        <item>Kautuka</item>
+        <item>Nidra</item>
+    </array>
+    <array name="shashtiamsa_deity">
+        <item>1. Ghora</item>
+        <item>2. Rakshasa</item>
+        <item>3. Deva</item>
+        <item>4. Kubera</item>
+        <item>5. Yaksha</item>
+        <item>6. Kinnara</item>
+        <item>7. Bhrashta</item>
+        <item>8. Kulaghna</item>
+        <item>9. Garala</item>
+        <item>10. Vahni</item>
+        <item>11. Maya</item>
+        <item>12. Purishaka</item>
+        <item>13. Apampathi</item>
+        <item>14. Marutwan</item>
+        <item>15. Kaala</item>
+        <item>16. Sarpa</item>
+        <item>17. Amrit</item>
+        <item>18. Indu</item>
+        <item>19. Mridu</item>
+        <item>20. Komala</item>
+        <item>21. Heramba</item>
+        <item>22. Brahma</item>
+        <item>23. Vishnu</item>
+        <item>24. Maheshwara</item>
+        <item>25. Deva</item>
+        <item>26. Ardra</item>
+        <item>27. Kalinas</item>
+        <item>28. Kshitees</item>
+        <item>29. Kamalakar</item>
+        <item>30. Gulika</item>
+        <item>31. Mrityu</item>
+        <item>32. Kaala</item>
+        <item>33. Davagni</item>
+        <item>34. Ghora</item>
+        <item>35. Yama</item>
+        <item>36. Kantaka</item>
+        <item>37. Suddha</item>
+        <item>38. Amrita</item>
+        <item>39. Purnachandra</item>
+        <item>40. Vishadagdha</item>
+        <item>41. Kulanasa</item>
+        <item>42. Vamshakshaya</item>
+        <item>43. Utpata</item>
+        <item>44. Kaala</item>
+        <item>45. Saumya</item>
+        <item>46. Komala</item>
+        <item>47. Sheetala</item>
+        <item>48. Karaladamshtra</item>
+        <item>49. Candramukhi</item>
+        <item>50. Praveen</item>
+        <item>51. Kaalpavak</item>
+        <item>52. Dhannayudh</item>
+        <item>53. Nirmala</item>
+        <item>54. Saumya</item>
+        <item>55. Krura</item>
+        <item>56. Atisheetala</item>
+        <item>57. Amrita</item>
+        <item>58. Payodhi</item>
+        <item>59. Brahman</item>
+        <item>60. Chandrarekha</item>
+    </array>
+    <array name="sign">
+        <item>Aries</item>
+        <item>Taurus</item>
+        <item>Gemini</item>
+        <item>Cancer</item>
+        <item>Leo</item>
+        <item>Virgo</item>
+        <item>Libra</item>
+        <item>Scorpio</item>
+        <item>Sagittarius</item>
+        <item>Capricorn</item>
+        <item>Aquarius</item>
+        <item>Pisces</item>
+    </array>
+    <array name="signTatva">
+        <item>Fire</item>
+        <item>Earth</item>
+        <item>Air</item>
+        <item>Water</item>
+    </array>
+    <array name="sign_san">
+        <item>Mesha</item>
+        <item>Vrushaba</item>
+        <item>Mithuna</item>
+        <item>Karkataka</item>
+        <item>Simha</item>
+        <item>Kanya</item>
+        <item>Tula</item>
+        <item>Vrischika</item>
+        <item>Dhanus</item>
+        <item>Makara</item>
+        <item>Kumbha</item>
+        <item>Meena</item>
+    </array>
+    <array name="solarmonth">
+        <item>Aries</item>
+        <item>Taurus</item>
+        <item>Gemini</item>
+        <item>Cancer</item>
+        <item>Leo</item>
+        <item>Virgo</item>
+        <item>Libra</item>
+        <item>Scorpio</item>
+        <item>Sagittarius</item>
+        <item>Capricorn</item>
+        <item>Aquarius</item>
+        <item>Pisces</item>
+    </array>
+    <array name="starLords">
+        <item>Ketu</item>
+        <item>Venus</item>
+        <item>Sun</item>
+        <item>Moon</item>
+        <item>Mars</item>
+        <item>Rahu</item>
+        <item>Jupiter</item>
+        <item>Saturn</item>
+        <item>Mercury</item>
+    </array>
+    <array name="starRashi">
+        <item>Ashwinī, Aries</item>
+        <item>Bharanī, Aries</item>
+        <item>Krttikā, Aries</item>
+        <item>Krttikā, Taurus</item>
+        <item>Rohinī, Taurus</item>
+        <item>Mrigasirsa, Taurus</item>
+        <item>Mrigasirsa, Gemini</item>
+        <item>Āridrā, Gemini</item>
+        <item>Punarvasu, Gemini</item>
+        <item>Punarvasu, Cancer</item>
+        <item>Pushya, Cancer</item>
+        <item>Ashleshā, Cancer</item>
+        <item>Maghā, Leo</item>
+        <item>Pūrva Phalgunī, Leo</item>
+        <item>Uttara Phalgunī, Leo</item>
+        <item>Uttara Phalgunī, Virgo</item>
+        <item>Hasta, Virgo</item>
+        <item>Chitrā, Virgo</item>
+        <item>Chitrā, Libra</item>
+        <item>Swāti, Libra</item>
+        <item>Vishāka, Libra</item>
+        <item>Vishāka, Scorpio</item>
+        <item>Anurādhā, Scorpio</item>
+        <item>Jyeshta, Scorpio</item>
+        <item>Mūla, Sagittarius</item>
+        <item>Pūrvāsādha, Sagittarius</item>
+        <item>Uttarāsādha, Sagittarius</item>
+        <item>Uttarāsādha, Capricorn</item>
+        <item>Sravana, Capricorn</item>
+        <item>Dhanishta, Capricorn</item>
+        <item>Dhanishta, Aquarius</item>
+        <item>Satabhisa, Aquarius</item>
+        <item>Pūrva Bhādrapadā, Aquarius</item>
+        <item>Pūrva Bhādrapadā, Pisces</item>
+        <item>Uttara Bhādrapadā, Pisces</item>
+        <item>Revatī, Pisces</item>
+    </array>
+    <array name="star_list">
+        <item>Tension/Stress/Pressure</item>
+        <item>Luck favouring</item>
+        <item>Be careful while travelling</item>
+        <item>Cunning enjoyment</item>
+        <item>Work wont be favourable</item>
+        <item>In favour</item>
+        <item>Mental torture/Pain</item>
+        <item>Friendship</item>
+        <item>Beloved friends</item>
+        <item>Karma</item>
+        <item>Social dislike</item>
+        <item>Affected</item>
+        <item>Extraordinary</item>
+        <item>Obstruction in regular activities</item>
+        <item>Strengthening relationship</item>
+        <item>Quarrel</item>
+        <item>Welfare</item>
+        <item>Dislike for wealth</item>
+        <item>Upset/frustrated</item>
+        <item>All is well</item>
+        <item>Fail to achieve at the right time</item>
+        <item>Vainasikam</item>
+        <item>Obstacles</item>
+        <item>Place/spot/position</item>
+        <item>Prestige issue</item>
+        <item>Fanatic</item>
+        <item>To be revered/Respect</item>
+    </array>
+    <array name="stars">
+        <item>Ashwinī</item>
+        <item>Bharanī</item>
+        <item>Krttikā</item>
+        <item>Rohinī</item>
+        <item>Mrigasirsa</item>
+        <item>Āridrā</item>
+        <item>Punarvasu</item>
+        <item>Pushya</item>
+        <item>Ashleshā</item>
+        <item>Maghā</item>
+        <item>Pūrva Phalgunī</item>
+        <item>Uttara Phalgunī</item>
+        <item>Hasta</item>
+        <item>Chitrā</item>
+        <item>Swāti</item>
+        <item>Vishāka</item>
+        <item>Anurādhā</item>
+        <item>Jyeshta</item>
+        <item>Mūla</item>
+        <item>Pūrvāsādha</item>
+        <item>Uttarāsādha</item>
+        <item>Sravana</item>
+        <item>Dhanishta</item>
+        <item>Satabhisa</item>
+        <item>Pūrva Bhādrapadā</item>
+        <item>Uttara Bhādrapadā</item>
+        <item>Revatī</item>
+    </array>
+    <array name="sthridheerga">
+        <item>Bad</item>
+        <item>Medium</item>
+        <item>Good</item>
+    </array>
+    <array name="sudharshanaDivisions">
+        <item>Planet</item>
+        <item>Rashi - V1</item>
+        <item>Hora - V2</item>
+        <item>Drekkana - V3</item>
+        <item>Sapthamsa - V7</item>
+        <item>Navamsha - V9</item>
+        <item>Dwadashamsa - V12</item>
+        <item>Trimshamsha - V30</item>
+        <item>Benefics</item>
+        <item>Malefics</item>
+        <item>Result</item>
+    </array>
+    <array name="swara">
+        <item>cu, ce, co, la</item>
+        <item>li, lu, le, lo,</item>
+        <item>a, e, u, ye</item>
+        <item>o, va, vi, vu</item>
+        <item>ve, vo, ka, ki</item>
+        <item>ku, gha, jna, cha</item>
+        <item>ke, ko, ha, hi</item>
+        <item>hu, he, ho, Da</item>
+        <item>Di, Du, De, Do</item>
+        <item>ma, mi, mu, me</item>
+        <item>mo, Ta, Ti, Tu</item>
+        <item>Te, To, pa, pi</item>
+        <item>pu, Sha, Na, Tha</item>
+        <item>pe, po, ra, ri</item>
+        <item>ru, re, ro, ta</item>
+        <item>ti, tu, te, to</item>
+        <item>na, ni, nu, ne</item>
+        <item>no, ya, yi, yu</item>
+        <item>ye, yo, ba, bi</item>
+        <item>bu, dha, bha, Dha</item>
+        <item>be, bo, ja, ji</item>
+        <item>shi, shu, she, sho</item>
+        <item>ga, gi, gu, ge</item>
+        <item>go, sa, si, su</item>
+        <item>se, so, da, di</item>
+        <item>du, kha, jha, tha</item>
+        <item>de, do, ca, ci</item>
+    </array>
+    <array name="tara">
+        <item>Janma</item>
+        <item>Sampath</item>
+        <item>Vippath</item>
+        <item>Kshema</item>
+        <item>Prathyak</item>
+        <item>Sadhana</item>
+        <item>Vadha</item>
+        <item>Mitra</item>
+        <item>Parama mitra</item>
+    </array>
+    <array name="tarabala">
+        <item>Not good\10\10 \10Good for devotional tasks, physical body effort might require. Not Good - mind problems - mental torture - (Third pada - worse).\10 \10Remedy : Saka Danam --Yellow Pumpkin, Leafy Vegetable</item>
+        <item>Very good\10 \10Excellent for business – comforts – Financial gains – (Budha)</item>
+        <item>Bad\10 \10Suggesting no business deals – expenditure – discredited – people might mis understands – Work may not get finished – clashes indicated.\10 \10Remedy : Jaggery Danam</item>
+        <item>Good\10 \10Mental Confidence – Work can be finished – comforts – happy life indicated – good for journeys – safe – no bad – no negative.</item>
+        <item>Not Good\10 \10Not suggested for business deals – Not good – Danger – Accidents – harm for business deals indicated – harm for career path indicated.\10 \10Remedy : Salt Danam</item>
+        <item>Very Good\10 \10Very good – wealth – fame – work will be done – help others will get you wealth and fame – new deals/contracts – pending work from others might be done.</item>
+        <item>Totally Bad\10 \10Bad day for new work – Not Good – Financial losses – Difficulties – unnecessary expenses will be more - wandering – Totally bad.\10 \10Remedy: Should be avoided. If inevitable Tila Sahita Suvrana Danam (Seseme seeds + Gold)</item>
+        <item>Good\10 \10Good – can help in new friendships – comfort –happiness - creative – unexpected happiness indicated - sexual pleasure indicated</item>
+        <item>Good\10 \10Good – pending work will be done – financial gains indicated – effort is required – new friendships.</item>
+    </array>
+    <array name="tatva">
+        <item>Fire[M]</item>
+        <item>Wind[F]</item>
+        <item>Ether[M]</item>
+        <item>Earth[M]</item>
+        <item>Water[F]</item>
+    </array>
+    <array name="tatvalord">
+        <item>Sun/Mars</item>
+        <item>Saturn</item>
+        <item>Jupiter</item>
+        <item>Mercury</item>
+        <item>Moon/Venus</item>
+    </array>
+    <array name="thithi">
+        <item>Shukla Pratipada</item>
+        <item>Shukla Dvitiya</item>
+        <item>Shukla Tritiya</item>
+        <item>Shukla Chaturthi</item>
+        <item>Shukla Panchami</item>
+        <item>Shukla Shasti</item>
+        <item>Shukla Sapthami</item>
+        <item>Shukla Ashtami</item>
+        <item>Shukla Navami</item>
+        <item>Shukla Dashami</item>
+        <item>Shukla Ekadashi</item>
+        <item>Shukla Dvadashi</item>
+        <item>Shukla Tryodashi</item>
+        <item>Shukla Chaturdashi</item>
+        <item>Pournima</item>
+        <item>Krishna Pratipada</item>
+        <item>Krishna Dvitiya</item>
+        <item>Krishna Tritiya</item>
+        <item>Krishna Chaturthi</item>
+        <item>Krishna Panchami</item>
+        <item>Krishna Shasti</item>
+        <item>Krishna Sapthami</item>
+        <item>Krishna Ashtami</item>
+        <item>Krishna Navami</item>
+        <item>Krishna Dashami</item>
+        <item>Krishna Ekadashi</item>
+        <item>Krishna Dvadashi</item>
+        <item>Krishna Tryodashi</item>
+        <item>Krishna Chaturdashi</item>
+        <item>Amavasya</item>
+    </array>
+    <array name="thithiClass">
+        <item>Nanda</item>
+        <item>Bhadra</item>
+        <item>Jaya</item>
+        <item>Rikta</item>
+        <item>Poorna</item>
+    </array>
+    <array name="thithiDeity">
+        <item>Agni</item>
+        <item>Bramha</item>
+        <item>Gouri</item>
+        <item>Ganesha</item>
+        <item>Sarpa</item>
+        <item>Kartikeya</item>
+        <item>Surya</item>
+        <item>Rudra</item>
+        <item>Durga</item>
+        <item>Yama</item>
+        <item>Vishvedeva</item>
+        <item>Hari</item>
+        <item>Kama</item>
+        <item>Shiva</item>
+        <item>Chandra</item>
+        <item>Agni</item>
+        <item>Bramha</item>
+        <item>Gouri</item>
+        <item>Ganesha</item>
+        <item>Sarpa</item>
+        <item>Kartikeya</item>
+        <item>Surya</item>
+        <item>Rudra</item>
+        <item>Durga</item>
+        <item>Yama</item>
+        <item>Vishvedeva</item>
+        <item>Hari</item>
+        <item>Kama</item>
+        <item>Shiva</item>
+        <item>Pitru</item>
+    </array>
+    <array name="thithiEffect">
+        <item>Bad</item>
+        <item>Average</item>
+        <item>Good</item>
+    </array>
+    <array name="thithiLord">
+        <item>Venus</item>
+        <item>Mercury</item>
+        <item>Mars</item>
+        <item>Saturn</item>
+        <item>Jupiter</item>
+        <item>Venus</item>
+        <item>Mercury</item>
+        <item>Mars</item>
+        <item>Saturn</item>
+        <item>Jupiter</item>
+        <item>Venus</item>
+        <item>Mercury</item>
+        <item>Mars</item>
+        <item>Saturn</item>
+        <item>Moon</item>
+        <item>Venus</item>
+        <item>Mercury</item>
+        <item>Mars</item>
+        <item>Saturn</item>
+        <item>Jupiter</item>
+        <item>Venus</item>
+        <item>Mercury</item>
+        <item>Mars</item>
+        <item>Saturn</item>
+        <item>Jupiter</item>
+        <item>Venus</item>
+        <item>Mercury</item>
+        <item>Mars</item>
+        <item>Saturn</item>
+        <item>Sun</item>
+    </array>
+    <array name="thithiLordSanjayRath">
+        <item>Sun</item>
+        <item>Moon</item>
+        <item>Mars</item>
+        <item>Mercury</item>
+        <item>Jupiter</item>
+        <item>Venus</item>
+        <item>Saturn</item>
+        <item>Rahu</item>
+        <item>Sun</item>
+        <item>Moon</item>
+        <item>Mars</item>
+        <item>Mercury</item>
+        <item>Jupiter</item>
+        <item>Venus</item>
+        <item>Saturn</item>
+        <item>Sun</item>
+        <item>Moon</item>
+        <item>Mars</item>
+        <item>Mercury</item>
+        <item>Jupiter</item>
+        <item>Venus</item>
+        <item>Saturn</item>
+        <item>Rahu</item>
+        <item>Sun</item>
+        <item>Moon</item>
+        <item>Mars</item>
+        <item>Mercury</item>
+        <item>Jupiter</item>
+        <item>Venus</item>
+        <item>Rahu</item>
+    </array>
+    <array name="thithiTatva">
+        <item>Jala</item>
+        <item>Prithvi</item>
+        <item>Agni</item>
+        <item>Vayu</item>
+        <item>Akasha</item>
+        <item>Jala</item>
+        <item>Prithvi</item>
+        <item>Agni</item>
+        <item>Vayu</item>
+        <item>Akasha</item>
+        <item>Jala</item>
+        <item>Prithvi</item>
+        <item>Agni</item>
+        <item>Vayu</item>
+        <item>Apa</item>
+        <item>Jala</item>
+        <item>Prithvi</item>
+        <item>Agni</item>
+        <item>Vayu</item>
+        <item>Akasha</item>
+        <item>Jala</item>
+        <item>Prithvi</item>
+        <item>Agni</item>
+        <item>Vayu</item>
+        <item>Akasha</item>
+        <item>Jala</item>
+        <item>Prithvi</item>
+        <item>Agni</item>
+        <item>Vayu</item>
+        <item>Tejo</item>
+    </array>
+    <array name="thithiVaara">
+        <item>Siddha</item>
+        <item>Mrityu</item>
+        <item>Kakracha</item>
+        <item>Samvartaka</item>
+        <item>Dagdha</item>
+        <item>Visha</item>
+        <item>Hutashana</item>
+    </array>
+    <array name="timeDiv">
+        <item>0–24</item>
+        <item>AM</item>
+        <item>PM</item>
+    </array>
+    <array name="transitGeneralDateSpin">
+        <item>Year</item>
+        <item>Month</item>
+        <item>Day</item>
+    </array>
+    <array name="transitGeneralSpin">
+        <item>Year</item>
+        <item>Month</item>
+        <item>Day</item>
+        <item>Hour</item>
+        <item>Minute</item>
+        <item>Second</item>
+    </array>
+    <array name="transitplanetDetails">
+        <item>Name</item>
+        <item>Direction</item>
+        <item>Combust?</item>
+        <item>Longitude</item>
+        <item>Sign</item>
+        <item>Sign Lord</item>
+        <item>Nakshatra</item>
+        <item>Pada</item>
+        <item>Star Lord</item>
+        <item>Sub Lord</item>
+        <item>Sub-Sub Lord</item>
+    </array>
+    <array name="transitplanets">
+        <item>Sun</item>
+        <item>Moon</item>
+        <item>Mars</item>
+        <item>Mercury</item>
+        <item>Jupiter</item>
+        <item>Venus</item>
+        <item>Saturn</item>
+        <item>Rahu</item>
+    </array>
+    <array name="trees">
+        <item>Yetti</item>
+        <item>Amla</item>
+        <item>Athi</item>
+        <item>Naval</item>
+        <item>Karingali</item>
+        <item>Thippilli</item>
+        <item>Moongil</item>
+        <item>Arasamaram</item>
+        <item>Punnai</item>
+        <item>Alamaram</item>
+        <item>Plasu</item>
+        <item>Arali</item>
+        <item>Marima</item>
+        <item>Vilvam</item>
+        <item>Neermaruthu</item>
+        <item>Vilamaram</item>
+        <item>Magizham</item>
+        <item>Kuttipala</item>
+        <item>Mamaram</item>
+        <item>Vanchikodi</item>
+        <item>Pala</item>
+        <item>Vellerukku</item>
+        <item>Muringai</item>
+        <item>Kadambu</item>
+        <item>Thembavu</item>
+        <item>Kudappana</item>
+        <item>Eluppa</item>
+    </array>
+    <array name="vaisheshikamsa10">
+        <item>@null</item>
+        <item>1</item>
+        <item>2. Parijata</item>
+        <item>3. Uttama</item>
+        <item>4. Gopura</item>
+        <item>5. Simhasana</item>
+        <item>6. Paravata</item>
+        <item>7. Devaloka</item>
+        <item>8. Brahmaloka</item>
+        <item>9. Sakravahana</item>
+        <item>10. Sridhama</item>
+    </array>
+    <array name="vaisheshikamsa16">
+        <item>@null</item>
+        <item>1</item>
+        <item>2. Bhedaka</item>
+        <item>3. Kusuma</item>
+        <item>4. Nagapushpa</item>
+        <item>5. Kanduka</item>
+        <item>6. Kerala</item>
+        <item>7. Kalpavriksha</item>
+        <item>8. Chandanavana</item>
+        <item>9. Poornachandra</item>
+        <item>10. Uchchaisrava</item>
+        <item>11. Dhanvantari</item>
+        <item>12. Suryakanta</item>
+        <item>13. Vidruma</item>
+        <item>14. Sakrasimhasana</item>
+        <item>15. Goloka</item>
+        <item>16. Sri Vallabha</item>
+    </array>
+    <array name="vaisheshikamsa6">
+        <item>@null</item>
+        <item>1</item>
+        <item>2. Kimsuka</item>
+        <item>3. Vyanjana</item>
+        <item>4. Chamara</item>
+        <item>5. Chatra</item>
+        <item>6. Kundala</item>
+    </array>
+    <array name="vaisheshikamsa7">
+        <item>@null</item>
+        <item>1.</item>
+        <item>2. Kimsuka</item>
+        <item>3. Vyanjana</item>
+        <item>4. Chamara</item>
+        <item>5. Chatra</item>
+        <item>6. Kundala</item>
+        <item>7. Mukuta</item>
+    </array>
+    <array name="veda">
+        <item>Planets</item>
+        <item>Star from Birth Star</item>
+        <item>Tara</item>
+        <item>Murthi Nirnaya</item>
+        <item>Vedha</item>
+        <item>Vipareeta Vedha</item>
+        <item>Latta ?</item>
+        <item>BAV Bindus</item>
+        <item>SAV Bindus</item>
+    </array>
+    <array name="vimshopaka">
+        <item>Name</item>
+        <item>Kshetra</item>
+        <item>Exalted</item>
+        <item>Hudda</item>
+        <item>Drekkana</item>
+        <item>Navamsha</item>
+        <item>Total</item>
+    </array>
+    <array name="western_aspect">
+        <item>Conjunction</item>
+        <item>Vigintile</item>
+        <item>Quindecile</item>
+        <item>Semi-Sextile</item>
+        <item>Decile</item>
+        <item>Semi-Square</item>
+        <item>Sextile</item>
+        <item>Quintile</item>
+        <item>Square</item>
+        <item>Tredicile</item>
+        <item>Trine</item>
+        <item>Sesqui-Quadra</item>
+        <item>BiQuintile</item>
+        <item>Quincunx</item>
+        <item>Opposition</item>
+    </array>
+    <array name="yogaDeity">
+        <item>Vishwadeva</item>
+        <item>Maruth</item>
+        <item>Hiranyagarbha</item>
+        <item>Durga</item>
+        <item>Prithvi</item>
+        <item>Adithi</item>
+        <item>Surya</item>
+        <item>Rajni</item>
+        <item>Indra</item>
+        <item>Maruth</item>
+        <item>Maruth</item>
+        <item>Pragni</item>
+        <item>Agni</item>
+        <item>Hari</item>
+        <item>Indra</item>
+        <item>Hiranya</item>
+        <item>Vishwadeva</item>
+        <item>Vayu</item>
+        <item>Pavamanasoma</item>
+        <item>Prithvi</item>
+        <item>Indra</item>
+        <item>Vishwadeva</item>
+        <item>Maruth</item>
+        <item>Indra</item>
+        <item>Brahma</item>
+        <item>Indra</item>
+        <item>Agni</item>
+    </array>
+    <array name="yogaDetails">
+        <item>The person will be an eloquent speaker. He will have well proportioned limbs, will take delight in everything, will be liked by all, wealthy and famous.</item>
+        <item>The person will be fortunate, happy, virtuous, famous and aristocratic</item>
+        <item>The person will be happy, prosperous, liberal and the favourite of the ruling classes</item>
+        <item>The native is bountiful, he will be blessed with much wealth and conveyances.</item>
+        <item>Self-earned property, king, ruler or his equal, intelligent, wealthy and good reputation</item>
+        <item>Well-formed organs, majestic appearance, good reputation, polite, generous, self-repect, fond of dress and sense pleasures. In later life renunciation and austerity</item>
+        <item>The person will be dirty, sorrowful, doing unrighteous deeds, poor, dependent, a rogue and a swindler</item>
+        <item>The person born in Ruchaka yoga will have a strong physique, famous, well-versed in ancient lore. King or equal to a King, conforming to traditions and customs. He will have a ruddy complexion, attractive body, charitable disposition, wealthy, long-lived and leader of an army</item>
+        <item>The person born in Bhardra yoga will be strong, will have a lion-like face, well developed chest, well proportioned limbs, will be taciturn, will help relatives and will live upto a good old age, good speaker, artist.</item>
+        <item>The person born in Hamsa yoga will have marks of conch, lotus, fish and ankusha in legs. He will possess a handsome body, he will be liked by others, he will be righteous in disposition and pure in mind.</item>
+        <item>The person born in Malavya yoga will have a well developed physique, will be strong minded, wealthy, happy with children and wife, will command vehicles, endowed with clean sense organs and renowned and learned.</item>
+        <item>One born in Shasha yoga will command good servants. His character will be questionable. He will be head of a village or a town or even a King, will covet other&apos;s riches and will be wicked in disposition.</item>
+        <item>The person will be polite and trust worthy, will have an enjoyable and happy life, surrounded by luxuries and affluence, will inflict defeats on his enemies, will be health and will livelong</item>
+        <item>The person will least experience wealth, knowledge and intelligence</item>
+        <item>The person will experience medium acquire of wealth, knowledge and intelligence</item>
+        <item>The person will have good wealth, knowledge and intelligence</item>
+        <item>The person will not be dependent but will always command plenty of wealth.</item>
+        <item>Many relations, polite and generous, builder of villages and towns or magistrate over them. Will have a lasting reputation even long after death</item>
+        <item>The person will achieve lasting fame and reputation. His character will be spotless and he will lead a prosperous life</item>
+        <item>The person will be valorous, king or equal to king, learned in shastras, loves singing, rich and mathematician</item>
+        <item>Highly courageous, lasting fame, a King of Kings, good enjoyments and living up to 36 years</item>
+        <item>Good conversationalist, large hearted, rich, learned, successful businessman, king or equal to him and having protruding belly.</item>
+        <item>Kingly comforts, powerful, famous, arstocratic, learned in sciences, intelligent and devoid of enemies.</item>
+        <item>The person will be writer of many shastras, learned, humanitarian, leader, honest</item>
+        <item>Mixed results</item>
+        <item>rich, strong</item>
+        <item>cruel, dirty</item>
+        <item>The person will hae a large number of friends, fond of music and fine arts, learned, happy and famous.</item>
+        <item>The person will be highly charitable, always helping others and a protector of cattle.</item>
+        <item>The person will acquire wealth through right means and he will always be surrounded by friends, servants and relatives</item>
+        <item>The person will earn his livelihood by agriculture and be highly helpful to others.</item>
+        <item>This yoga makes one devoid of wealth, courageous, cruel and possess marks of wounds received in battle</item>
+        <item>This yoga renders one poor, ostracised by society, heretical and a drunkard.</item>
+        <item>This yoga gives rise to a poor, dirty, unnamed, ignorant and indolent individual</item>
+        <item>The native will acquire much wealth, immense wealth</item>
+        <item>The native will acquire much wealth, immense wealth</item>
+        <item>The person will be honorable, gains position in life, wealthy, glorious, humanitarian</item>
+        <item>The person will become wealth, propserous, liberal, charitable, humorous and head of a town or village. He will be passionate also.</item>
+        <item>The native will be stubborn, not well informed, daring, head of a small army and a few villages.</item>
+        <item>Earnings through unscrupolous means, a seller of women, treating mother harshly and doing mischief to her and other relatives.</item>
+        <item>The native loses fortune and may regain it. He will be ordinary and insignificant. He will suffer from poverty, privation and misery. He will be stubborn and hated by relatives</item>
+        <item>King, rules or commander, wealthy.</item>
+        <item>Very wealthy, dutiful, resolute and unsympathetic.</item>
+        <item>Rules, rich, sickly, surrounded by brave men.</item>
+        <item>Charitable and wealthy</item>
+        <item>highly religious and famous</item>
+        <item>greedy and somewhat poor.</item>
+        <item>coveted by women and influential</item>
+        <item>poor and hen-pecked.</item>
+        <item>religious, well-to-do mighty and good.</item>
+        <item>respected and virtuous</item>
+        <item>skillful and lovely women.</item>
+        <item>honoured, liberal and respected</item>
+        <item>The person will be honored by king, learned, good speaker, learned in shastras, lives longer than 70 years</item>
+        <item>The person will be honored by king, learned, good speaker, learned in shastras, lives longer than 70 years</item>
+        <item>Fond of pleasures, humanitarian, blessed with wife, children and lands, righeously inclined, doing good deeds, learned in sciences and living upto a good old age.</item>
+        <item>Longlived, free from diseases, rules, various sources of income, happiness from wife and children, exalted soul, generous instincts and religiously inclined.</item>
+        <item>The native will have on his body the insignia of Vishnu, Viz. the conch, the wheel, be an agreeable speaker, godly, have a good wife and children and be loved by all.</item>
+        <item>The native will be handsome, possess good character, respects teacher and elders, learned, respects tradition</item>
+        <item>The person will be an ocean of love, a reader of times, good-natured, strong character, famous, religious and learned.</item>
+        <item>The person will be learned in vedas and aagama shastra, intelligent, virtuous, strong, happy</item>
+        <item>The native will be handsome, possess good character, owner of multiple lands or towns, learned, glorious</item>
+        <item>The person will be a King or equal to a King, protector of kith and kin, founder of a town or a headman, possessed of unsullied reputation</item>
+        <item>Happy in middle and last parts of life, receiving the homage of Kings and Rulers, fond of wars, possessing elephants and horses, conforming to traditions and customs, generous and famous.</item>
+        <item>Highly passionate, good natured, revered by kings, commanding different kinds of conveyances and all sorts of aristocratic paraphernalia and immune from diseases</item>
+        <item>Unsullied name and fame, versatile learning, fond of sex pleasures, passions under control, an authority of philosophy, a ruler or an equal to him</item>
+        <item>One born in this yoga will be an eminent scholar in vedas, truthful, surrounded by all pleasures, a pleasing speaker, fond of sex pleasures, conqueror of enemies, helpful to others and engaged in virtuous deeds.</item>
+        <item>One born in this yoga will be an eminent scholar in vedas, truthful, surrounded by all pleasures, a pleasing speaker, fond of sex pleasures, conqueror of enemies, helpful to others and engaged in virtuous deeds.</item>
+        <item>One born in this yoga will be an eminent scholar in vedas, truthful, surrounded by all pleasures, a pleasing speaker, fond of sex pleasures, conqueror of enemies, helpful to others and engaged in virtuous deeds.</item>
+        <item>The person will be strong, possess good fortune</item>
+        <item>The person will be good with weapons, jailor, cruel and makes money through hunting.</item>
+        <item>The person will be poor, failures, lazy, longlived, genius and handsome</item>
+        <item>Yava yoga makes one happy in his middle life</item>
+        <item>The person looses spouse and children, poor, sad</item>
+        <item>This yoga makes one highly religious and wealthy</item>
+        <item>The native will be a ruler of live like him free from care and worry</item>
+        <item>This yoga produces a happy individual.</item>
+        <item>The native will have fair features and will be happy throughout life</item>
+        <item>This yoga renders one poor and unhappy in domestic life</item>
+        <item>One born in this yoga will not become much wealthy, but he will command high prestige, wide fame and innumerable virtues.</item>
+        <item>The person will be traveller, ambassador, likes to argue or fight.</item>
+        <item>This yoga makes one occasionally happy, famous and miserly.</item>
+        <item>In this yoga person becomes brave and happy in the first and last periods of his life.</item>
+        <item>The person will become ruler, acquire immense wealth.</item>
+        <item>Vajra yoga gives rise to a happy and handsome person.</item>
+        <item>Person born in this yoga makes one an agriculturist.</item>
+        <item>One born in this yoga becomes a liar and a jailor</item>
+        <item>This yoga makes one hoarder of money.</item>
+        <item>Person born in this yoga becomes happy in later life.</item>
+        <item>The person born in this yoga will be fond of travel, handsome, searching for wealth in foreign countries, somewhat cruel and envious</item>
+        <item>Person born in this yoga makes one deformed, shrewd and defected.</item>
+        <item>Person born in this yoga will be endowed with self-respect, wealth, learning a steady mind, engaged in many works.</item>
+        <item>The person born in this yoga will live in comfort, will possess conveyance and will have many enjoyments.</item>
+        <item>This yoga renders one miserable in many ways, cruel and stupid</item>
+        <item>The person will be dishonest, cruel, imprisoned.</item>
+        <item>The person will lives a tough life</item>
+        <item>The person will always be in debt, lives hurt.</item>
+        <item>The person will be well versed with all sciences, head of community and surrounded by friends.</item>
+        <item>The person will have variations in his finances</item>
+        <item>The person will be king or equal to king, many wifes and children, glorious</item>
+        <item>The person will go against noble people, takes on enmity with everyone</item>
+        <item>The person will always be in grief, uses bad words,illusory</item>
+        <item>The person will suffer from heart problems, love failures, and be in grief</item>
+        <item>The person will lead a spiritual life</item>
+        <item>The person will be happy, glorious, rich, humanitarian</item>
+        <item>The person declares wars against many enemies and fights</item>
+        <item>The person will become cheater,always on move and sad.</item>
+        <item>The person will be strong, fearful, angry, good character, pragmatism.</item>
+        <item>The person becomes king or minister, owns cattles</item>
+        <item>The person will be famous all over the world</item>
+        <item>The person will travel on elephant</item>
+        <item>The person separtes from parents, finds no love, hypocrite and lives on others support</item>
+        <item>Unbroken line of successors, wealthy, healthy and longlived.</item>
+        <item>The person born in this yoga will be ruler of rulers.</item>
+        <item>The person will enjoy all pleasures and happiness, luxuries, will be ruler of kings</item>
+        <item>Person enjoys the kingly honor because of collective good deeds across incarnations</item>
+        <item>The person will be poor, unknown and unskilled.</item>
+        <item>Sufferings in life due to extreme poverty.</item>
+        <item>The person belongs to a respectable family, owns several lanfs, charitable, performs religious ries, his sons will be of good character and he will be praised by all.</item>
+        <item>The person will be wealthy, noble, learned, a man of high integrity and reputation, handsome appearance, a good ruler, and enjoying all the pleasures and comforts of life.</item>
+    </array>
+    <array name="yogaLord">
+        <item>Saturn</item>
+        <item>Mercury</item>
+        <item>Ketu</item>
+        <item>Venus</item>
+        <item>Sun</item>
+        <item>Moon</item>
+        <item>Mars</item>
+        <item>Rahu</item>
+        <item>Jupiter</item>
+        <item>Saturn</item>
+        <item>Mercury</item>
+        <item>Ketu</item>
+        <item>Venus</item>
+        <item>Sun</item>
+        <item>Moon</item>
+        <item>Mars</item>
+        <item>Rahu</item>
+        <item>Jupiter</item>
+        <item>Saturn</item>
+        <item>Mercury</item>
+        <item>Ketu</item>
+        <item>Venus</item>
+        <item>Sun</item>
+        <item>Moon</item>
+        <item>Mars</item>
+        <item>Rahu</item>
+        <item>Jupiter</item>
+    </array>
+    <array name="yogas">
+        <item>Ubhayachari</item>
+        <item>Vesi</item>
+        <item>Vosi</item>
+        <item>Dhurudhara</item>
+        <item>Sunapha</item>
+        <item>Anapha</item>
+        <item>Kemadruma</item>
+        <item>Ruchaka</item>
+        <item>Bhadra</item>
+        <item>Hamsa</item>
+        <item>Maalaviya</item>
+        <item>Shasha</item>
+        <item>Adiyoga</item>
+        <item>Adhama</item>
+        <item>Sama</item>
+        <item>Varishta</item>
+        <item>Vasumadhyoga</item>
+        <item>Gajakesari</item>
+        <item>Amalayoga</item>
+        <item>Bhaskara</item>
+        <item>Indrayoga</item>
+        <item>Marudyoga</item>
+        <item>Budhayoga</item>
+        <item>Prasiddhi</item>
+        <item>Mishrakartari</item>
+        <item>Shubakartari</item>
+        <item>Paapakartari</item>
+        <item>Veena (Vallaki)</item>
+        <item>Daamu (Daamini)</item>
+        <item>Paasha</item>
+        <item>Kedara</item>
+        <item>Shoola</item>
+        <item>Yuga</item>
+        <item>Gola</item>
+        <item>Dhanalabha</item>
+        <item>Dhanalabha</item>
+        <item>Shraishtya</item>
+        <item>Parvatha</item>
+        <item>Kahala</item>
+        <item>Shashimangala</item>
+        <item>Shakata</item>
+        <item>Lagna maalika</item>
+        <item>Vittha maalika</item>
+        <item>Vikrama maalika</item>
+        <item>Sukha maalika</item>
+        <item>Sutha maalika</item>
+        <item>Ripu maalika</item>
+        <item>Kaama maalika</item>
+        <item>Randra maalika</item>
+        <item>Dharma maalika</item>
+        <item>Karma maalika</item>
+        <item>Labha maalika</item>
+        <item>Ripa maalika</item>
+        <item>Chaamara</item>
+        <item>Chaamara</item>
+        <item>Shankha</item>
+        <item>Bheri</item>
+        <item>Srinatha</item>
+        <item>Sharadaa</item>
+        <item>Mathsyai</item>
+        <item>Khadga</item>
+        <item>Lakshmi</item>
+        <item>Kusuma</item>
+        <item>Paarijatha</item>
+        <item>Kalaanidhi</item>
+        <item>Amshaavataara</item>
+        <item>Hariyoga</item>
+        <item>Harayoga</item>
+        <item>Brahmayoga</item>
+        <item>Yuupayoga</item>
+        <item>Sharayoga</item>
+        <item>Shaktiyoga</item>
+        <item>Yavayoga</item>
+        <item>Dandayoga</item>
+        <item>Gadhaayoga</item>
+        <item>Samudrayoga</item>
+        <item>Chatrayoga</item>
+        <item>Ardhachandrayoga</item>
+        <item>Shakatayoga-2</item>
+        <item>Ambujayoga / Kamalayoga</item>
+        <item>Pakshiyoga</item>
+        <item>Navkaayoga</item>
+        <item>Chapayoga</item>
+        <item>Chakrayoga</item>
+        <item>Vajrayoga</item>
+        <item>Halayoga</item>
+        <item>Kootayoga</item>
+        <item>Vaapiyoga</item>
+        <item>Shrungaatakayoga</item>
+        <item>Rajjuyoga</item>
+        <item>Nalayoga</item>
+        <item>Musalayoga</item>
+        <item>Sragyoga / Maalayoga</item>
+        <item>Sarpayoga</item>
+        <item>Sarpayoga-2</item>
+        <item>Kinkarayoga</item>
+        <item>Runayoga (Tuuniyoga)</item>
+        <item>Shruthayoga</item>
+        <item>Vivruddiyoga</item>
+        <item>Karnayoga</item>
+        <item>Musalayoga-2</item>
+        <item>Mudhgarayoga</item>
+        <item>Paasha</item>
+        <item>Ankushayoga</item>
+        <item>Shayaniyoga</item>
+        <item>Laangalayoga</item>
+        <item>Nishrayaniyoga</item>
+        <item>Kuntayoga</item>
+        <item>Panktiyoga</item>
+        <item>Amruthashraya</item>
+        <item>Doolayoga</item>
+        <item>Vedhiyoga</item>
+        <item>Kuladeepaka</item>
+        <item>Simhasana</item>
+        <item>Chatushchakra</item>
+        <item>Srichatra</item>
+        <item>Phani</item>
+        <item>Kaakayoga</item>
+        <item>Gauriyoga</item>
+        <item>Lakshmi - 2</item>
+    </array>
+    <array name="yogi_avayogi_symbol">
+        <item>+</item>
+        <item>#</item>
+        <item>=</item>
+        <item />
+    </array>
+    <array name="yogini">
+        <item>Mangala-[Mo]</item>
+        <item>Pingala-[Su]</item>
+        <item>Dhanya-[Ju]</item>
+        <item>Bhramari-[Ma]</item>
+        <item>Bhadrika-[Me]</item>
+        <item>Ulka-[Sa]</item>
+        <item>Siddha-[Ve]</item>
+        <item>Sankata-[Ra]</item>
+    </array>
+    <array name="yoni">
+        <item>Horse</item>
+        <item>Elephant</item>
+        <item>Goat</item>
+        <item>Snake</item>
+        <item>Dog</item>
+        <item>Rat</item>
+        <item>Cat</item>
+        <item>Tiger</item>
+        <item>Buffalow</item>
+        <item>Deer</item>
+        <item>Ox</item>
+        <item>Mongoose</item>
+        <item>Monkey</item>
+        <item>Lion</item>
+    </array>
+</resources>

@@ -1,0 +1,10 @@
+package W;
+
+public abstract class a {
+
+    /* renamed from: a  reason: collision with root package name */
+    public static final int[] f1840a = {16842755, 16842960, 16842961};
+
+    /* renamed from: b  reason: collision with root package name */
+    public static final int[] f1841b = {16842755, 16842961};
+}

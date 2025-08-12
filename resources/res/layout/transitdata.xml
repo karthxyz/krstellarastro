@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:id="@+id/parent" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <FrameLayout android:id="@+id/adchoice" android:visibility="gone" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:padding="@dimen/dp5" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textStyle="bold" android:layout_gravity="center" android:layout_width="@dimen/dp110" android:layout_height="wrap_content" android:text="@string/placeoftransit"/>
+                <Button android:gravity="start" android:id="@+id/tr_loc" android:background="@drawable/spinnerborder" android:padding="@dimen/padding" android:layout_width="@dimen/getDetails_tv_name" android:layout_height="@dimen/dp30" android:hint="@string/place" android:textAllCaps="false"/>
+            </LinearLayout>
+            <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp10" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+            <LinearLayout android:orientation="horizontal" android:background="@color/DARKPINK" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp5">
+                <Button android:textSize="@dimen/sp10" android:layout_gravity="center" android:id="@+id/pt_su" android:background="@android:color/holo_orange_dark" android:padding="@dimen/sp0" android:layout_width="@dimen/dp90" android:layout_height="@dimen/dp30" android:text="@string/previous" android:textAllCaps="false"/>
+                <TextView android:typeface="serif" android:textStyle="bold" android:textColor="@color/WHITE" android:gravity="center_horizontal" android:layout_gravity="center" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:text="@string/sun"/>
+                <Button android:textSize="@dimen/sp10" android:layout_gravity="center" android:id="@+id/nt_su" android:background="@android:color/holo_orange_dark" android:padding="@dimen/sp0" android:layout_width="@dimen/dp90" android:layout_height="@dimen/dp30" android:text="@string/next" android:textAllCaps="false"/>
+            </LinearLayout>
+            <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10">
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/sign"/>
+                    <TextView android:textSize="@dimen/sp14" android:textStyle="bold" android:id="@+id/tr_su" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp30" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/start" android:paddingStart="@dimen/dp30"/>
+                    <TextView android:id="@+id/tr_su_period_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp30" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/end" android:paddingStart="@dimen/dp30"/>
+                    <TextView android:id="@+id/tr_su_period_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+            </TableLayout>
+            <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp10" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+            <LinearLayout android:orientation="horizontal" android:background="@color/DARKPINK" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp5">
+                <Button android:textSize="@dimen/sp10" android:layout_gravity="center" android:id="@+id/pt_mo" android:background="@android:color/holo_orange_dark" android:padding="@dimen/sp0" android:layout_width="@dimen/dp90" android:layout_height="@dimen/dp30" android:text="@string/previous" android:textAllCaps="false"/>
+                <TextView android:typeface="serif" android:textStyle="bold" android:textColor="@color/WHITE" android:gravity="center_horizontal" android:layout_gravity="center" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:text="@string/moon"/>
+                <Button android:textSize="@dimen/sp10" android:layout_gravity="center" android:id="@+id/nt_mo" android:background="@android:color/holo_orange_dark" android:padding="@dimen/sp0" android:layout_width="@dimen/dp90" android:layout_height="@dimen/dp30" android:text="@string/next" android:textAllCaps="false"/>
+            </LinearLayout>
+            <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10">
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/sign"/>
+                    <TextView android:textSize="@dimen/sp14" android:textStyle="bold" android:id="@+id/tr_mo" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp30" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/start" android:paddingStart="@dimen/dp30"/>
+                    <TextView android:id="@+id/tr_mo_period_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp30" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/end" android:paddingStart="@dimen/dp30"/>
+                    <TextView android:id="@+id/tr_mo_period_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+            </TableLayout>
+            <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp10" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+            <TextView android:textSize="@dimen/sp10" android:textStyle="italic" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp5" android:text="@string/noteStambana"/>
+            <TextView android:textSize="@dimen/sp10" android:textStyle="italic" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/meanMars"/>
+            <LinearLayout android:orientation="horizontal" android:background="@color/DARKPINK" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp5">
+                <Button android:textSize="@dimen/sp10" android:layout_gravity="center" android:id="@+id/pt_ma" android:background="@android:color/holo_orange_dark" android:padding="@dimen/sp0" android:layout_width="@dimen/dp90" android:layout_height="@dimen/dp30" android:text="@string/previous" android:textAllCaps="false"/>
+                <TextView android:typeface="serif" android:textStyle="bold" android:textColor="@color/WHITE" android:gravity="center_horizontal" android:layout_gravity="center" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:text="@string/mars"/>
+                <Button android:textSize="@dimen/sp10" android:layout_gravity="center" android:id="@+id/nt_ma" android:background="@android:color/holo_orange_dark" android:padding="@dimen/sp0" android:layout_width="@dimen/dp90" android:layout_height="@dimen/dp30" android:text="@string/next" android:textAllCaps="false"/>
+            </LinearLayout>
+            <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10">
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/sign"/>
+                    <TextView android:textSize="@dimen/sp14" android:textStyle="bold" android:id="@+id/tr_ma" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/start" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ma_period_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retroExit" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ma_period_retro" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/reentry" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ma_period_reentry" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/end" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ma_period_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:layout_span="2" android:text="@string/retro"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/start" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ma_retro_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/end" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ma_retro_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:layout_span="2" android:text="@string/sthambana"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/direct2retrostart" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ma_sthambana_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/direct2retroend" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ma_sthambana_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retro2directstart" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ma_sthambana_start2" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retro2directend" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ma_sthambana_end2" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+            </TableLayout>
+            <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp10" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+            <TextView android:textSize="@dimen/sp10" android:textStyle="italic" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/meanMercury"/>
+            <LinearLayout android:orientation="horizontal" android:background="@color/DARKPINK" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp5">
+                <Button android:textSize="@dimen/sp10" android:layout_gravity="center" android:id="@+id/pt_me" android:background="@android:color/holo_orange_dark" android:padding="@dimen/sp0" android:layout_width="@dimen/dp90" android:layout_height="@dimen/dp30" android:text="@string/previous" android:textAllCaps="false"/>
+                <TextView android:typeface="serif" android:textStyle="bold" android:textColor="@color/WHITE" android:gravity="center_horizontal" android:layout_gravity="center" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:text="@string/mercury"/>
+                <Button android:textSize="@dimen/sp10" android:layout_gravity="center" android:id="@+id/nt_me" android:background="@android:color/holo_orange_dark" android:padding="@dimen/sp0" android:layout_width="@dimen/dp90" android:layout_height="@dimen/dp30" android:text="@string/next" android:textAllCaps="false"/>
+            </LinearLayout>
+            <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10">
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/sign"/>
+                    <TextView android:textSize="@dimen/sp14" android:textStyle="bold" android:id="@+id/tr_me" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/start" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_me_period_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retroExit" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_me_period_retro" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/reentry" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_me_period_reentry" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/end" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_me_period_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:layout_span="2" android:text="@string/retro"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/start" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_me_retro_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/end" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_me_retro_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:layout_span="2" android:text="@string/sthambana"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/direct2retrostart" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_me_sthambana_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/direct2retroend" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_me_sthambana_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retro2directstart" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_me_sthambana_start2" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retro2directend" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_me_sthambana_end2" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+            </TableLayout>
+            <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp10" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+            <TextView android:textSize="@dimen/sp10" android:textStyle="italic" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/meanJupiter"/>
+            <LinearLayout android:orientation="horizontal" android:background="@color/DARKPINK" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp5">
+                <Button android:textSize="@dimen/sp10" android:layout_gravity="center" android:id="@+id/pt_ju" android:background="@android:color/holo_orange_dark" android:padding="@dimen/sp0" android:layout_width="@dimen/dp90" android:layout_height="@dimen/dp30" android:text="@string/previous" android:textAllCaps="false"/>
+                <TextView android:typeface="serif" android:textStyle="bold" android:textColor="@color/WHITE" android:gravity="center_horizontal" android:layout_gravity="center" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:text="@string/jupiter"/>
+                <Button android:textSize="@dimen/sp10" android:layout_gravity="center" android:id="@+id/nt_ju" android:background="@android:color/holo_orange_dark" android:padding="@dimen/sp0" android:layout_width="@dimen/dp90" android:layout_height="@dimen/dp30" android:text="@string/next" android:textAllCaps="false"/>
+            </LinearLayout>
+            <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10">
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:text="@string/sign"/>
+                    <TextView android:textSize="@dimen/sp14" android:textStyle="bold" android:id="@+id/tr_ju" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/start" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ju_period_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retroExit" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ju_period_retro" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/reentry" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ju_period_reentry" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/end" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ju_period_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:layout_span="2" android:text="@string/retro"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/start" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ju_retro_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/end" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ju_retro_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:layout_span="2" android:text="@string/sthambana"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/direct2retrostart" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ju_sthambana_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/direct2retroend" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ju_sthambana_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retro2directstart" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ju_sthambana_start2" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retro2directend" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ju_sthambana_end2" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+            </TableLayout>
+            <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp10" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+            <TextView android:textSize="@dimen/sp10" android:textStyle="italic" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/meanVenus"/>
+            <LinearLayout android:orientation="horizontal" android:background="@color/DARKPINK" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp5">
+                <Button android:textSize="@dimen/sp10" android:layout_gravity="center" android:id="@+id/pt_ve" android:background="@android:color/holo_orange_dark" android:padding="@dimen/sp0" android:layout_width="@dimen/dp90" android:layout_height="@dimen/dp30" android:text="@string/previous" android:textAllCaps="false"/>
+                <TextView android:typeface="serif" android:textStyle="bold" android:textColor="@color/WHITE" android:gravity="center_horizontal" android:layout_gravity="center" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:text="@string/venus"/>
+                <Button android:textSize="@dimen/sp10" android:layout_gravity="center" android:id="@+id/nt_ve" android:background="@android:color/holo_orange_dark" android:padding="@dimen/sp0" android:layout_width="@dimen/dp90" android:layout_height="@dimen/dp30" android:text="@string/next" android:textAllCaps="false"/>
+            </LinearLayout>
+            <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10">
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:text="@string/sign"/>
+                    <TextView android:textSize="@dimen/sp14" android:textStyle="bold" android:id="@+id/tr_ve" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/start" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ve_period_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retroExit" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ve_period_retro" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/reentry" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ve_period_reentry" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/end" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ve_period_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:layout_span="2" android:text="@string/retro"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/start" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ve_retro_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/end" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ve_retro_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:layout_span="2" android:text="@string/sthambana"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/direct2retrostart" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ve_sthambana_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/direct2retroend" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ve_sthambana_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retro2directstart" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ve_sthambana_start2" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retro2directend" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_ve_sthambana_end2" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+            </TableLayout>
+            <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp10" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+            <TextView android:textSize="@dimen/sp10" android:textStyle="italic" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/meanSaturn"/>
+            <LinearLayout android:orientation="horizontal" android:background="@color/DARKPINK" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp5">
+                <Button android:textSize="@dimen/sp10" android:layout_gravity="center" android:id="@+id/pt_sa" android:background="@android:color/holo_orange_dark" android:padding="@dimen/sp0" android:layout_width="@dimen/dp90" android:layout_height="@dimen/dp30" android:text="@string/previous" android:textAllCaps="false"/>
+                <TextView android:typeface="serif" android:textStyle="bold" android:textColor="@color/WHITE" android:gravity="center_horizontal" android:layout_gravity="center" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:text="@string/saturn"/>
+                <Button android:textSize="@dimen/sp10" android:layout_gravity="center" android:id="@+id/nt_sa" android:background="@android:color/holo_orange_dark" android:padding="@dimen/sp0" android:layout_width="@dimen/dp90" android:layout_height="@dimen/dp30" android:text="@string/next" android:textAllCaps="false"/>
+            </LinearLayout>
+            <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10">
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/sign"/>
+                    <TextView android:textSize="@dimen/sp14" android:textStyle="bold" android:id="@+id/tr_sa" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/start" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_period_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retroExit" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_period_retro" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/reentry" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_period_reentry" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/end" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_period_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:layout_span="2" android:text="@string/retro"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/start" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_retro_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/end" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_retro_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/start" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_retro_start2" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/end" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_retro_end2" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/start" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_retro_start3" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/end" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_retro_end3" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:layout_span="2" android:text="@string/sthambana"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/direct2retrostart" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_sthambana_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/direct2retroend" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_sthambana_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retro2directstart" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_sthambana_start2" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retro2directend" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_sthambana_end2" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/direct2retrostart" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_sthambana_start3" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/direct2retroend" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_sthambana_end3" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retro2directstart" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_sthambana_start4" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retro2directend" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_sthambana_end4" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/direct2retrostart" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_sthambana_start5" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/direct2retroend" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_sthambana_end5" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retro2directstart" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_sthambana_start6" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp10" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/retro2directend" android:paddingStart="@dimen/dp10"/>
+                    <TextView android:id="@+id/tr_sa_sthambana_end6" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+            </TableLayout>
+            <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp10" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+            <LinearLayout android:orientation="horizontal" android:background="@color/DARKPINK" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp5">
+                <Button android:textSize="@dimen/sp10" android:layout_gravity="center" android:id="@+id/pt_ra" android:background="@android:color/holo_orange_dark" android:padding="@dimen/sp0" android:layout_width="@dimen/dp90" android:layout_height="@dimen/dp30" android:text="@string/previous" android:textAllCaps="false"/>
+                <TextView android:typeface="serif" android:textStyle="bold" android:textColor="@color/WHITE" android:gravity="center_horizontal" android:layout_gravity="center" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:text="@string/rahu"/>
+                <Button android:textSize="@dimen/sp10" android:layout_gravity="center" android:id="@+id/nt_ra" android:background="@android:color/holo_orange_dark" android:padding="@dimen/sp0" android:layout_width="@dimen/dp90" android:layout_height="@dimen/dp30" android:text="@string/next" android:textAllCaps="false"/>
+            </LinearLayout>
+            <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10">
+                <TableRow android:background="@color/lightGray">
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/sign"/>
+                    <TextView android:textSize="@dimen/sp14" android:textStyle="bold" android:id="@+id/tr_ra" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp30" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/start" android:paddingStart="@dimen/dp30"/>
+                    <TextView android:id="@+id/tr_ra_period_start" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:paddingLeft="@dimen/dp30" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:text="@string/end" android:paddingStart="@dimen/dp30"/>
+                    <TextView android:id="@+id/tr_ra_period_end" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </TableRow>
+            </TableLayout>
+            <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp10" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

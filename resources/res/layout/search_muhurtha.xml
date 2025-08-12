@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginTop="@dimen/dp5" android:layout_marginRight="@dimen/dp10" android:text="@string/searchMuhurthaNote" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+        <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginTop="@dimen/dp5" android:layout_marginRight="@dimen/dp10" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10">
+            <TableRow android:layout_width="match_parent" android:layout_height="@dimen/dp30">
+                <CheckBox android:textStyle="normal|bold|italic" android:id="@+id/cbThithi" android:layout_width="@dimen/dp110" android:layout_height="@dimen/dp30" android:text="@string/panchangaDetails_thithi"/>
+                <Spinner android:id="@+id/thithi" android:layout_width="@dimen/dp180" android:layout_height="@dimen/dp30"/>
+            </TableRow>
+            <TableRow android:layout_width="match_parent" android:layout_height="@dimen/dp30">
+                <CheckBox android:textStyle="normal|bold|italic" android:id="@+id/cbYoga" android:text="@string/panchangaDetails_yoga"/>
+                <Spinner android:id="@+id/yoga" android:layout_height="@dimen/dp30"/>
+            </TableRow>
+            <TableRow android:layout_width="match_parent" android:layout_height="@dimen/dp30">
+                <CheckBox android:textStyle="normal|bold|italic" android:id="@+id/cbStar" android:text="@string/star"/>
+                <Spinner android:entries="@array/stars" android:id="@+id/star" android:layout_height="@dimen/dp30"/>
+            </TableRow>
+            <TableRow android:layout_width="match_parent" android:layout_height="@dimen/dp30">
+                <CheckBox android:textStyle="normal|bold|italic" android:id="@+id/cbDay" android:text="@string/panchangaDetails_vaara"/>
+                <Spinner android:entries="@array/day" android:id="@+id/day" android:layout_height="@dimen/dp30"/>
+            </TableRow>
+            <TableRow android:layout_width="match_parent" android:layout_height="@dimen/dp30">
+                <CheckBox android:textStyle="normal|bold|italic" android:id="@+id/tarabala" android:text="@string/tarabalaFor"/>
+                <Spinner android:entries="@array/stars" android:id="@+id/tarabalaSpin" android:layout_height="@dimen/dp30"/>
+            </TableRow>
+            <TableRow android:layout_width="match_parent" android:layout_height="@dimen/dp30">
+                <CheckBox android:textStyle="normal|bold|italic" android:id="@+id/chandrabala" android:text="@string/chandrabalaFor"/>
+                <Spinner android:entries="@array/sign" android:id="@+id/chandrabalaSpin" android:layout_height="@dimen/dp30"/>
+            </TableRow>
+        </TableLayout>
+        <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:foregroundGravity="center_horizontal" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5" app:srcCompat="@drawable/doubleline"/>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:text="@string/searchCalNote" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+            <LinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <Button android:textStyle="bold" android:id="@+id/searchMuhurtha" android:background="@drawable/orangebox" android:layout_width="@dimen/dp160" android:layout_height="@dimen/dp40" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:text="@string/searchMuhurtha" android:textAllCaps="false" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+                <Button android:textStyle="bold" android:layout_gravity="center" android:id="@+id/next" android:background="@drawable/orangebox" android:layout_width="@dimen/dp110" android:layout_height="@dimen/dp40" android:layout_marginLeft="@dimen/dp10" android:layout_marginRight="@dimen/dp10" android:text="@string/next_occ" android:textAllCaps="false" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:foregroundGravity="center_horizontal" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5" app:srcCompat="@drawable/doubleline"/>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:text="@string/muhurthaPeriod"/>
+            <TextView android:textStyle="bold" android:id="@+id/period" android:layout_width="@dimen/dp160" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <TextView android:textStyle="italic" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginTop="@dimen/dp5" android:layout_marginRight="@dimen/dp10" android:text="@string/searchMuhurthaResultNote" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10"/>
+        <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp10" android:layout_marginTop="@dimen/dp5" android:layout_marginRight="@dimen/dp10" android:layout_marginStart="@dimen/dp10" android:layout_marginEnd="@dimen/dp10">
+            <TableRow android:gravity="center_horizontal">
+                <Button android:layout_gravity="center" android:id="@+id/row11" android:background="@color/DARKPINK" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp40" android:layout_marginRight="@dimen/dp2" android:layout_marginEnd="@dimen/dp2"/>
+                <Button android:layout_gravity="center" android:id="@+id/row12" android:background="@color/DARKPINK" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp40" android:layout_marginRight="@dimen/dp2" android:layout_marginEnd="@dimen/dp2"/>
+                <Button android:layout_gravity="center" android:id="@+id/row13" android:background="@color/DARKPINK" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp40" android:layout_marginRight="@dimen/dp2" android:layout_marginEnd="@dimen/dp2"/>
+                <Button android:layout_gravity="center" android:id="@+id/row14" android:background="@color/DARKPINK" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp40" android:layout_marginRight="@dimen/dp2" android:layout_marginEnd="@dimen/dp2"/>
+            </TableRow>
+            <TableRow android:gravity="center_horizontal" android:layout_marginTop="@dimen/dp10">
+                <Button android:layout_gravity="center" android:id="@+id/row21" android:background="@color/DARKPINK" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp40" android:layout_marginRight="@dimen/dp2" android:layout_marginEnd="@dimen/dp2"/>
+                <Button android:layout_gravity="center" android:id="@+id/row22" android:background="@color/DARKPINK" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp40" android:layout_marginRight="@dimen/dp2" android:layout_marginEnd="@dimen/dp2"/>
+                <Button android:layout_gravity="center" android:id="@+id/row23" android:background="@color/DARKPINK" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp40" android:layout_marginRight="@dimen/dp2" android:layout_marginEnd="@dimen/dp2"/>
+                <Button android:layout_gravity="center" android:id="@+id/row24" android:background="@color/DARKPINK" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp40" android:layout_marginRight="@dimen/dp2" android:layout_marginEnd="@dimen/dp2"/>
+            </TableRow>
+            <TableRow android:gravity="center_horizontal" android:layout_marginTop="@dimen/dp10">
+                <Button android:layout_gravity="center" android:id="@+id/row31" android:background="@color/DARKPINK" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp40" android:layout_marginRight="@dimen/dp2" android:layout_marginEnd="@dimen/dp2"/>
+                <Button android:layout_gravity="center" android:id="@+id/row32" android:background="@color/DARKPINK" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp40" android:layout_marginRight="@dimen/dp2" android:layout_marginEnd="@dimen/dp2"/>
+                <Button android:layout_gravity="center" android:id="@+id/row33" android:background="@color/DARKPINK" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp40" android:layout_marginRight="@dimen/dp2" android:layout_marginEnd="@dimen/dp2"/>
+                <Button android:layout_gravity="center" android:id="@+id/row34" android:background="@color/DARKPINK" android:layout_width="@dimen/dp70" android:layout_height="@dimen/dp40" android:layout_marginRight="@dimen/dp2" android:layout_marginEnd="@dimen/dp2"/>
+            </TableRow>
+        </TableLayout>
+    </LinearLayout>
+</ScrollView>

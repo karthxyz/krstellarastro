@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:id="@+id/parent" android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:id="@+id/adchoice" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textStyle="italic" android:id="@+id/notemm" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_marginBottom="@dimen/dp10" android:text="@string/noteMM" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5"/>
+            <TextView android:textStyle="bold" android:id="@+id/tvbride" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:text="@string/bride" android:layout_below="@+id/notemm" android:layout_marginStart="@dimen/dp5"/>
+            <TextView android:id="@+id/bridename" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp5" android:layout_toRightOf="@+id/tvbride" android:layout_below="@+id/notemm" android:layout_marginEnd="@dimen/dp5" android:layout_toEndOf="@+id/tvbride"/>
+            <TextView android:textStyle="bold" android:id="@+id/tvbridestar" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:text="@string/bns" android:layout_below="@+id/tvbride" android:layout_marginStart="@dimen/dp5"/>
+            <TextView android:id="@+id/bridestarname" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp5" android:layout_toRightOf="@+id/tvbridestar" android:layout_below="@+id/tvbride" android:layout_marginEnd="@dimen/dp5" android:layout_toEndOf="@+id/tvbridestar"/>
+            <TextView android:textStyle="bold" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:text="@string/kshetra" android:layout_below="@+id/tvbridestar" android:layout_marginStart="@dimen/dp5"/>
+            <TextView android:id="@+id/kshetra" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp5" android:layout_toRightOf="@+id/tvbridestar" android:layout_below="@+id/tvbridestar" android:layout_marginEnd="@dimen/dp5" android:layout_toEndOf="@+id/tvbridestar"/>
+            <HorizontalScrollView android:id="@+id/scrollHorBride" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/kshetra">
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:id="@+id/bridechartd1" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <LinearLayout android:orientation="horizontal" android:id="@+id/bridechartbhava" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <LinearLayout android:orientation="vertical" android:id="@+id/bridechartd9" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </HorizontalScrollView>
+            <TextView android:textSize="@dimen/sp8" android:typeface="sans" android:gravity="center_horizontal" android:id="@+id/swipeBride" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Swipe right to left on chart for Bhava chart and Navamsha" android:layout_below="@+id/scrollHorBride"/>
+            <ImageView android:id="@+id/space1" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_below="@+id/swipeBride" android:foregroundGravity="center_horizontal" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5" app:srcCompat="@drawable/doubleline"/>
+            <TextView android:textStyle="bold" android:id="@+id/tvbridegroom" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:text="@string/groom" android:layout_below="@+id/space1" android:layout_marginStart="@dimen/dp5"/>
+            <TextView android:id="@+id/bridegroomname" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp5" android:layout_toRightOf="@+id/tvbridegroom" android:layout_below="@+id/space1" android:layout_marginEnd="@dimen/dp5" android:layout_toEndOf="@+id/tvbridegroom"/>
+            <TextView android:textStyle="bold" android:id="@+id/tvbridegroomstar" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:text="@string/gns" android:layout_below="@+id/tvbridegroom" android:layout_marginStart="@dimen/dp5"/>
+            <TextView android:id="@+id/bridegroomstarname" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp5" android:layout_toRightOf="@+id/tvbridegroomstar" android:layout_below="@+id/tvbridegroom" android:layout_marginEnd="@dimen/dp5" android:layout_toEndOf="@+id/tvbridegroomstar"/>
+            <TextView android:textStyle="bold" android:id="@+id/tvbheeja" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:text="@string/bheeja" android:layout_below="@+id/tvbridegroomstar" android:layout_marginStart="@dimen/dp5"/>
+            <TextView android:id="@+id/bheeja" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp5" android:layout_toRightOf="@+id/tvbridegroomstar" android:layout_below="@+id/tvbridegroomstar" android:layout_marginEnd="@dimen/dp5" android:layout_toEndOf="@+id/tvbheeja"/>
+            <HorizontalScrollView android:id="@+id/scrollHor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/bheeja">
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:id="@+id/bridegroomchartd1" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <LinearLayout android:orientation="horizontal" android:id="@+id/bridegroomchartbhava" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <LinearLayout android:orientation="vertical" android:id="@+id/bridegroomchartd9" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </HorizontalScrollView>
+            <TextView android:textSize="@dimen/sp8" android:typeface="sans" android:gravity="center_horizontal" android:id="@+id/swipegroom" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Swipe right to left on chart for Bhava chart and Navamsha" android:layout_below="@+id/scrollHor"/>
+            <ImageView android:id="@+id/spaceX" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_below="@+id/swipegroom" android:foregroundGravity="center_horizontal" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5" app:srcCompat="@drawable/doubleline"/>
+            <TextView android:textStyle="bold" android:id="@+id/tvvedhe" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:text="@string/vedhe" android:layout_below="@+id/spaceX" android:layout_marginStart="@dimen/dp5"/>
+            <TextView android:id="@+id/vedhe" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp5" android:layout_toRightOf="@+id/tvvedhe" android:layout_below="@+id/spaceX" android:layout_marginEnd="@dimen/dp5" android:layout_toEndOf="@+id/tvvedhe"/>
+            <ImageView android:id="@+id/space3" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_below="@+id/vedhe" android:foregroundGravity="center_horizontal" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5" app:srcCompat="@drawable/doubleline"/>
+            <TextView android:textStyle="bold" android:id="@+id/tvsalavali" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:text="@string/salavali" android:layout_below="@+id/space3" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5"/>
+            <TableLayout android:id="@+id/salavali" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:stretchColumns="1,2,3" android:layout_below="@+id/tvsalavali" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5">
+                <TableRow>
+                    <TextView android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:text=""/>
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:text="@string/bride"/>
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:text="@string/groom"/>
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:text="@string/score"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:text="@string/jaathi"/>
+                    <TextView android:id="@+id/bjathi" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/gjathi" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/jathi" android:layout_width="@dimen/dp40" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:text="@string/vashya"/>
+                    <TextView android:id="@+id/bvashya" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/gvashya" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/vashya" android:layout_width="@dimen/dp40" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:text="@string/dina"/>
+                    <TextView android:id="@+id/bdina" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/gdina" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/dina" android:layout_width="@dimen/dp40" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:text="@string/yoni"/>
+                    <TextView android:id="@+id/byoni" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/gyoni" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/yoni" android:layout_width="@dimen/dp40" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:text="@string/gm"/>
+                    <TextView android:id="@+id/bgm" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/ggm" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/gm" android:layout_width="@dimen/dp40" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:text="@string/gana"/>
+                    <TextView android:id="@+id/bgana" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/ggana" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/gana" android:layout_width="@dimen/dp40" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:text="@string/rashi"/>
+                    <TextView android:id="@+id/brashi" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/grashi" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/rashi" android:layout_width="@dimen/dp40" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:text="@string/nadi"/>
+                    <TextView android:id="@+id/bnadi" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/gnadi" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/nadi" android:layout_width="@dimen/dp40" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp90" android:layout_height="wrap_content" android:layout_span="3" android:text="@string/total"/>
+                    <TextView android:textStyle="bold" android:id="@+id/totalsalavali" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp90" android:layout_height="wrap_content" android:layout_span="3" android:text="@string/sthri"/>
+                    <TextView android:id="@+id/sthriValue" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp90" android:layout_height="wrap_content" android:layout_span="3" android:text="@string/mahendra"/>
+                    <TextView android:id="@+id/mahendraValue" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp90" android:layout_height="wrap_content" android:text="@string/rajju"/>
+                    <TextView android:id="@+id/grajju" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/brajju" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/rajju" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                </TableRow>
+                <ImageView android:id="@+id/space2" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:foregroundGravity="center_horizontal" app:srcCompat="@drawable/doubleline"/>
+                <TableRow>
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp90" android:layout_height="wrap_content" android:layout_span="3" android:text="@string/kootaverdict"/>
+                    <TextView android:textStyle="bold" android:id="@+id/verdict" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TextView android:textStyle="italic" android:text="@string/noteMatching"/>
+            </TableLayout>
+            <ImageView android:id="@+id/space4" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_below="@+id/salavali" android:foregroundGravity="center_horizontal" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5" app:srcCompat="@drawable/doubleline"/>
+            <TextView android:textStyle="bold" android:id="@+id/tvayur" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:text="@string/ayurcal" android:layout_below="@+id/space4" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5"/>
+            <TextView android:textStyle="italic" android:id="@+id/ayurnote" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:text="@string/ayurnote" android:layout_below="@+id/tvayur" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5"/>
+            <TableLayout android:id="@+id/ayurdaya" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_below="@+id/ayurnote" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5">
+                <TableRow>
+                    <TextView android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:text=""/>
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:text="@string/bride"/>
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:text="@string/groom"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp110" android:layout_height="wrap_content" android:text="@string/ll8"/>
+                    <TextView android:id="@+id/bll" android:layout_width="@dimen/dp60" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/gll" android:layout_width="@dimen/dp60" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp110" android:layout_height="wrap_content" android:text="@string/ms"/>
+                    <TextView android:id="@+id/bmoon" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/gmoon" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp110" android:layout_height="wrap_content" android:text="@string/lhl"/>
+                    <TextView android:id="@+id/bhl" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/ghl" android:layout_width="@dimen/dp80" android:layout_height="wrap_content"/>
+                </TableRow>
+            </TableLayout>
+            <ImageView android:id="@+id/space5" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_below="@+id/ayurdaya" android:foregroundGravity="center_horizontal" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5" app:srcCompat="@drawable/doubleline"/>
+            <TextView android:textStyle="bold" android:id="@+id/tvrunab" android:layout_width="@dimen/dp180" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:text="@string/brunaratio" android:layout_below="@+id/space5" android:layout_marginStart="@dimen/dp5"/>
+            <TextView android:id="@+id/bruna" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp5" android:layout_toRightOf="@+id/tvrunab" android:layout_below="@+id/space5" android:layout_marginEnd="@dimen/dp5" android:layout_toEndOf="@+id/tvrunab"/>
+            <TextView android:textStyle="bold" android:id="@+id/tvrunag" android:layout_width="@dimen/dp180" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:text="@string/grunaratio" android:layout_below="@+id/tvrunab" android:layout_marginStart="@dimen/dp5"/>
+            <TextView android:id="@+id/gruna" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp5" android:layout_toRightOf="@+id/tvrunag" android:layout_below="@+id/bruna" android:layout_marginEnd="@dimen/dp5" android:layout_toEndOf="@+id/tvrunag"/>
+            <ImageView android:id="@+id/space6" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_below="@+id/tvrunag" android:foregroundGravity="center_horizontal" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5" app:srcCompat="@drawable/doubleline"/>
+            <TextView android:textStyle="bold" android:id="@+id/tvdosha" android:layout_width="@dimen/dp160" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:text="@string/doshacal" android:layout_below="@+id/space6" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5"/>
+            <TableLayout android:id="@+id/dosha" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_below="@+id/tvdosha" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5">
+                <TableRow>
+                    <TextView android:layout_width="@dimen/dp110" android:layout_height="wrap_content" android:text=""/>
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp90" android:layout_height="wrap_content" android:text="@string/bride"/>
+                    <TextView android:textStyle="bold" android:layout_width="@dimen/dp90" android:layout_height="wrap_content" android:text="@string/groom"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp110" android:layout_height="wrap_content" android:text="@string/doshal"/>
+                    <TextView android:id="@+id/bdoshal" android:layout_width="@dimen/dp90" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/gdoshal" android:layout_width="@dimen/dp90" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp110" android:layout_height="wrap_content" android:text="@string/dosham"/>
+                    <TextView android:id="@+id/bdosham" android:layout_width="@dimen/dp90" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/gdosham" android:layout_width="@dimen/dp90" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="italic" android:textColor="@color/BLUE" android:layout_width="@dimen/dp110" android:layout_height="wrap_content" android:text="@string/doshav"/>
+                    <TextView android:id="@+id/bdoshav" android:layout_width="@dimen/dp90" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/gdoshav" android:layout_width="@dimen/dp90" android:layout_height="wrap_content"/>
+                </TableRow>
+            </TableLayout>
+            <ImageView android:id="@+id/space7" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_below="@+id/dosha" android:foregroundGravity="center_horizontal" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5" app:srcCompat="@drawable/doubleline"/>
+            <TextView android:textStyle="bold" android:id="@+id/tvppm" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:text="@string/ppm" android:layout_below="@+id/space7" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5"/>
+            <TextView android:textStyle="italic" android:id="@+id/tvppmnote" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:text="@string/ppmNote" android:layout_below="@+id/tvppm" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5"/>
+            <TextView android:textStyle="bold" android:id="@+id/ppm" android:layout_width="@dimen/dp190" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:text="@string/sustanaMatch" android:layout_below="@+id/tvppmnote" android:layout_marginStart="@dimen/dp5"/>
+            <TextView android:textStyle="bold" android:id="@+id/sustana" android:layout_width="@dimen/dp80" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp5" android:layout_toRightOf="@+id/ppm" android:layout_below="@+id/tvppmnote" android:layout_marginEnd="@dimen/dp5" android:layout_toEndOf="@+id/ppm"/>
+            <ImageView android:id="@+id/space8" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_below="@+id/sustana" android:foregroundGravity="center_horizontal" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5" app:srcCompat="@drawable/doubleline"/>
+            <TextView android:textStyle="bold" android:id="@+id/tvdasha" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:text="@string/dashasandhicheck" android:layout_below="@+id/space8" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5"/>
+            <TableLayout android:id="@+id/tabledasha" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_below="@+id/tvdasha" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5">
+                <TableRow>
+                    <TextView android:textStyle="bold" android:gravity="center" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:text="@string/bride"/>
+                    <TextView android:textStyle="bold" android:gravity="center" android:layout_width="@dimen/dp140" android:layout_height="wrap_content" android:text="@string/groom"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:gravity="center" android:id="@+id/gdasha1" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                    <TextView android:gravity="center" android:id="@+id/bdasha1" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:gravity="center" android:id="@+id/gdasha2" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                    <TextView android:gravity="center" android:id="@+id/bdasha2" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:gravity="center" android:id="@+id/gdasha3" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                    <TextView android:gravity="center" android:id="@+id/bdasha3" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:gravity="center" android:id="@+id/gdasha4" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                    <TextView android:gravity="center" android:id="@+id/bdasha4" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:gravity="center" android:id="@+id/gdasha5" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                    <TextView android:gravity="center" android:id="@+id/bdasha5" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:gravity="center" android:id="@+id/gdasha6" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                    <TextView android:gravity="center" android:id="@+id/bdasha6" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:gravity="center" android:id="@+id/gdasha7" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                    <TextView android:gravity="center" android:id="@+id/bdasha7" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:gravity="center" android:id="@+id/gdasha8" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                    <TextView android:gravity="center" android:id="@+id/bdasha8" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:gravity="center" android:id="@+id/gdasha9" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                    <TextView android:gravity="center" android:id="@+id/bdasha9" android:layout_width="@dimen/dp140" android:layout_height="wrap_content"/>
+                </TableRow>
+            </TableLayout>
+            <ImageView android:id="@+id/space9" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_below="@+id/tabledasha" android:foregroundGravity="center_horizontal" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5" app:srcCompat="@drawable/doubleline"/>
+            <TableLayout android:id="@+id/binduTable" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:stretchColumns="*" android:layout_below="@+id/space9" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5">
+                <TableRow>
+                    <TextView android:textStyle="bold" android:gravity="center_vertical" android:layout_height="wrap_content" android:text="@string/bgb"/>
+                    <TextView android:textStyle="bold" android:gravity="end" android:id="@+id/bridebindu" android:layout_height="wrap_content" android:textAlignment="textEnd"/>
+                    <TextView android:textStyle="bold" android:id="@+id/bridetick" android:visibility="invisible" android:layout_height="wrap_content" android:text="@string/tick" android:textAlignment="center"/>
+                </TableRow>
+                <TableRow>
+                    <TextView android:textStyle="bold" android:gravity="center_vertical" android:layout_height="wrap_content" android:text="@string/bbg"/>
+                    <TextView android:textStyle="bold" android:gravity="end" android:id="@+id/groombindu" android:layout_height="wrap_content" android:textAlignment="textEnd"/>
+                    <TextView android:textStyle="bold" android:id="@+id/groomtick" android:visibility="invisible" android:layout_height="wrap_content" android:text="@string/tick" android:textAlignment="center"/>
+                </TableRow>
+            </TableLayout>
+            <TextView android:textStyle="italic" android:id="@+id/noteTick" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:text="@string/noteTick" android:layout_below="@+id/binduTable" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5"/>
+            <ImageView android:id="@+id/space10" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_below="@+id/noteTick" android:foregroundGravity="center_horizontal" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5" app:srcCompat="@drawable/doubleline"/>
+            <TextView android:textStyle="bold" android:id="@+id/tvsav" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:text="@string/combinedsav" android:layout_below="@+id/space10"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/sav" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/tvsav"/>
+            <ImageView android:id="@+id/space11" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_below="@+id/sav" android:foregroundGravity="center_horizontal" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5" app:srcCompat="@drawable/doubleline"/>
+            <TextView android:typeface="sans" android:id="@+id/note" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:text="@string/overlapMMNote" android:layout_below="@+id/space11" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5"/>
+            <HorizontalScrollView android:id="@+id/scrollHor2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/note">
+                <LinearLayout android:orientation="horizontal" android:id="@+id/overlapChart" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </HorizontalScrollView>
+            <TextView android:textSize="@dimen/sp8" android:typeface="sans" android:gravity="center_horizontal" android:id="@+id/swipegroom2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Swipe right to left on chart for D9" android:layout_below="@+id/scrollHor2"/>
+            <ImageView android:id="@+id/space12" android:layout_width="match_parent" android:layout_height="@dimen/dp20" android:layout_marginLeft="@dimen/dp5" android:layout_marginRight="@dimen/dp5" android:layout_below="@+id/swipegroom2" android:foregroundGravity="center_horizontal" android:layout_marginStart="@dimen/dp5" android:layout_marginEnd="@dimen/dp5" app:srcCompat="@drawable/doubleline"/>
+            <LinearLayout android:orientation="horizontal" android:id="@+id/taliAnalysis" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/space12"/>
+        </RelativeLayout>
+    </ScrollView>
+</LinearLayout>
